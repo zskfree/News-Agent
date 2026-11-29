@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 29 Nov 2026 03:31:00 GMT</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 03:34:06 GMT</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 13:59:00 GMT</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:01:28 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,27 +14,51 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>200亿美元…史上最贵AI自媒体</title>
-      <link>https://www.qbitai.com/2026/11/513577.html</link>
-      <description>&lt;![CDATA[200亿美元…史上最贵AI自媒体]]&gt;</description>
-      <pubDate>Sat, 28 Nov 2026 14:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513577.html</guid>
+      <title>腾讯AI赛马：WorkBuddy已立</title>
+      <link>https://www.qbitai.com/2026/11/513721.html</link>
+      <description>&lt;![CDATA[腾讯AI赛马：WorkBuddy已立]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 06:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513721.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则</title>
-      <link>https://www.qbitai.com/2026/11/513555.html</link>
-      <description>&lt;![CDATA[谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则]]&gt;</description>
-      <pubDate>Sat, 28 Nov 2026 14:29:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513555.html</guid>
+      <title>“AI股神”167页内部信曝光：A社之外，皆为输家</title>
+      <link>https://www.qbitai.com/2026/11/513695.html</link>
+      <description>&lt;![CDATA[“AI股神”167页内部信曝光：A社之外，皆为输家]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 06:37:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513695.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</title>
-      <link>https://www.qbitai.com/2026/11/513535.html</link>
-      <description>&lt;![CDATA[刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开]]&gt;</description>
-      <pubDate>Sat, 28 Nov 2026 14:12:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513535.html</guid>
+      <title>机器人也有“三折叠”了！明年量产进家庭</title>
+      <link>https://www.qbitai.com/2026/11/513654.html</link>
+      <description>&lt;![CDATA[机器人也有“三折叠”了！明年量产进家庭]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 04:53:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513654.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26</title>
+      <link>https://www.qbitai.com/2026/11/513642.html</link>
+      <description>&lt;![CDATA[98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 04:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513642.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>审稿人匿名的时代结束了！Claude一句话就能找出谁是谁</title>
+      <link>https://www.qbitai.com/2026/11/513627.html</link>
+      <description>&lt;![CDATA[审稿人匿名的时代结束了！Claude一句话就能找出谁是谁]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 04:20:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513627.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
+      <link>https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/</link>
+      <description>&lt;![CDATA[LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/</guid>
       <category>Ai</category>
     </item>
   </channel>

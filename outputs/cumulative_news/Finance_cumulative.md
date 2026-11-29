@@ -1,7 +1,47 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-29 03:33
+**最后更新时间**: 2026-11-29 14:01
+
+---
+
+## 🆕 最新更新 (2026-11-29 14:01)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [A stock-market bottom could be forming — but the Fed remains a wild card](https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories)
+**发布时间**: 2026-11-29 14:00
+
+#### [My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?](https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories)
+**发布时间**: 2026-11-29 13:34
+
+#### [How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images](https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories)
+**发布时间**: 2026-11-29 12:36
+
+#### [Salesforce earnings will give a status check on how software stocks are coping with AI turmoil](https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories)
+**发布时间**: 2026-11-29 12:26
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Spain’s far right edges towards power as voters go to the polls](https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 13:09
+
+#### [Europe needs to learn to choose greed over fear](https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 13:00
+
+#### [Democrats to target tax loophole beloved by US tech billionaires](https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 12:01
+
+#### [AI disruption prompts US law firms to delay private equity deals](https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 05:01
+
+#### [Back when Big Tech was good](https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da)
+**发布时间**: 2026-11-29 05:00
+
+#### [Google DeepMind chief says recent leap in AI capabilities is from self-improvement](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 05:00
+
+#### [Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’](https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a)
+**发布时间**: 2026-11-29 05:00
 
 ---
 

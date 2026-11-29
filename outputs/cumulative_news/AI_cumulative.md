@@ -1,7 +1,40 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-11-29 03:31
+**最后更新时间**: 2026-11-29 13:59
+
+---
+
+## 🆕 最新更新 (2026-11-29 13:59)
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [腾讯AI赛马：WorkBuddy已立](https://www.qbitai.com/2026/11/513721.html)
+**发布时间**: 2026-11-29 06:48
+
+#### [“AI股神”167页内部信曝光：A社之外，皆为输家](https://www.qbitai.com/2026/11/513695.html)
+**发布时间**: 2026-11-29 06:37
+
+#### [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html)
+**发布时间**: 2026-11-29 04:53
+
+#### [98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26](https://www.qbitai.com/2026/11/513642.html)
+**发布时间**: 2026-11-29 04:23
+
+#### [审稿人匿名的时代结束了！Claude一句话就能找出谁是谁](https://www.qbitai.com/2026/11/513627.html)
+**发布时间**: 2026-11-29 04:20
+
+#### [刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错](https://www.qbitai.com/2026/11/513611.html)
+**发布时间**: 2026-11-29 03:30
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs](https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/)
+**发布时间**: 2026-11-29 05:22
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-11-29日刊](https://hex2077.dev/docs/2026-11/2026-11-29/)
+**发布时间**: 2026-11-29 03:06
 
 ---
 

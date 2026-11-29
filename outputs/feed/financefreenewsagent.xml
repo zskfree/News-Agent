@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/financefreenewsagent.xml</link>
     <description>Finance 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 29 Nov 2026 03:33:00 GMT</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 03:34:06 GMT</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 14:01:00 GMT</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:01:37 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217167357570321408</feedId>
@@ -14,35 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/financefreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>China’s green energy trading revolution</title>
-      <link>https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[China’s green energy trading revolution]]&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 01:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1</guid>
+      <title>A stock-market bottom could be forming — but the Fed remains a wild card</title>
+      <link>https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[A stock-market bottom could be forming — but the Fed remains a wild card]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories</guid>
       <category>Finance</category>
     </item>
     <item>
-      <title>Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid</title>
-      <link>https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid]]&gt;</description>
-      <pubDate>Sat, 28 Nov 2026 21:17:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1</guid>
+      <title>How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images</title>
+      <link>https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 12:36:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories</guid>
       <category>Finance</category>
     </item>
     <item>
-      <title>The Russian billionaire with a secret stake in Tether</title>
-      <link>https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[The Russian billionaire with a secret stake in Tether]]&gt;</description>
-      <pubDate>Sat, 28 Nov 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1</guid>
+      <title>Salesforce earnings will give a status check on how software stocks are coping with AI turmoil</title>
+      <link>https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[Salesforce earnings will give a status check on how software stocks are coping with AI turmoil]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 12:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories</guid>
       <category>Finance</category>
     </item>
     <item>
-      <title>What’s the most tax-efficient way to donate to charity?</title>
-      <link>https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories</link>
-      <description>&lt;![CDATA[What’s the most tax-efficient way to donate to charity?]]&gt;</description>
-      <pubDate>Sat, 28 Nov 2026 14:27:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories</guid>
+      <title>Spain’s far right edges towards power as voters go to the polls</title>
+      <link>https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Spain’s far right edges towards power as voters go to the polls]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 13:09:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Europe needs to learn to choose greed over fear</title>
+      <link>https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Europe needs to learn to choose greed over fear]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 13:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Democrats to target tax loophole beloved by US tech billionaires</title>
+      <link>https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Democrats to target tax loophole beloved by US tech billionaires]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 12:01:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>AI disruption prompts US law firms to delay private equity deals</title>
+      <link>https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[AI disruption prompts US law firms to delay private equity deals]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:01:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Back when Big Tech was good</title>
+      <link>https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da</link>
+      <description>&lt;![CDATA[Back when Big Tech was good]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Google DeepMind chief says recent leap in AI capabilities is from self-improvement</title>
+      <link>https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Google DeepMind chief says recent leap in AI capabilities is from self-improvement]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’</title>
+      <link>https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a</link>
+      <description>&lt;![CDATA[Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’]]&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a</guid>
       <category>Finance</category>
     </item>
   </channel>
