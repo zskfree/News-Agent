@@ -1,7 +1,29 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-28 13:58
+**最后更新时间**: 2026-11-29 03:33
+
+---
+
+## 🆕 最新更新 (2026-11-29 03:33)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [China’s green energy trading revolution](https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 01:16
+
+#### [Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid](https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1)
+**发布时间**: 2026-11-28 21:17
+
+#### [The Russian billionaire with a secret stake in Tether](https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1)
+**发布时间**: 2026-11-28 17:00
+
+#### [Israeli strike kills two Médecins Sans Frontières workers in Gaza](https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1)
+**发布时间**: 2026-11-28 10:14
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [What’s the most tax-efficient way to donate to charity?](https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories)
+**发布时间**: 2026-11-28 14:27
 
 ---
 

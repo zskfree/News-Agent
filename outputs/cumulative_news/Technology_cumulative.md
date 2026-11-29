@@ -1,7 +1,61 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-28 13:58
+**最后更新时间**: 2026-11-29 03:33
+
+---
+
+## 🆕 最新更新 (2026-11-29 03:33)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [当秒回消息成为一种职场表演](https://www.tmtpost.com/8221514.html)
+**发布时间**: 2026-11-29 11:19
+
+#### [2026年三季度私募基金评级——债券型基金管理能力明显提升](https://www.tmtpost.com/8221747.html)
+**发布时间**: 2026-11-29 10:22
+
+#### [营收增长与PS变化：A股一级行业五年估值位移的经济含义](https://www.tmtpost.com/8221742.html)
+**发布时间**: 2026-11-29 10:21
+
+#### [有多少“924”可以重来｜财经峰评](https://www.tmtpost.com/8221734.html)
+**发布时间**: 2026-11-29 10:13
+
+#### [过去五年A股一级行业市销率（PS）估值的变化趋势与周期规律](https://www.tmtpost.com/8221731.html)
+**发布时间**: 2026-11-29 10:03
+
+#### [价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察](https://www.tmtpost.com/8221720.html)
+**发布时间**: 2026-11-29 09:59
+
+#### [Anthropic上市历险记 ——一场AI资产的公开定价实验](https://www.tmtpost.com/8221701.html)
+**发布时间**: 2026-11-29 09:49
+
+#### [Edge AI Daily 早报（11月29日）](https://www.tmtpost.com/8221674.html)
+**发布时间**: 2026-11-29 08:44
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输](https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 11:00
+
+#### [Datadog 将生产环境实验能力引入 AI 智能体可观测性](https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 10:00
+
+#### [如何构建并实践生产级 SRE Agent？｜AICon北京](https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 10:00
+
+#### [Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏](https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 10:00
+
+#### [微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端](https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 08:00
+
+#### [Snowflake 实时分析：流式摄取、实时更新与低延迟查询 ｜ 技术趋势](https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-27 14:00
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元](http://www.geekpark.net/news/374627)
+**发布时间**: 2026-11-29 09:19
 
 ---
 
