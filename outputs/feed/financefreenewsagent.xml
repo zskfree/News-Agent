@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/financefreenewsagent.xml</link>
     <description>Finance 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Mon, 30 Nov 2026 04:01:00 GMT</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 04:01:55 GMT</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 16:40:00 GMT</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:41:10 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217167357570321408</feedId>
@@ -14,51 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/financefreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Tech stocks climb as South Korea readies $15bn backstop fund</title>
+      <title>Most Americans believe their finances will get better next year. Here’s how to make that happen.</title>
+      <link>https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[Most Americans believe their finances will get better next year. Here’s how to make that happen.]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 16:02:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.</title>
+      <link>https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 15:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Before buying cheap tech stocks, consider this warning sign</title>
+      <link>https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[Before buying cheap tech stocks, consider this warning sign]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 15:39:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda</title>
+      <link>https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 14:51:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?</title>
+      <link>https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories</link>
+      <description>&lt;![CDATA[My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 14:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories</guid>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>US tech stocks rise at end of bruising month</title>
       <link>https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[Tech stocks climb as South Korea readies $15bn backstop fund]]&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 03:14:00 GMT</pubDate>
+      <description>&lt;![CDATA[US tech stocks rise at end of bruising month]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 16:01:00 GMT</pubDate>
       <guid isPermaLink="true">https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1</guid>
       <category>Finance</category>
     </item>
     <item>
-      <title>Spain’s far right wins chance to govern as Sánchez defeated</title>
-      <link>https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[Spain’s far right wins chance to govern as Sánchez defeated]]&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 00:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1</guid>
+      <title>Sarkozy loses appeal in Libyan corruption case</title>
+      <link>https://www.ft.com/content/63307125-7b79-4d9d-9d6f-ace96a7b0593?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Sarkozy loses appeal in Libyan corruption case]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 15:59:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/63307125-7b79-4d9d-9d6f-ace96a7b0593?syn-25a6b1a6=1</guid>
       <category>Finance</category>
     </item>
     <item>
-      <title>Spanish rightward shift sets tone for Europe’s election supercycle</title>
-      <link>https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[Spanish rightward shift sets tone for Europe’s election supercycle]]&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 00:14:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1</guid>
+      <title>Anthropic delays next model launch to improve safety</title>
+      <link>https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Anthropic delays next model launch to improve safety]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 15:02:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1</guid>
       <category>Finance</category>
     </item>
     <item>
-      <title>British official’s consultancy worked with fake C4 supplier</title>
-      <link>https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[British official’s consultancy worked with fake C4 supplier]]&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 21:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1</guid>
+      <title>Trump family’s WLFI token sinks to record low amid scrutiny of financing</title>
+      <link>https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Trump family’s WLFI token sinks to record low amid scrutiny of financing]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 14:53:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1</guid>
       <category>Finance</category>
     </item>
     <item>
-      <title>Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower</title>
-      <link>https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower]]&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 15:52:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1</guid>
-      <category>Finance</category>
-    </item>
-    <item>
-      <title>Switzerland votes to ease strict arms export laws</title>
-      <link>https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1</link>
-      <description>&lt;![CDATA[Switzerland votes to ease strict arms export laws]]&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 14:57:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1</guid>
+      <title>Spain’s coalition talks to hinge on far-right immigration demands</title>
+      <link>https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1</link>
+      <description>&lt;![CDATA[Spain’s coalition talks to hinge on far-right immigration demands]]&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 14:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1</guid>
       <category>Finance</category>
     </item>
   </channel>

@@ -1,7 +1,77 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-30 04:01
+**最后更新时间**: 2026-11-30 16:40
+
+---
+
+## 🆕 最新更新 (2026-11-30 16:40)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?](https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 16:30
+
+#### [Most Americans believe their finances will get better next year. Here’s how to make that happen.](https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 16:02
+
+#### [Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.](https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 15:48
+
+#### [Before buying cheap tech stocks, consider this warning sign](https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 15:39
+
+#### [Dads are using paternity leave to save their families thousands of dollars — but it’s still a ‘boss lottery’](https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 15:10
+
+#### [This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda](https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 14:51
+
+#### [My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?](https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 14:49
+
+#### [Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.](https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 12:26
+
+#### [After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom](https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 12:09
+
+#### [The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.](https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 11:51
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [US tech stocks rise at end of bruising month](https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 16:01
+
+#### [Sarkozy loses appeal in Libyan corruption case](https://www.ft.com/content/63307125-7b79-4d9d-9d6f-ace96a7b0593?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 15:59
+
+#### [Anthropic delays next model launch to improve safety](https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 15:02
+
+#### [Trump family’s WLFI token sinks to record low amid scrutiny of financing](https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 14:53
+
+#### [Spain’s coalition talks to hinge on far-right immigration demands](https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 14:10
+
+#### [Eni to build world’s largest floating LNG project in race to diversify supplies](https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 14:06
+
+#### [Europe’s far right will not revive fascism](https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 12:30
+
+#### [Nvidia’s Huang heads to Washington facing tough questions](https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 11:00
+
+#### [Saudi Arabia at war](https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 05:00
+
+#### [Warsh needs to end the ‘Fed put’](https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 05:00
+
+#### [The brawny ‘man of action’ who beat Sánchez](https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 04:23
 
 ---
 

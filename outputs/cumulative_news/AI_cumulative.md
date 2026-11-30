@@ -1,7 +1,120 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-11-30 03:59
+**最后更新时间**: 2026-11-30 16:38
+
+---
+
+## 🆕 最新更新 (2026-11-30 16:38)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷](https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html)
+**发布时间**: 2026-11-30 21:20
+
+#### [FAST 最佳论文得主、微软亚研刘璟，将入职犹他大学，正招募 PhD 和 RA](https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html)
+**发布时间**: 2026-11-30 18:58
+
+#### [港科大张军：空间智能攻克「看不见的信号」，预测误差降幅达 76.7%](https://www.leiphone.com/category/academic/5ADg9nrwtl0sHCAe.html)
+**发布时间**: 2026-11-30 18:46
+
+#### [空调巨头涌向AI机房，液冷市场要变天了？](https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html)
+**发布时间**: 2026-11-30 17:32
+
+#### [等不来合适的边缘算力，图像传感器巨头思特威决定孵化子公司威云创达自己造](https://www.leiphone.com/category/chips/B6dJ2sBYAm3IwQd9.html)
+**发布时间**: 2026-11-30 16:54
+
+#### [阿里Accio启动品牌AI共建：120余家品牌举手加入，共建全球增长方案](https://www.leiphone.com/category/industrynews/KF7WUEOJcvm8gAxU.html)
+**发布时间**: 2026-11-30 16:40
+
+#### [扛住手榴弹爆炸，广汽弹匣电池3.0刷新“不起火”边界](https://www.leiphone.com/category/industrynews/NnkCQ4VHIfixzIKq.html)
+**发布时间**: 2026-11-30 16:38
+
+#### [蔚来三品牌首次同台广州车展，一套技术体系如何支撑三种产品？](https://www.leiphone.com/category/transportation/5ERbt5juXvzEZerm.html)
+**发布时间**: 2026-11-30 16:30
+
+#### [零跑Lafa5在广州车展换新，十万元级纯电轿跑开始比什么？](https://www.leiphone.com/category/transportation/NDQt2eoCUCFoQgeT.html)
+**发布时间**: 2026-11-30 16:14
+
+#### [从AURA到十万元级纯电SUV，奇瑞风云如何把设计变成产品竞争力？](https://www.leiphone.com/category/transportation/ZwpnbB1Ks0b7cQ51.html)
+**发布时间**: 2026-11-30 15:58
+
+#### [智己把全线控底盘铺向全系，9系旗舰的技术竞争走向哪里？](https://www.leiphone.com/category/transportation/juZ0qxthcAM24aBO.html)
+**发布时间**: 2026-11-30 15:25
+
+#### [搭配宁德40.9度大电池与 Momenta R7智驾，东风日产NX7限时价11.99万元起](https://www.leiphone.com/category/transportation/4IgWS6KVQEkMmre3.html)
+**发布时间**: 2026-11-30 15:20
+
+#### [第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办](https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html)
+**发布时间**: 2026-11-30 14:58
+
+#### [星途向上，奇瑞的技术家底如何变成品牌身价？](https://www.leiphone.com/category/transportation/zoCvlaQatYtsUSdl.html)
+**发布时间**: 2026-11-30 14:50
+
+#### [巢匠推出桌面工业级智能 CNC，NestWorks C500 京东早鸟价34,999](https://www.leiphone.com/category/industrynews/8qd4GM3qhP2HOdCI.html)
+**发布时间**: 2026-11-30 14:46
+
+#### [问界新M7亮相2026广州车展 ，搭载800V+整车一体L3级架构](https://www.leiphone.com/category/industrynews/6SJppaQAB460X5Fn.html)
+**发布时间**: 2026-11-30 13:30
+
+#### [广汽传祺开辟智混新品类  明年将推三款HEV+车型](https://www.leiphone.com/category/industrynews/Ghv5XUTO4VENZ0i0.html)
+**发布时间**: 2026-11-30 13:00
+
+#### [800V碳化硅平台+5秒级破百，荣威家越07纯电版限时权益价13.28万元起](https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html)
+**发布时间**: 2026-11-30 12:32
+
+#### [解读丨鸿蒙终端破亿，华为下一步如何落子？](https://www.leiphone.com/category/industrynews/kkxY7HaT0SLMVMqJ.html)
+**发布时间**: 2026-11-30 12:05
+
+#### [小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市](https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html)
+**发布时间**: 2026-11-30 11:47
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)
+**发布时间**: 2026-11-30 16:17
+
+#### [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+**发布时间**: 2026-11-30 15:10
+
+#### [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
+**发布时间**: 2026-11-30 13:56
+
+#### [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
+**发布时间**: 2026-11-30 11:16
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕](https://www.qbitai.com/2026/11/513962.html)
+**发布时间**: 2026-11-30 14:43
+
+#### [70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时](https://www.qbitai.com/2026/11/513919.html)
+**发布时间**: 2026-11-30 08:52
+
+#### [百川智能携手国家超算济南中心助力山东医疗健康数智化升级](https://www.qbitai.com/2026/11/513915.html)
+**发布时间**: 2026-11-30 08:37
+
+#### [从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径](https://www.qbitai.com/2026/11/513878.html)
+**发布时间**: 2026-11-30 07:57
+
+#### [中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座](https://www.qbitai.com/2026/11/513872.html)
+**发布时间**: 2026-11-30 07:03
+
+#### [物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场](https://www.qbitai.com/2026/11/513865.html)
+**发布时间**: 2026-11-30 06:34
+
+#### [马斯克围观“Claude攻破RSA”，反转了](https://www.qbitai.com/2026/11/513838.html)
+**发布时间**: 2026-11-30 06:06
+
+#### [刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果](https://www.qbitai.com/2026/11/513824.html)
+**发布时间**: 2026-11-30 03:49
+
+#### [范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope](https://www.qbitai.com/2026/11/513820.html)
+**发布时间**: 2026-11-30 03:41
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [A new model helps AI and humans team up effectively](https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130)
+**发布时间**: 2026-11-30 00:00
 
 ---
 

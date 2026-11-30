@@ -1,7 +1,134 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-30 04:01
+**最后更新时间**: 2026-11-30 16:40
+
+---
+
+## 🆕 最新更新 (2026-11-30 16:40)
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [腾讯想对豆包，再来一次「偷袭珍珠港」](http://www.geekpark.net/news/374702)
+**发布时间**: 2026-11-30 22:14
+
+#### [GLM-5.4 实测：Loop 给大模型带来了什么](http://www.geekpark.net/news/374703)
+**发布时间**: 2026-11-30 22:10
+
+#### [体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新](http://www.geekpark.net/news/374701)
+**发布时间**: 2026-11-30 22:05
+
+#### [全世界的密码学专家，被 AI 吓「应激」了](http://www.geekpark.net/news/374698)
+**发布时间**: 2026-11-30 20:52
+
+#### [一家百年美妆公司的科技长期主义](http://www.geekpark.net/news/374687)
+**发布时间**: 2026-11-30 16:35
+
+#### [三十而立前夜, 广汽在广州车展交了一份怎样的答卷?](http://www.geekpark.net/news/374676)
+**发布时间**: 2026-11-30 15:28
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [第三季度扣非由盈转亏后，中南文化转型按下加速键 | 并购一线](https://www.tmtpost.com/8223562.html)
+**发布时间**: 2026-11-30 21:31
+
+#### [美团与字节豆包必有一战](https://www.tmtpost.com/8222323.html)
+**发布时间**: 2026-11-30 20:27
+
+#### [牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态](https://www.tmtpost.com/8222638.html)
+**发布时间**: 2026-11-30 20:27
+
+#### [临床CRO：风何时来？](https://www.tmtpost.com/8222519.html)
+**发布时间**: 2026-11-30 20:22
+
+#### [腾讯发布语音助手，AI下半场，大家都不敲键盘了？](https://www.tmtpost.com/8222934.html)
+**发布时间**: 2026-11-30 20:17
+
+#### [从固态电池到换电生态，北汽在下一轮技术竞争中押注什么？](https://www.tmtpost.com/8222896.html)
+**发布时间**: 2026-11-30 20:10
+
+#### [核药争夺战：先通医药的8家劲敌，诺华、礼来、东诚、恒瑞……](https://www.tmtpost.com/8222881.html)
+**发布时间**: 2026-11-30 20:07
+
+#### [腾讯Chatterfly：语音助手只落一格，清醒的边界还是天花板？](https://www.tmtpost.com/8222773.html)
+**发布时间**: 2026-11-30 20:06
+
+#### [三星首款人形机器人曝光：灵巧手复用折叠屏铰链工艺](https://www.tmtpost.com/8222781.html)
+**发布时间**: 2026-11-30 20:06
+
+#### [明阳智能终止德华芯片收购，十个月跨界航天并购终折戟](https://www.tmtpost.com/8223106.html)
+**发布时间**: 2026-11-30 19:38
+
+#### [慧博云通走出20cm两连板，“蛇吞象”式并购切入华为算力遭问询](https://www.tmtpost.com/8223389.html)
+**发布时间**: 2026-11-30 19:32
+
+#### [咖啡店都开始卷时间了](https://www.tmtpost.com/8223133.html)
+**发布时间**: 2026-11-30 18:13
+
+#### [买份炸鸡结果号没了，谷歌封号“乌龙”引马斯克怒批](https://www.tmtpost.com/8223066.html)
+**发布时间**: 2026-11-30 18:13
+
+#### [用一次非劣效试验，GSK重塑IL-5赛道竞争门槛](https://www.tmtpost.com/8223101.html)
+**发布时间**: 2026-11-30 18:13
+
+#### [《流浪地球2》背后的机器人公司IPO ，90 后博士干出全球第一](https://www.tmtpost.com/8222972.html)
+**发布时间**: 2026-11-30 18:13
+
+#### [用AI短剧做投教，国金证券们忙着“打捞海水过滤器”](https://www.tmtpost.com/8223090.html)
+**发布时间**: 2026-11-30 18:12
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了](https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 18:10
+
+#### [年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？](https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 17:45
+
+#### [别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍](https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 15:34
+
+#### [被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！](https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 15:18
+
+#### [让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践](https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 14:39
+
+#### [Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent](https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 14:19
+
+#### [每个 Pod 一台虚拟机，亚马逊云科技用密度换隔离值得吗？](https://www.infoq.cn/article/Oeojp7DL2UKxZQAvl450?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 14:00
+
+#### [Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场](https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 13:00
+
+#### [禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用](https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 12:00
+
+#### [一个代理打通多种数据源：Snowflake DCP 跨环境数据库连接实战 ｜ 技术实践](https://www.infoq.cn/article/lMhG6tQmOuc62XJVqEaZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 16:00
+
+#### [Agent 的快思考与慢思考：决策模型如何加速响应 ｜ 技术实践](https://www.infoq.cn/article/K7VIeR6Zx9TtE019AlYH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 12:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派评 | 近期值得关注的 App](https://sspai.com/post/119811)
+**发布时间**: 2026-11-30 17:47
+
+#### [秋冬的甜与糯：南瓜和栗子的 13 道食谱](https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days)
+**发布时间**: 2026-11-30 17:30
+
+#### [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669)
+**发布时间**: 2026-11-30 14:57
+
+#### [思维导图：要自己「画」，不要「读」别人的](https://sspai.com/post/119533)
+**发布时间**: 2026-11-30 11:13
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [民间大神移植《GTA 6》进度已经到 90% 了，这几个 GitHub 项目关注一下。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538913&idx=1&sn=5c8dac0776a4d4d4a04541f8f4b1ea34)
+**发布时间**: 2026-11-30 11:43
 
 ---
 
