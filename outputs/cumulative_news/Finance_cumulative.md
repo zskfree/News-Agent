@@ -1,7 +1,30 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-29 14:01
+**最后更新时间**: 2026-11-30 04:01
+
+---
+
+## 🆕 最新更新 (2026-11-30 04:01)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Tech stocks climb as South Korea readies $15bn backstop fund](https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 03:14
+
+#### [Spain’s far right wins chance to govern as Sánchez defeated](https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 00:47
+
+#### [Spanish rightward shift sets tone for Europe’s election supercycle](https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1)
+**发布时间**: 2026-11-30 00:14
+
+#### [British official’s consultancy worked with fake C4 supplier](https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 21:00
+
+#### [Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower](https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 15:52
+
+#### [Switzerland votes to ease strict arms export laws](https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1)
+**发布时间**: 2026-11-29 14:57
 
 ---
 

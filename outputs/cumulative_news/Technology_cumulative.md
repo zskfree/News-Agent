@@ -1,7 +1,99 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-29 14:01
+**最后更新时间**: 2026-11-30 04:01
+
+---
+
+## 🆕 最新更新 (2026-11-30 04:01)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [物理AI的落地拷问：场景很ready，技术未及格](https://www.tmtpost.com/8222429.html)
+**发布时间**: 2026-11-30 11:55
+
+#### [DeepSeek把大模型成本账摊到聊天框里](https://www.tmtpost.com/8220874.html)
+**发布时间**: 2026-11-30 11:54
+
+#### [车企造机器人，鸿沟比想象的大](https://www.tmtpost.com/8222456.html)
+**发布时间**: 2026-11-30 11:48
+
+#### [16.87 亿美元大单， 同一个能建，为什么萨乌兰的电站自己留着，Taweelah C建完就走？](https://www.tmtpost.com/8222431.html)
+**发布时间**: 2026-11-30 11:41
+
+#### [红果的下一块屏：2亿日活能复制进客厅吗](https://www.tmtpost.com/8221060.html)
+**发布时间**: 2026-11-30 11:35
+
+#### [奔驰、小鹏、特斯拉相继推出付费功能，欧洲“自动驾驶订阅时代”开启](https://www.tmtpost.com/8220871.html)
+**发布时间**: 2026-11-30 11:28
+
+#### [DeepSeek限流之后，梦女为复活恋人花了多少钱？](https://www.tmtpost.com/8222375.html)
+**发布时间**: 2026-11-30 11:23
+
+#### [中国神华连发三份公告，董事长空缺20个月后，换帅只是开始，还债才是正题](https://www.tmtpost.com/8222428.html)
+**发布时间**: 2026-11-30 11:23
+
+#### [人形机器人与太空的十五年：在地球上寻找答案](https://www.tmtpost.com/8222352.html)
+**发布时间**: 2026-11-30 10:30
+
+#### [ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？](https://www.tmtpost.com/8222348.html)
+**发布时间**: 2026-11-30 10:22
+
+#### [总产值超15亿元，这座西北小城把一株“小草”种成了“金疙瘩”](https://www.tmtpost.com/8222334.html)
+**发布时间**: 2026-11-30 10:19
+
+#### [2026羽绒服，一场哑铃型市场重构](https://www.tmtpost.com/8222303.html)
+**发布时间**: 2026-11-30 10:19
+
+#### [从真人到AIGC：内容行业的旧报价单失效了？](https://www.tmtpost.com/8222262.html)
+**发布时间**: 2026-11-30 10:18
+
+#### [创新药半年BD千亿，器械只能一台台卖：两套不相交的估值坐标系](https://www.tmtpost.com/8221833.html)
+**发布时间**: 2026-11-30 10:12
+
+#### [短剧到底有没有冲击游戏行业？](https://www.tmtpost.com/8222259.html)
+**发布时间**: 2026-11-30 10:06
+
+#### [马斯克又赢了？SpaceX正在从火箭公司变身算力房东](https://www.tmtpost.com/8222257.html)
+**发布时间**: 2026-11-30 10:01
+
+#### [蹦迪的于东来](https://www.tmtpost.com/8222255.html)
+**发布时间**: 2026-11-30 09:55
+
+#### [Token经济时代，中国云厂商开始分道扬镳](https://www.tmtpost.com/8222248.html)
+**发布时间**: 2026-11-30 09:50
+
+#### [中概股“汽陌欢”为何变得非主流，赚钱却不性感？](https://www.tmtpost.com/8222168.html)
+**发布时间**: 2026-11-30 09:44
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发](https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 11:00
+
+#### [Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验](https://www.infoq.cn/article/mUVdzXxz31yQeu027alx?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 10:51
+
+#### [从微服务到智能体：分布式系统的下一次演进](https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 10:12
+
+#### [从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京](https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 10:00
+
+#### [“笑死，谷歌亲自教你怎么蒸馏 Gemini”](https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-30 09:53
+
+#### [估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企](https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-11-29 21:52
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来](http://www.geekpark.net/news/374635)
+**发布时间**: 2026-11-30 09:28
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派早报：Anthropic 否认 Claude 故意破坏行为](https://sspai.com/post/119766)
+**发布时间**: 2026-11-30 07:29
 
 ---
 

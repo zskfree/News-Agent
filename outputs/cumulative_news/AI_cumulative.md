@@ -1,7 +1,34 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-11-29 13:59
+**最后更新时间**: 2026-11-30 03:59
+
+---
+
+## 🆕 最新更新 (2026-11-30 03:59)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息](https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html)
+**发布时间**: 2026-11-30 09:36
+
+#### [海尔大暖通整合效应显现：1+1大于2](https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html)
+**发布时间**: 2026-11-30 08:02
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-11-30日刊](https://hex2077.dev/docs/2026-11/2026-11-30/)
+**发布时间**: 2026-11-30 03:46
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [3年20倍，自动驾驶卡车开始收「复利」](https://www.qbitai.com/2026/11/513789.html)
+**发布时间**: 2026-11-30 00:41
+
+#### [o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”](https://www.qbitai.com/2026/11/513767.html)
+**发布时间**: 2026-11-29 14:27
+
+#### [无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力](https://www.qbitai.com/2026/11/513753.html)
+**发布时间**: 2026-11-29 14:27
 
 ---
 
