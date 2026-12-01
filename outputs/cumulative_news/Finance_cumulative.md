@@ -1,7 +1,77 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-30 16:40
+**最后更新时间**: 2026-12-01 11:35
+
+---
+
+## 🆕 最新更新 (2026-12-01 11:35)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?](https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories)
+**发布时间**: 2026-12-01 11:15
+
+#### [One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving](https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories)
+**发布时间**: 2026-12-01 11:11
+
+#### [Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.](https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-01 10:50
+
+#### [‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.](https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-01 10:15
+
+#### [Hugh Jackman finds a buyer for New York apartment listed for $29 million](https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-01 10:03
+
+#### [My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?](https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 22:30
+
+#### [Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.](https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 22:29
+
+#### [This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda](https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 22:08
+
+#### [These were the worst-performing stocks during a November marked by market mood swings](https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories)
+**发布时间**: 2026-11-30 21:56
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Prada Group changes its name to 1913](https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 11:07
+
+#### [US population set to fall after Trump’s immigration crackdown](https://www.ft.com/content/6073030f-fc0a-4e49-950f-9ec55ac6aeea?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 11:00
+
+#### [Trump’s big healthcare cuts begin to bite](https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8)
+**发布时间**: 2026-12-01 11:00
+
+#### [Ford to end German car production after 100-year history](https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 10:51
+
+#### [Eurozone inflation eases to 3.7% in November](https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 10:43
+
+#### [Lagarde set to be named World Economic Forum chair](https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 10:35
+
+#### [Anthropic discovers theoretical way to solve complex maths used in encryption](https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 08:36
+
+#### [How AI became the biggest threat to global finance](https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 07:26
+
+#### [The mysterious downfall of Shanghai’s party boss](https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 07:08
+
+#### [OpenAI investor doubts grow over valuation and cash needs](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 05:00
+
+#### [Trump is making his tariff wall impossible to dismantle](https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f)
+**发布时间**: 2026-12-01 05:00
+
+#### [Why Deutsche Bank’s CEO should not rest easy](https://www.ft.com/content/d589477c-7108-4827-a6c6-91307e700f79?syn-25a6b1a6=1)
+**发布时间**: 2026-12-01 05:00
 
 ---
 

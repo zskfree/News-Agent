@@ -1,7 +1,146 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-11-30 16:40
+**最后更新时间**: 2026-12-01 11:35
+
+---
+
+## 🆕 最新更新 (2026-12-01 11:35)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [一场国资体系内的资产迁徙：亏损的广百股份欲掏10.67亿元收控股股东资产 | 并购一线](https://www.tmtpost.com/8224491.html)
+**发布时间**: 2026-12-01 19:18
+
+#### [具身智能挤了一年泡沫，还剩什么？](https://www.tmtpost.com/8224024.html)
+**发布时间**: 2026-12-01 18:51
+
+#### [这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点](https://www.tmtpost.com/8223971.html)
+**发布时间**: 2026-12-01 18:39
+
+#### [蚂蚁灵波掉下来的85%](https://www.tmtpost.com/8216474.html)
+**发布时间**: 2026-12-01 18:38
+
+#### [中国药王的诞生，还差最后一步](https://www.tmtpost.com/8223941.html)
+**发布时间**: 2026-12-01 18:38
+
+#### [同一度电，有人算出 1 美元，有人算出 1000 美元](https://www.tmtpost.com/8223576.html)
+**发布时间**: 2026-12-01 18:17
+
+#### [7万店之后，零食赛道是“印钞机”还是“绞肉机”？](https://www.tmtpost.com/8223660.html)
+**发布时间**: 2026-12-01 18:17
+
+#### [百度开始分红了，工程师还在出走](https://www.tmtpost.com/8223836.html)
+**发布时间**: 2026-12-01 18:17
+
+#### [HALI BUTTONS 宣布完成近千万美元天使轮融资](https://www.tmtpost.com/8224096.html)
+**发布时间**: 2026-12-01 18:05
+
+#### [国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法](https://www.tmtpost.com/8223860.html)
+**发布时间**: 2026-12-01 18:04
+
+#### [10家公司才拿到12亿，脑机企业如何活到下一个融资节点？](https://www.tmtpost.com/8223545.html)
+**发布时间**: 2026-12-01 18:01
+
+#### [“宫斗”开始了，黄仁勋连发两记大招](https://www.tmtpost.com/8224176.html)
+**发布时间**: 2026-12-01 18:01
+
+#### [民生健康拟控股英珞维，持续多元布局押注儿童营养谋第二曲线](https://www.tmtpost.com/8224199.html)
+**发布时间**: 2026-12-01 17:29
+
+#### [养老院在退场，大厂在进场](https://www.tmtpost.com/8223525.html)
+**发布时间**: 2026-12-01 16:14
+
+#### [白酒生意，“卷”向女性](https://www.tmtpost.com/8223467.html)
+**发布时间**: 2026-12-01 16:10
+
+#### [AI杀入小红书：不出门、花9块6，“AI探店博主”是怎么悄悄起号赚钱的？](https://www.tmtpost.com/8223342.html)
+**发布时间**: 2026-12-01 16:10
+
+#### [5:4:1落定，外卖大战进入“非餐时间”](https://www.tmtpost.com/8223319.html)
+**发布时间**: 2026-12-01 16:10
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [AI 产品上线后，第一批用户从哪里来？](https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 18:59
+
+#### [万人奔赴大会的台前幕后 ｜极客邦开放日](https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 16:55
+
+#### [中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？](https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 15:29
+
+#### [对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”](https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 15:02
+
+#### [AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体](https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 14:11
+
+#### [用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师](https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 14:00
+
+#### [早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1](https://www.infoq.cn/article/8jgQZPlA5o7NQmuxbEyg?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 13:48
+
+#### [阶跃发布新一代旗舰模型 Step 5！采用稀疏MoE架构，总参约600B](https://www.infoq.cn/article/hL8iKSwtz4mQ1Vjf3T5W?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 13:45
+
+#### [模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑](https://www.infoq.cn/article/y4HX42UICFaJpPV1rkhE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 13:00
+
+#### [支持 200 多项服务，CloudFormation 测试通过率却不到五分之一：AWS Emulator 能替代 LocalStack 吗？](https://www.infoq.cn/article/IN2duNcU6q4e1E8pRv8Q?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 12:00
+
+#### [GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量](https://www.infoq.cn/article/2lD2HAAcxyIiD3tkx6KI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 11:00
+
+#### [AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk](https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 10:43
+
+#### [智能体系统的风险归因与防御｜AICon北京](https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 10:00
+
+#### [Cloudflare 的后量子 GeoKey Manager 进入封闭测试阶段，暂不支持基于属性加密](https://www.infoq.cn/article/CYZFjG3K0zKY5Wb7CWf8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 10:00
+
+#### [Rust 版本号迈入三位数，等了十年的Never类型终于落地](https://www.infoq.cn/article/HpY0MsOXewp2AhGzWXyV?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 09:58
+
+#### [.NET MAUI 11 默认改用 CoreCLR，Android x86 支持退场：升级要注意什么？](https://www.infoq.cn/article/9hD4HayGOLc0XKS1kNQk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 09:35
+
+#### [当 Agent 开发的门槛越来越低，企业规模化应用的门槛在哪里？](https://www.infoq.cn/article/KLWAP1ueDfRiiSuN23lX?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 09:00
+
+#### [产品缺客户？企业缺产品？极客绽放加速器全球招募启动！](https://www.infoq.cn/article/xzBbxz7LttgXmpbMLcxV?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-01 08:18
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧](https://sspai.com/post/119862)
+**发布时间**: 2026-12-01 17:08
+
+#### [往返日本数次，这是我的东京购物地图](https://sspai.com/post/119848)
+**发布时间**: 2026-12-01 15:00
+
+#### [怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA](https://sspai.com/post/119006)
+**发布时间**: 2026-12-01 10:58
+
+#### [派早报：英伟达扩大国家安全与出口管制合规措施等](https://sspai.com/post/119840)
+**发布时间**: 2026-12-01 08:21
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速](http://www.geekpark.net/news/374731)
+**发布时间**: 2026-12-01 13:58
+
+#### [与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道](http://www.geekpark.net/news/374705)
+**发布时间**: 2026-12-01 08:20
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [推荐 11 个本月火火火火的 GitHub 开源项目，尤其是第 9 个。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538925&idx=1&sn=94419586bfd335e3b4b341787692ea1b)
+**发布时间**: 2026-12-01 11:52
 
 ---
 

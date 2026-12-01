@@ -1,7 +1,157 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-11-30 16:38
+**最后更新时间**: 2026-12-01 11:32
+
+---
+
+## 🆕 最新更新 (2026-12-01 11:32)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [字节跳动发布音频创作模型Seed Audio 1.5](https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html)
+**发布时间**: 2026-12-01 15:17
+
+#### [豆包工作独家接入即梦插件，上下文直接调用，视听创作全流程更顺畅](https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html)
+**发布时间**: 2026-12-01 15:11
+
+#### [TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管](https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html)
+**发布时间**: 2026-12-01 15:08
+
+#### [少年AI终端：在儿童手表和智能手机间劈开全新赛道](https://www.leiphone.com/category/industrynews/Khyc7evyhxY4fdqn.html)
+**发布时间**: 2026-12-01 14:55
+
+#### [未来5年计划投入100亿元，OBSBOT寻影加码影像自动化](https://www.leiphone.com/category/industrynews/YJHcDHBOr1oK2GuY.html)
+**发布时间**: 2026-12-01 14:15
+
+#### [量价齐升破百万，行业预测极氪或将放缓追求销量增速](https://www.leiphone.com/category/industrynews/sSYZ4AUQqijsIk5S.html)
+**发布时间**: 2026-12-01 13:57
+
+#### [字节跳动语音合成模型Seed TTS 3.0发布](https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html)
+**发布时间**: 2026-12-01 13:46
+
+#### [北京现代接入宁德时代换电，合资品牌打响“中国方案”反击战](https://www.leiphone.com/category/transportation/ofQJpIsElbiPL8q0.html)
+**发布时间**: 2026-12-01 13:03
+
+#### [八百年甲路伞，搭上拼多多进村的快递车](https://www.leiphone.com/category/industrynews/zNxc5OYs9FcWtkv2.html)
+**发布时间**: 2026-12-01 11:35
+
+#### [百度开源文心Unlimited SVG，像人一样画出原始图像，0.5B 本地一键跑](https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html)
+**发布时间**: 2026-12-01 11:26
+
+#### [后摩智能论文入选芯片界"奥林匹克"ISSCC 2027 ,系大陆企业级存算一体芯片首篇](https://www.leiphone.com/category/industrynews/X3G25FrBHrzCAVI2.html)
+**发布时间**: 2026-12-01 11:15
+
+#### [热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测](https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html)
+**发布时间**: 2026-12-01 10:51
+
+#### [阿里的 Qwen4-Max 能当我们的炒股搭子吗？我们真金白银做了一场测试](https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html)
+**发布时间**: 2026-12-01 10:50
+
+#### [DeepSeek 让 AI 管理 AI，我们实测了super-agent：谁来监督AI「总管」？](https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html)
+**发布时间**: 2026-12-01 10:48
+
+#### [杨植麟的 Taste，梁文锋的克制：Kimi 与 DeepSeek 开始换打法](https://www.leiphone.com/category/yanxishe/qBGJoe6Fbp3l0JpP.html)
+**发布时间**: 2026-12-01 10:46
+
+#### [实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量](https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html)
+**发布时间**: 2026-12-01 10:43
+
+#### [姚顺雨带队近一年，腾讯混元追上来了吗？我们实测了Hy4](https://www.leiphone.com/category/yanxishe/NdUwajJCKIlUG9Bg.html)
+**发布时间**: 2026-12-01 10:41
+
+#### [Kimi K3.1 Pro 深度实测：理科满分，文科稍逊一筹](https://www.leiphone.com/category/yanxishe/ZYTi1W6UBP6isY73.html)
+**发布时间**: 2026-12-01 10:39
+
+#### [29岁曾妍背后，字节正在组建一支怎样的AI军团？](https://www.leiphone.com/category/yanxishe/0885f0uZrZc4RiQV.html)
+**发布时间**: 2026-12-01 10:38
+
+#### [新规落地电视开机仍有广告！小米、海信、海尔等厂商集体回应；英伟达董事会被曝考虑扩容或换人；网传奈雪的茶创始人资不抵税，回应来了](https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html)
+**发布时间**: 2026-12-01 08:44
+
+### 📰 来源: [NVIDIA AI Blog](https://blogs.nvidia.com/feed/)
+
+#### [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)
+**发布时间**: 2026-12-01 10:00
+
+#### [NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit](https://blogs.nvidia.com/blog/geonemo-open-toolkit/)
+**发布时间**: 2026-12-01 10:00
+
+#### [NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources](https://blogs.nvidia.com/blog/genesis-mission-fusion-research/)
+**发布时间**: 2026-12-01 10:00
+
+#### [Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)
+**发布时间**: 2026-12-01 10:00
+
+#### [From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)
+**发布时间**: 2026-12-01 10:00
+
+#### [America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers](https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/)
+**发布时间**: 2026-12-01 10:00
+
+#### [NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks](https://blogs.nvidia.com/blog/open-model-risk-management-framework/)
+**发布时间**: 2026-12-01 10:00
+
+#### [NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction](https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/)
+**发布时间**: 2026-12-01 10:00
+
+#### [NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device](https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/)
+**发布时间**: 2026-12-01 10:00
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片](https://www.qbitai.com/2026/12/514193.html)
+**发布时间**: 2026-12-01 09:39
+
+#### [把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了](https://www.qbitai.com/2026/12/514133.html)
+**发布时间**: 2026-12-01 09:25
+
+#### [GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者](https://www.qbitai.com/2026/12/514127.html)
+**发布时间**: 2026-12-01 05:02
+
+#### [密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证](https://www.qbitai.com/2026/12/514115.html)
+**发布时间**: 2026-12-01 04:01
+
+#### [让物理AI走进车间，亿脑万象工业大模型在联合国全球首发](https://www.qbitai.com/2026/12/514071.html)
+**发布时间**: 2026-12-01 03:45
+
+#### [赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…](https://www.qbitai.com/2026/12/514038.html)
+**发布时间**: 2026-12-01 00:40
+
+#### [AI游戏狂飙后，我在武汉看到了游戏工业新的方向](https://www.qbitai.com/2026/12/514008.html)
+**发布时间**: 2026-12-01 00:33
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway](https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/)
+**发布时间**: 2026-12-01 07:23
+
+#### [Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code](https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/)
+**发布时间**: 2026-12-01 06:15
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-01日刊](https://hex2077.dev/docs/2026-12/2026-12-01/)
+**发布时间**: 2026-12-01 02:38
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+**发布时间**: 2026-11-30 22:15
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Bringing climate risk into focus with GenFocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/)
+**发布时间**: 2026-11-30 19:25
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
+**发布时间**: 2026-11-30 18:55
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”](https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130)
+**发布时间**: 2026-11-30 16:00
 
 ---
 
