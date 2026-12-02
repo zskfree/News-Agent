@@ -1,7 +1,83 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-01 11:35
+**最后更新时间**: 2026-12-02 18:04
+
+---
+
+## 🆕 最新更新 (2026-12-02 18:04)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?](https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 18:00
+
+#### [Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.](https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 17:47
+
+#### [Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died](https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 17:29
+
+#### [‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?](https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 16:15
+
+#### [High mortgage rates are hurting sales of engagement rings, major jeweler says](https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 16:00
+
+#### [Is it rude to ask people to give me cash — and only cash — this Christmas?](https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 15:30
+
+#### [I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?](https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 15:15
+
+#### [Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life](https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 14:43
+
+#### [‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market](https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 13:40
+
+#### [My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?](https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories)
+**发布时间**: 2026-12-02 13:30
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Huang urges faster AI development in first public appearance since Nvidia crisis](https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 17:24
+
+#### [Google’s former top scientist raises $1.2bn for AI start-up](https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 15:01
+
+#### [Warren Buffett’s unrepeatable success](https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 14:38
+
+#### [‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes](https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 13:28
+
+#### [How did Warren Buffett stack up against the world’s mightiest hedge funds?](https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851)
+**发布时间**: 2026-12-02 13:00
+
+#### [Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’](https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 13:00
+
+#### [Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill](https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 11:17
+
+#### [Buffett proved you don’t need to be a genius to get rich](https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 11:02
+
+#### [Ukraine war risks ‘metastasising’ into other countries, warns Rubio](https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 09:55
+
+#### [The six deals that shaped Buffett’s career](https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 07:33
+
+#### [Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course](https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 05:01
+
+#### [Palantir chief’s tax residency in Liechtenstein draws scrutiny](https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 05:00
+
+#### [How the ‘Oracle of Omaha’ became the world’s greatest investor](https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1)
+**发布时间**: 2026-12-02 00:13
 
 ---
 

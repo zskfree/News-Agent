@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Tue, 01 Dec 2026 11:35:00 GMT</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 11:35:30 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 18:04:00 GMT</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:04:55 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速</title>
-      <link>http://www.geekpark.net/news/374731</link>
-      <description>&lt;![CDATA[Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 13:58:00 GMT</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374731</guid>
+      <title>从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京</title>
+      <link>https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AI 产品上线后，第一批用户从哪里来？</title>
-      <link>https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[AI 产品上线后，第一批用户从哪里来？]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 18:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&amp;utm_medium=article</guid>
+      <title>Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了</title>
+      <link>https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 19:27:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体</title>
-      <link>https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 14:11:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&amp;utm_medium=article</guid>
+      <title>技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完</title>
+      <link>https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 17:04:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1</title>
-      <link>https://www.infoq.cn/article/8jgQZPlA5o7NQmuxbEyg?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[早咖啡｜直击亚马逊云科技 re:Invent 2026 高光时刻 Day 1]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 13:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/8jgQZPlA5o7NQmuxbEyg?utm_source=rss&amp;utm_medium=article</guid>
+      <title>微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR</title>
+      <link>https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>阶跃发布新一代旗舰模型 Step 5！采用稀疏MoE架构，总参约600B</title>
-      <link>https://www.infoq.cn/article/hL8iKSwtz4mQ1Vjf3T5W?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[阶跃发布新一代旗舰模型 Step 5！采用稀疏MoE架构，总参约600B]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 13:45:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/hL8iKSwtz4mQ1Vjf3T5W?utm_source=rss&amp;utm_medium=article</guid>
+      <title>早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！</title>
+      <link>https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 10:39:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>智能体系统的风险归因与防御｜AICon北京</title>
-      <link>https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[智能体系统的风险归因与防御｜AICon北京]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&amp;utm_medium=article</guid>
+      <title>英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道</title>
+      <link>http://www.geekpark.net/news/374758</link>
+      <description>&lt;![CDATA[英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 08:26:00 GMT</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/374758</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>产品缺客户？企业缺产品？极客绽放加速器全球招募启动！</title>
-      <link>https://www.infoq.cn/article/xzBbxz7LttgXmpbMLcxV?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[产品缺客户？企业缺产品？极客绽放加速器全球招募启动！]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 08:18:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/xzBbxz7LttgXmpbMLcxV?utm_source=rss&amp;utm_medium=article</guid>
+      <title>大模型研发要放缓？两派吵起来了</title>
+      <link>https://www.tmtpost.com/8226096.html</link>
+      <description>&lt;![CDATA[大模型研发要放缓？两派吵起来了]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 17:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8226096.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>一场国资体系内的资产迁徙：亏损的广百股份欲掏10.67亿元收控股股东资产 | 并购一线</title>
-      <link>https://www.tmtpost.com/8224491.html</link>
-      <description>&lt;![CDATA[一场国资体系内的资产迁徙：亏损的广百股份欲掏10.67亿元收控股股东资产 | 并购一线]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 19:18:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8224491.html</guid>
+      <title>派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等</title>
+      <link>https://sspai.com/post/119902</link>
+      <description>&lt;![CDATA[派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 08:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/119902</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>具身智能挤了一年泡沫，还剩什么？</title>
-      <link>https://www.tmtpost.com/8224024.html</link>
-      <description>&lt;![CDATA[具身智能挤了一年泡沫，还剩什么？]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 18:51:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8224024.html</guid>
+      <title>PICO Space Pro 让我相信，MR 设备终于等到了一个好时代</title>
+      <link>https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[PICO Space Pro 让我相信，MR 设备终于等到了一个好时代]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 23:03:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点</title>
-      <link>https://www.tmtpost.com/8223971.html</link>
-      <description>&lt;![CDATA[这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点]]&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 18:39:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8223971.html</guid>
+      <title>Quick BI 数据分析智能体的可靠工程实践</title>
+      <link>https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[Quick BI 数据分析智能体的可靠工程实践]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 19:47:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
   </channel>

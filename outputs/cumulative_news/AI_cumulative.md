@@ -1,7 +1,167 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-01 11:32
+**最后更新时间**: 2026-12-02 18:02
+
+---
+
+## 🆕 最新更新 (2026-12-02 18:02)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)
+**发布时间**: 2026-12-02 18:23
+
+#### [阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂](https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html)
+**发布时间**: 2026-12-02 17:46
+
+#### [Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈](https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html)
+**发布时间**: 2026-12-02 17:44
+
+#### [ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153](https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html)
+**发布时间**: 2026-12-02 17:37
+
+#### [NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人](https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html)
+**发布时间**: 2026-12-02 17:32
+
+#### [高分拒，低分录？AAAI 2027放榜，录用率跌至13%](https://www.leiphone.com/category/private/UboslrC1S5X6Hrfq.html)
+**发布时间**: 2026-12-02 17:25
+
+#### [从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会？](https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html)
+**发布时间**: 2026-12-02 14:53
+
+#### [零跑连续5个月交付破10万辆，为什么还要认真做一台小车？](https://www.leiphone.com/category/transportation/yzlMjBtan9KPFoaC.html)
+**发布时间**: 2026-12-02 12:51
+
+#### [李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？](https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html)
+**发布时间**: 2026-12-02 12:23
+
+#### [刚刚，安谋科技与清华AIR战略合作启航，聚焦视觉感知前沿技术](https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html)
+**发布时间**: 2026-12-02 11:53
+
+#### [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html)
+**发布时间**: 2026-12-02 11:50
+
+#### [Astra 冲击下具身需要什么数据？自变量：只堆数量做不出好模型](https://www.leiphone.com/category/ai/CibWe2P4OqaoAw6A.html)
+**发布时间**: 2026-12-02 10:48
+
+#### [买得到模型，管不好数据：AI时代存储厂商的新生意](https://www.leiphone.com/category/chips/o7OMLoO2TSz75QHi.html)
+**发布时间**: 2026-12-02 10:47
+
+#### [携程发布2026年第三季度财报，入境游预订同比增长高双位数](https://www.leiphone.com/category/industrynews/FplZYOjtgz6zyhaN.html)
+**发布时间**: 2026-12-02 10:29
+
+#### [娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才](https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html)
+**发布时间**: 2026-12-02 09:20
+
+#### [乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道](https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html)
+**发布时间**: 2026-12-01 22:32
+
+#### [既做智能体又造机器人，树根科技在下一盘什么棋？](https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html)
+**发布时间**: 2026-12-01 18:30
+
+#### [地平线HSD的三年：一群人的绝地突围，和苏箐的证明之战](https://www.leiphone.com/category/transportation/smEWOSnOltaYHI4V.html)
+**发布时间**: 2026-12-01 17:58
+
+#### [独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策](https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html)
+**发布时间**: 2026-12-01 17:46
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)
+**发布时间**: 2026-12-02 15:59
+
+#### [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
+**发布时间**: 2026-12-02 15:06
+
+#### [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra)
+**发布时间**: 2026-12-01 15:50
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost](https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/)
+**发布时间**: 2026-12-02 14:24
+
+#### [Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work](https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/)
+**发布时间**: 2026-12-02 13:42
+
+#### [Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang](https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/)
+**发布时间**: 2026-12-02 13:17
+
+#### [Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass](https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/)
+**发布时间**: 2026-12-02 08:38
+
+#### [Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response](https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/)
+**发布时间**: 2026-12-02 06:54
+
+#### [Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding](https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/)
+**发布时间**: 2026-12-02 06:25
+
+#### [10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, nexos.ai and 5 More Ranked](https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/)
+**发布时间**: 2026-12-02 04:34
+
+#### [Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder](https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/)
+**发布时间**: 2026-12-01 16:09
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html)
+**发布时间**: 2026-12-02 06:22
+
+#### [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)
+**发布时间**: 2026-12-02 06:04
+
+#### [倒计时7天！一年一度的AI年度大戏，不要错过！](https://www.qbitai.com/2026/12/514391.html)
+**发布时间**: 2026-12-02 03:17
+
+#### [蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿](https://www.qbitai.com/2026/12/514369.html)
+**发布时间**: 2026-12-02 02:10
+
+#### [黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent](https://www.qbitai.com/2026/12/514331.html)
+**发布时间**: 2026-12-02 00:05
+
+#### [万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”](https://www.qbitai.com/2026/12/514312.html)
+**发布时间**: 2026-12-01 15:03
+
+#### [让怪兽在游戏中跳“闪身步”，总共分几步？](https://www.qbitai.com/2026/12/514272.html)
+**发布时间**: 2026-12-01 13:33
+
+#### [自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry](https://www.qbitai.com/2026/12/514239.html)
+**发布时间**: 2026-12-01 10:30
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-02日刊](https://hex2077.dev/docs/2026-12/2026-12-02/)
+**发布时间**: 2026-12-02 02:58
+
+### 📰 来源: [NVIDIA AI Blog](https://blogs.nvidia.com/feed/)
+
+#### [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)
+**发布时间**: 2026-12-02 01:19
+
+#### [NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/)
+**发布时间**: 2026-12-01 23:13
+
+#### [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/)
+**发布时间**: 2026-12-01 22:23
+
+#### [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+**发布时间**: 2026-12-01 22:12
+
+#### [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)
+**发布时间**: 2026-12-01 18:00
+
+### 📰 来源: [BAIR Blog](https://bair.berkeley.edu/blog/feed.xml)
+
+#### [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/)
+**发布时间**: 2026-12-02 01:00
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Children, AI, and chatbots](https://news.mit.edu/2026/children-ai-and-chatbots-1201)
+**发布时间**: 2026-12-01 17:00
+
+#### [A new form of memory helps robots learn complex skills](https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201)
+**发布时间**: 2026-12-01 16:35
 
 ---
 

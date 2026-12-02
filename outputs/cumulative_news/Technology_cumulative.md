@@ -1,7 +1,164 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-01 11:35
+**最后更新时间**: 2026-12-02 18:04
+
+---
+
+## 🆕 最新更新 (2026-12-02 18:04)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [PICO Space Pro 让我相信，MR 设备终于等到了一个好时代](https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 23:03
+
+#### [Quick BI 数据分析智能体的可靠工程实践](https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 19:47
+
+#### [云计算的客户，正在从人变成 Agent](https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 19:39
+
+#### [Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了](https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 19:27
+
+#### [AI 凶猛，还有必要做媒体吗?｜极客邦开放日](https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 17:48
+
+#### [技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完](https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 17:04
+
+#### [阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间](https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 16:22
+
+#### [黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗](https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 15:49
+
+#### [影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车](https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 15:43
+
+#### [语音大模型调用量增长背后，企业的语音需求变了](https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 14:03
+
+#### [Discord 采用 Zed 的 GPU 加速渲染框架，使用 Rust 重写桌面与移动端客户端](https://www.infoq.cn/article/9uzbbB9UVpvkRs5wgKXc?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 14:00
+
+#### [LinkedIn 借助 Apache Celeborn 将 Spark 每日 Shuffle 拉取失败量从 750 降至 20](https://www.infoq.cn/article/8UYHRlc2NzqMbquWJxcU?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 13:00
+
+#### [微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR](https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 12:00
+
+#### [Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化](https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 11:00
+
+#### [早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！](https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 10:39
+
+#### [AI Native 落地的天坑地缝：不是模型不够强，是组织装不下概率](https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 10:38
+
+#### [走出 IDE 窗口，JetBrains 把代码智能交给 Agent](https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 10:28
+
+#### [AI 越来越强，为什么你的 AI 项目还在推倒重来？](https://www.infoq.cn/article/j8ERUAmIZqBHeOeNHymi?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 10:19
+
+#### [从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京](https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 10:00
+
+#### [LLM 可靠性分层机制实测：准确率、有效产出率与验证机制的局限](https://www.infoq.cn/article/QvSJ0tyVuUJ8bK4ZxkO2?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-02 10:00
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者](http://www.geekpark.net/news/374815)
+**发布时间**: 2026-12-02 21:17
+
+#### [机器人开始求签了，年轻人还想让它干点什么？](http://www.geekpark.net/news/374784)
+**发布时间**: 2026-12-02 12:16
+
+#### [英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道](http://www.geekpark.net/news/374758)
+**发布时间**: 2026-12-02 08:26
+
+#### [1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线](http://www.geekpark.net/news/374753)
+**发布时间**: 2026-12-01 22:31
+
+#### [互相猜忌的硅谷，又一起给 AI「自进化」喊刹车](http://www.geekpark.net/news/374752)
+**发布时间**: 2026-12-01 21:28
+
+#### [在手机上做 AI 视频，LibTV APP 真让我玩爽了](http://www.geekpark.net/news/374751)
+**发布时间**: 2026-12-01 20:01
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [阳光电源估值逻辑再审视：储能溢价退潮，大象转身待新锚](https://www.tmtpost.com/8226316.html)
+**发布时间**: 2026-12-02 18:49
+
+#### [通用电梯拟2.31亿控股凡贤电子，主业连亏下跨界电感设备，四成股权质押担保业绩补偿](https://www.tmtpost.com/8225911.html)
+**发布时间**: 2026-12-02 18:41
+
+#### [试水付费会员，TikTok Shop走向传统电商腹地](https://www.tmtpost.com/8225708.html)
+**发布时间**: 2026-12-02 18:20
+
+#### [刘强东不下牌桌](https://www.tmtpost.com/8225024.html)
+**发布时间**: 2026-12-02 18:20
+
+#### [顶豪家族的妻子：Lori的沉默，与吴明华的独立](https://www.tmtpost.com/8226292.html)
+**发布时间**: 2026-12-02 18:20
+
+#### [蔚来李斌夫妇都不想下牌桌](https://www.tmtpost.com/8224708.html)
+**发布时间**: 2026-12-02 18:20
+
+#### [2001年旧服务器白菜价甩卖，2026年旧显卡租金翻倍](https://www.tmtpost.com/8224763.html)
+**发布时间**: 2026-12-02 18:20
+
+#### [被华为统治的阔直板：安卓为什么迟了半年？](https://www.tmtpost.com/8225433.html)
+**发布时间**: 2026-12-02 18:14
+
+#### [茅台就差给张雪定制一款摩托车白酒了](https://www.tmtpost.com/8226248.html)
+**发布时间**: 2026-12-02 18:14
+
+#### [黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀](https://www.tmtpost.com/8226288.html)
+**发布时间**: 2026-12-02 18:14
+
+#### [北京朝阳合生汇，餐饮名利场的生存图鉴](https://www.tmtpost.com/8226165.html)
+**发布时间**: 2026-12-02 18:03
+
+#### [巴菲特并非圣人：一位商业传奇的三次争议](https://www.tmtpost.com/8225941.html)
+**发布时间**: 2026-12-02 18:03
+
+#### [前安克CMO海外淘金，卖了百万后，“钱景”在哪？](https://www.tmtpost.com/8225727.html)
+**发布时间**: 2026-12-02 18:03
+
+#### [AI四周年，人类在焦虑什么？](https://www.tmtpost.com/8226200.html)
+**发布时间**: 2026-12-02 17:57
+
+#### [巴菲特走了，在一个所有人都急着押注未来的时代](https://www.tmtpost.com/8226144.html)
+**发布时间**: 2026-12-02 17:57
+
+#### [乐清 1940 亿元的家底，六成以上的增长来自同一个行业](https://www.tmtpost.com/8226150.html)
+**发布时间**: 2026-12-02 17:56
+
+#### [巴菲特给AI时代留下的最扎心一课](https://www.tmtpost.com/8226128.html)
+**发布时间**: 2026-12-02 17:56
+
+#### [大模型研发要放缓？两派吵起来了](https://www.tmtpost.com/8226096.html)
+**发布时间**: 2026-12-02 17:56
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)
+**发布时间**: 2026-12-02 17:31
+
+#### [久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验](https://sspai.com/post/119867)
+**发布时间**: 2026-12-02 11:37
+
+#### [派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等](https://sspai.com/post/119902)
+**发布时间**: 2026-12-02 08:56
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [外网热议的匿名模型揭晓了，阶跃 Step 5 模型用着不烧心。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538939&idx=1&sn=48d7f0ef709db48c616ca5d7ebc0fb38)
+**发布时间**: 2026-12-02 15:34
 
 ---
 
