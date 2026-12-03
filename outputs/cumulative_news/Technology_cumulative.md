@@ -1,7 +1,152 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-02 18:04
+**最后更新时间**: 2026-12-03 22:04
+
+---
+
+## 🆕 最新更新 (2026-12-03 22:04)
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)
+**发布时间**: 2026-12-03 22:05
+
+#### [新玩意 257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988)
+**发布时间**: 2026-12-03 20:14
+
+#### [Oura Ring 5 体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)
+**发布时间**: 2026-12-03 12:01
+
+#### [派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930)
+**发布时间**: 2026-12-03 07:35
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进](https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 21:47
+
+#### [企业 AI 的下一场硬仗，在数据层](https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 21:42
+
+#### [Agent 能不能真正用到机器人上？杭擎智能探索总结](https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 18:34
+
+#### [亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本](https://www.infoq.cn/article/9hPjYkxhAahXSootYgil?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 17:16
+
+#### [框架的灵活性：利用受控工具编排构建 MCP 服务器](https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 16:58
+
+#### [代理成本管理和持续优化](https://www.infoq.cn/article/GCmx8Ib70Hzi3EuYqMug?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 16:47
+
+#### [【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测](https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 16:33
+
+#### [代理互操作性的开放协议第1部分：MCP上的代理间通信](https://www.infoq.cn/article/tXzbCJiV6t7A3Av7TWTI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 16:20
+
+#### [“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账](https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 15:33
+
+#### [AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题](https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 14:49
+
+#### [WorkBuddy 应用生成背后的数据层：腾讯云 PG](https://www.infoq.cn/article/bchowKxa8389jb948X23?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 14:33
+
+#### [Meta TLX：一款支持高级硬件功能的原生 GPU 编译器扩展](https://www.infoq.cn/article/EzVZrSvX1WkIVR2FTIML?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 14:00
+
+#### [re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？](https://www.infoq.cn/video/11xFfeyoXiirD0D3giCX?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 13:42
+
+#### [谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障](https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 13:00
+
+#### [早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁 Agent 时代的数据新底座！](https://www.infoq.cn/article/klsMrwyNHVb5O8vcFcR3?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 12:54
+
+#### [云原生可靠性建设：将可观测性作为多区域容灾切换的控制平面](https://www.infoq.cn/article/iDCCbcXv0k9CGS2Qcxp9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 12:00
+
+#### [请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕](https://www.infoq.cn/article/QZvDW8rYZpF6NVANor05?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 11:12
+
+#### [亚马逊云科技发布了一款完全由代理构建的免费 AWS 本地模拟器](https://www.infoq.cn/article/ymQ2WvvpstFWS5h0aaWg?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 11:00
+
+#### [使用 Amazon Bedrock AgentCore 优化代理系统提示](https://www.infoq.cn/article/6JfK06PfhRoV4f28gTcE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 10:17
+
+#### [评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训](https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-03 10:16
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [旗滨集团推14.27亿定增，逆周期扩张卡位玻璃基板谋升级](https://www.tmtpost.com/8227862.html)
+**发布时间**: 2026-12-03 21:08
+
+#### [新里程2.5亿关联收购康养资产：7个多月辗转落锤，三年承诺利润仅约对价三成丨并购一线](https://www.tmtpost.com/8227904.html)
+**发布时间**: 2026-12-03 20:58
+
+#### [20年后，亚马逊云科技为什么要重做云计算？](https://www.tmtpost.com/8227506.html)
+**发布时间**: 2026-12-03 19:51
+
+#### [芒果综艺的“剪刀差”生意](https://www.tmtpost.com/8227258.html)
+**发布时间**: 2026-12-03 19:24
+
+#### [字节，放不下硬件](https://www.tmtpost.com/8227466.html)
+**发布时间**: 2026-12-03 19:24
+
+#### [司机即服务，Robotruck的印钞机](https://www.tmtpost.com/8227228.html)
+**发布时间**: 2026-12-03 18:48
+
+#### [实测豆包购物：会推荐商品，但还不太会陪人逛街](https://www.tmtpost.com/8227217.html)
+**发布时间**: 2026-12-03 18:48
+
+#### [超40亿融资，对话OceanBase CTO 杨传辉：数据库如何被AGENT重做？](https://www.tmtpost.com/8227256.html)
+**发布时间**: 2026-12-03 18:48
+
+#### [给工程机械设备“换脑”：三一集团向AI原生机器人公司转型](https://www.tmtpost.com/8227288.html)
+**发布时间**: 2026-12-03 18:45
+
+#### [大厂“模型自由”终结：一场用组织换数据的静默交易](https://www.tmtpost.com/8225051.html)
+**发布时间**: 2026-12-03 18:34
+
+#### [上海国资投资人：15万年薪，不敢离职](https://www.tmtpost.com/8227022.html)
+**发布时间**: 2026-12-03 18:29
+
+#### [基金市场概况与资产配置观点（11.23—11.29）](https://www.tmtpost.com/8227598.html)
+**发布时间**: 2026-12-03 17:42
+
+#### [上市公司TOP5济安评估 （11月23日至11月29日）](https://www.tmtpost.com/8227588.html)
+**发布时间**: 2026-12-03 17:42
+
+#### [净资产增速与PB估值方向"背离"带来的Alpha机会——基于济安金信三级行业分类与MRQ账面净资产的实证扫描](https://www.tmtpost.com/8227576.html)
+**发布时间**: 2026-12-03 17:37
+
+#### [续航越短反而越赚钱？无人物流车正在颠覆造车逻辑](https://www.tmtpost.com/8226160.html)
+**发布时间**: 2026-12-03 16:43
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场](http://www.geekpark.net/news/374871)
+**发布时间**: 2026-12-03 19:55
+
+#### [拼多多「免费送货入村」满一年 乡村市场投入初见成效](http://www.geekpark.net/news/374869)
+**发布时间**: 2026-12-03 17:58
+
+#### [有多少企业，其实根本没学会怎么用好 AI Coding？](http://www.geekpark.net/news/374844)
+**发布时间**: 2026-12-03 14:08
+
+#### [苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道](http://www.geekpark.net/news/374816)
+**发布时间**: 2026-12-03 08:49
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [Codex 自带的远程功能用着不爽，直接换成这个远程控制神器了。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538940&idx=1&sn=b0ec40ccafbac55f1dda334eb141a459)
+**发布时间**: 2026-12-03 11:03
 
 ---
 

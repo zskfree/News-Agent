@@ -1,7 +1,71 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-02 18:04
+**最后更新时间**: 2026-12-03 22:04
+
+---
+
+## 🆕 最新更新 (2026-12-03 22:04)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Anthropic shares reach a new high as cybersecurity fears spike](https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 21:39
+
+#### [Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector](https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 21:33
+
+#### [Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.](https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 21:29
+
+#### [Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.](https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 21:26
+
+#### [How Warren Buffett’s stock-selection strategy can live forever](https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 20:36
+
+#### [Should you worry about AI cracking the encryption on your bank account? Here’s what to know.](https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 20:32
+
+#### [Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.](https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 19:57
+
+#### [Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 19:57
+
+#### [They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’](https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 19:44
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [And the Oscar goes to: YouTube. For a lot less than Disney used to pay](https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 21:38
+
+#### [Huang hammered by senators over AI chip smuggling and national security](https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 21:25
+
+#### [Trump nominee to oversee Radio Free Europe omitted from Senate list](https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 20:28
+
+#### [OpenAI and Anthropic disclosures triggered US encryption warning](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 20:07
+
+#### [Syrian navy chief and military officers killed in Saudi Arabia](https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 18:57
+
+#### [Banks brace for multibillion-dollar bill to accelerate cyber security overhaul](https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 18:08
+
+#### [French government bonds rally on Lisnard polling surge](https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 17:48
+
+#### [Jared Kushner sues book publisher over alleged billions in Gulf payments](https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 17:46
+
+#### [The unlikely policemen of Wall Street’s new money machine](https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 05:00
+
+#### [A Belgian start-up is now Europe’s most valuable private cyber firm](https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-03 05:00
 
 ---
 

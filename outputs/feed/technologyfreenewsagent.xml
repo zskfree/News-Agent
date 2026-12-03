@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 02 Dec 2026 18:04:00 GMT</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 18:04:55 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 22:04:00 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:04:21 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京</title>
-      <link>https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&amp;utm_medium=article</guid>
+      <title>亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本</title>
+      <link>https://www.infoq.cn/article/9hPjYkxhAahXSootYgil?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 17:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/9hPjYkxhAahXSootYgil?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了</title>
-      <link>https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 19:27:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&amp;utm_medium=article</guid>
+      <title>亚马逊云科技发布了一款完全由代理构建的免费 AWS 本地模拟器</title>
+      <link>https://www.infoq.cn/article/ymQ2WvvpstFWS5h0aaWg?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[亚马逊云科技发布了一款完全由代理构建的免费 AWS 本地模拟器]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/ymQ2WvvpstFWS5h0aaWg?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完</title>
-      <link>https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[技术人年终总结怎么写？先去 AICon 北京站把6个参考答案看完]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 17:04:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/GABAz8FrKAZ6kFsmjj1c?utm_source=rss&amp;utm_medium=article</guid>
+      <title>派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等</title>
+      <link>https://sspai.com/post/119930</link>
+      <description>&lt;![CDATA[派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 07:35:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/119930</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR</title>
-      <link>https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[微软发布 .NET 11：C# 15 联合类型、原生 AOT CLI 宿主，以及在 MAUI 中默认启用 CoreCLR]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&amp;utm_medium=article</guid>
+      <title>多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进</title>
+      <link>https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 21:47:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！</title>
-      <link>https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[早咖啡 Day 2｜亚马逊云科技 re:Invent 2026，两场 Keynote 信息量爆棚！]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 10:39:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/BuBpa5dTQmctPSOQLR3C?utm_source=rss&amp;utm_medium=article</guid>
+      <title>【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测</title>
+      <link>https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 16:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道</title>
-      <link>http://www.geekpark.net/news/374758</link>
-      <description>&lt;![CDATA[英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 08:26:00 GMT</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374758</guid>
+      <title>早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁 Agent 时代的数据新底座！</title>
+      <link>https://www.infoq.cn/article/klsMrwyNHVb5O8vcFcR3?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁 Agent 时代的数据新底座！]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 12:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/klsMrwyNHVb5O8vcFcR3?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>大模型研发要放缓？两派吵起来了</title>
-      <link>https://www.tmtpost.com/8226096.html</link>
-      <description>&lt;![CDATA[大模型研发要放缓？两派吵起来了]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 17:56:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8226096.html</guid>
+      <title>使用 Amazon Bedrock AgentCore 优化代理系统提示</title>
+      <link>https://www.infoq.cn/article/6JfK06PfhRoV4f28gTcE?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[使用 Amazon Bedrock AgentCore 优化代理系统提示]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 10:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/6JfK06PfhRoV4f28gTcE?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等</title>
-      <link>https://sspai.com/post/119902</link>
-      <description>&lt;![CDATA[派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 08:56:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/119902</guid>
+      <title>评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训</title>
+      <link>https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 10:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>PICO Space Pro 让我相信，MR 设备终于等到了一个好时代</title>
-      <link>https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[PICO Space Pro 让我相信，MR 设备终于等到了一个好时代]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 23:03:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&amp;utm_medium=article</guid>
+      <title>20年后，亚马逊云科技为什么要重做云计算？</title>
+      <link>https://www.tmtpost.com/8227506.html</link>
+      <description>&lt;![CDATA[20年后，亚马逊云科技为什么要重做云计算？]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 19:51:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8227506.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Quick BI 数据分析智能体的可靠工程实践</title>
-      <link>https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[Quick BI 数据分析智能体的可靠工程实践]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 19:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&amp;utm_medium=article</guid>
+      <title>又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊</title>
+      <link>https://sspai.com/post/119984</link>
+      <description>&lt;![CDATA[又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 22:05:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/119984</guid>
       <category>Technology</category>
     </item>
   </channel>

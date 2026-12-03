@@ -1,7 +1,125 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-02 18:02
+**最后更新时间**: 2026-12-03 22:00
+
+---
+
+## 🆕 最新更新 (2026-12-03 22:00)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应](https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html)
+**发布时间**: 2026-12-03 18:55
+
+#### [国内首款口服减重GLP-1药物穆优达®在美团买药开启预售](https://www.leiphone.com/category/industrynews/U4Sf65viL0ZFHOtV.html)
+**发布时间**: 2026-12-03 18:03
+
+#### [罗小黑诉拓竹MakerWorld案一审宣判：模型平台胜诉](https://www.leiphone.com/category/industrynews/SVg08XHDUhOI1OKQ.html)
+**发布时间**: 2026-12-03 16:35
+
+#### [小米通讯获评“全国质量奖”，三项技术成果同获“质量技术奖”](https://www.leiphone.com/category/industrynews/gDwsu6Bv3rA2N67I.html)
+**发布时间**: 2026-12-03 15:27
+
+#### [车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速](https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html)
+**发布时间**: 2026-12-03 15:08
+
+#### [速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接](https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html)
+**发布时间**: 2026-12-03 12:07
+
+#### [速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接](https://www.leiphone.com/category/industrynews/4E5FkFQFeMX0IICv.html)
+**发布时间**: 2026-12-03 12:05
+
+#### [智谱GLM-5.4上架百度词元所](https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html)
+**发布时间**: 2026-12-03 11:44
+
+#### [比亚迪方程豹鲨鱼皮卡国内上市，售价21.68万元](https://www.leiphone.com/category/industrynews/OyjRVsXj8KPcql7F.html)
+**发布时间**: 2026-12-03 09:31
+
+#### [PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验](https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html)
+**发布时间**: 2026-12-03 02:08
+
+#### [刚刚，安谋科技与清华AIR合作启航，聚焦视觉感知前沿技术](https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html)
+**发布时间**: 2026-12-02 11:53
+
+### 📰 来源: [NVIDIA AI Blog](https://blogs.nvidia.com/feed/)
+
+#### [NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/)
+**发布时间**: 2026-12-03 17:43
+
+#### [NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/)
+**发布时间**: 2026-12-03 16:00
+
+#### [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/)
+**发布时间**: 2026-12-02 21:58
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Introducing MedGemma 2: Our most capable open model for health AI developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)
+**发布时间**: 2026-12-03 17:11
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Seeing the future with enterprise AI](https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203)
+**发布时间**: 2026-12-03 16:35
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model](https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/)
+**发布时间**: 2026-12-03 16:11
+
+#### [NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases](https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/)
+**发布时间**: 2026-12-03 08:52
+
+#### [Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL](https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/)
+**发布时间**: 2026-12-03 06:50
+
+#### [The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving](https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/)
+**发布时间**: 2026-12-02 20:27
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
+**发布时间**: 2026-12-03 15:55
+
+#### [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog)
+**发布时间**: 2026-12-03 05:01
+
+#### [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench)
+**发布时间**: 2026-12-02 00:00
+
+#### [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)
+**发布时间**: 2026-11-28 00:00
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”](https://www.qbitai.com/2026/12/514545.html)
+**发布时间**: 2026-12-03 06:41
+
+#### [魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km](https://www.qbitai.com/2026/12/514540.html)
+**发布时间**: 2026-12-03 06:05
+
+#### [上海创智学院：一群学生，从零训出千亿级开源基模](https://www.qbitai.com/2026/12/514531.html)
+**发布时间**: 2026-12-03 04:59
+
+#### [太初元碁与北航杭研院共建异构智能计算联合实验室](https://www.qbitai.com/2026/12/514527.html)
+**发布时间**: 2026-12-03 02:25
+
+#### [刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！](https://www.qbitai.com/2026/12/514522.html)
+**发布时间**: 2026-12-02 13:14
+
+#### [先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌](https://www.qbitai.com/2026/12/514512.html)
+**发布时间**: 2026-12-02 09:03
+
+#### [啥？连影视飓风也开始做benchmark了？](https://www.qbitai.com/2026/12/514496.html)
+**发布时间**: 2026-12-02 06:44
+
+#### [物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0](https://www.qbitai.com/2026/12/514476.html)
+**发布时间**: 2026-12-02 06:36
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-03日刊](https://hex2077.dev/docs/2026-12/2026-12-03/)
+**发布时间**: 2026-12-03 02:45
 
 ---
 
