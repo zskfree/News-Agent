@@ -1,7 +1,122 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-03 22:04
+**最后更新时间**: 2026-12-04 11:30
+
+---
+
+## 🆕 最新更新 (2026-12-04 11:30)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考](https://www.tmtpost.com/8229216.html)
+**发布时间**: 2026-12-04 18:54
+
+#### [挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q3净收入同比增长25.1%；波司登创始人高德康拟收购乐卡克55%股权｜消研所周报](https://www.tmtpost.com/8229368.html)
+**发布时间**: 2026-12-04 18:54
+
+#### [电解质水大战，打到了瓶盖里](https://www.tmtpost.com/8228686.html)
+**发布时间**: 2026-12-04 18:53
+
+#### [公寓做“轻”，酒店做“重”，阿里在下什么棋？](https://www.tmtpost.com/8227892.html)
+**发布时间**: 2026-12-04 18:38
+
+#### [山姆忙着卖9.9元的奶茶，消费者买单吗？](https://www.tmtpost.com/8229008.html)
+**发布时间**: 2026-12-04 18:35
+
+#### [一支穿云箭，康方生物要成为国产默沙东？](https://www.tmtpost.com/8228993.html)
+**发布时间**: 2026-12-04 18:28
+
+#### [苏州隐形冠军IPO：一款产品撑起六成营收，苹果、沐曦、燧原是客户](https://www.tmtpost.com/8229033.html)
+**发布时间**: 2026-12-04 18:28
+
+#### [AI时代，我们能从Rockstar和GTA学到什么](https://www.tmtpost.com/8229052.html)
+**发布时间**: 2026-12-04 18:21
+
+#### [营收增5%、净利降七成：携程的利润去哪儿了](https://www.tmtpost.com/8225815.html)
+**发布时间**: 2026-12-04 18:21
+
+#### [一个人募资超200亿，VC圈的超级个体杀疯了](https://www.tmtpost.com/8229128.html)
+**发布时间**: 2026-12-04 18:21
+
+#### [金粒门的新鲜零食，有“保鲜期”吗？](https://www.tmtpost.com/8229116.html)
+**发布时间**: 2026-12-04 18:18
+
+#### [日推里塞满AI音乐，冒犯了谁的听歌自由？](https://www.tmtpost.com/8229103.html)
+**发布时间**: 2026-12-04 18:18
+
+#### [信任的代价：四环医药风雨飘摇十二年](https://www.tmtpost.com/8229079.html)
+**发布时间**: 2026-12-04 18:15
+
+#### [卡住 AI 造芯片的，不是模型不会写 RTL](https://www.tmtpost.com/8229299.html)
+**发布时间**: 2026-12-04 18:08
+
+#### [我们把2026 T-EDGE创新大会所有的议程蒸馏成这26个问题](https://www.tmtpost.com/8229088.html)
+**发布时间**: 2026-12-04 17:49
+
+#### [摘帽不到两个月拟跨界光通信，四通股份转型成色待检验](https://www.tmtpost.com/8229071.html)
+**发布时间**: 2026-12-04 17:20
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘](https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 18:11
+
+#### [数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案](https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 17:21
+
+#### [超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账](https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 16:16
+
+#### [从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验](https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 15:17
+
+#### [Agoda 借助模块化架构将 API 代码评审时长缩短 64%](https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 14:00
+
+#### [谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体](https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 13:00
+
+#### [AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型](https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 12:00
+
+#### [Claude Code 被曝其“不再询问”功能会泄露密钥](https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 11:00
+
+#### [re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？](https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 10:20
+
+#### [Grafana 13.3 新增共享仪表板变量和 Notebooks 功能](https://www.infoq.cn/article/D0Gdap8SePLfUIJshgRJ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 10:00
+
+#### [StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京](https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 10:00
+
+#### [万人奔赴大会的InfoQ技术大会是如何策划的？](https://www.infoq.cn/article/WHw8rB5veCS2EWjJO4d0?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 09:50
+
+#### [早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术](https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 09:30
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本](https://sspai.com/post/119145)
+**发布时间**: 2026-12-04 14:48
+
+#### [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956)
+**发布时间**: 2026-12-04 11:06
+
+#### [派早报：微信适配液态玻璃和 iPhone Duo 等](https://sspai.com/post/119998)
+**发布时间**: 2026-12-04 08:30
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [7 天 Star 增长超 1000 的新 GitHub 项目，这一波质量很高。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247538941&idx=1&sn=6c04462ac32a533255973dcb78036af3)
+**发布时间**: 2026-12-04 11:02
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道](http://www.geekpark.net/news/374873)
+**发布时间**: 2026-12-04 08:48
 
 ---
 

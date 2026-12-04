@@ -1,7 +1,129 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-03 22:00
+**最后更新时间**: 2026-12-04 11:27
+
+---
+
+## 🆕 最新更新 (2026-12-04 11:27)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [2200MPa/2400MPa 小米超强钢获评“国际领先水平”](https://www.leiphone.com/category/industrynews/ToowaQqwU6W8y2i3.html)
+**发布时间**: 2026-12-04 17:07
+
+#### [即梦上线全新桌面客户端，提供一站式 AI 创作体验](https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html)
+**发布时间**: 2026-12-04 16:47
+
+#### [首批嘉宾公布：GAIR 全球人工智能与机器人大会](https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html)
+**发布时间**: 2026-12-04 16:45
+
+#### [MiniMax M4模型上架百度词元所](https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html)
+**发布时间**: 2026-12-04 15:57
+
+#### [华为Mate X8开售即火爆，以全面进化诠释“华为史上最强大折叠”](https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html)
+**发布时间**: 2026-12-04 15:49
+
+#### [2026稀土掘金JueJinXLab 年度大会观众报名开启](https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html)
+**发布时间**: 2026-12-04 15:43
+
+#### [面壁智能周树峰：密度定律推动智能从云端走向端侧](https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html)
+**发布时间**: 2026-12-04 15:40
+
+#### [亚马逊云科技年度技术合作伙伴奖揭晓，中美AI数据厂商OceanBase、Snowflake分获区域奖](https://www.leiphone.com/category/industrynews/ZSSWtlt2l4WenC2M.html)
+**发布时间**: 2026-12-04 15:37
+
+#### [中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？](https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html)
+**发布时间**: 2026-12-04 15:19
+
+#### [超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长](https://www.leiphone.com/category/industrynews/x1jmgfwEAygIFZjs.html)
+**发布时间**: 2026-12-04 14:23
+
+#### [超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长](https://www.leiphone.com/category/industrynews/hjq9nTFl42WMZo3Y.html)
+**发布时间**: 2026-12-04 14:17
+
+#### [大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026](https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html)
+**发布时间**: 2026-12-04 11:30
+
+#### [2026广州车展：小米HAD新版本发布，小米澎程系列累计交付超6万台](https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html)
+**发布时间**: 2026-12-04 10:38
+
+#### [碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后](https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html)
+**发布时间**: 2026-12-04 10:20
+
+#### [巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目](https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html)
+**发布时间**: 2026-12-04 10:12
+
+#### [碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示](https://www.leiphone.com/category/industrynews/3URytRMcNPiXdWNF.html)
+**发布时间**: 2026-12-04 10:11
+
+#### [碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”](https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html)
+**发布时间**: 2026-12-04 10:03
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context](https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/)
+**发布时间**: 2026-12-04 10:50
+
+#### [Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling](https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/)
+**发布时间**: 2026-12-04 08:17
+
+#### [Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/)
+**发布时间**: 2026-12-04 05:28
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [奥特曼马斯克握手言和！Grok Build重获全系GPT-6](https://www.qbitai.com/2026/12/515018.html)
+**发布时间**: 2026-12-04 06:37
+
+#### [豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样](https://www.qbitai.com/2026/12/514978.html)
+**发布时间**: 2026-12-04 06:30
+
+#### [SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇](https://www.qbitai.com/2026/12/514970.html)
+**发布时间**: 2026-12-04 06:29
+
+#### [面壁智能周树峰：密度定律推动智能从云端走向端侧](https://www.qbitai.com/2026/12/514935.html)
+**发布时间**: 2026-12-04 06:24
+
+#### [开源中国D轮融资完成 穿越周期筑牢开发者底座](https://www.qbitai.com/2026/12/514932.html)
+**发布时间**: 2026-12-04 06:17
+
+#### [AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题](https://www.qbitai.com/2026/12/514926.html)
+**发布时间**: 2026-12-04 03:57
+
+#### [登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora](https://www.qbitai.com/2026/12/514914.html)
+**发布时间**: 2026-12-04 03:23
+
+#### [认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布](https://www.qbitai.com/2026/12/514888.html)
+**发布时间**: 2026-12-04 01:39
+
+#### [Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破](https://www.qbitai.com/2026/12/514860.html)
+**发布时间**: 2026-12-03 13:41
+
+#### [顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄](https://www.qbitai.com/2026/12/514845.html)
+**发布时间**: 2026-12-03 13:39
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-04日刊](https://hex2077.dev/docs/2026-12/2026-12-04/)
+**发布时间**: 2026-12-04 03:10
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
+**发布时间**: 2026-12-04 00:00
+
+### 📰 来源: [NVIDIA AI Blog](https://blogs.nvidia.com/feed/)
+
+#### [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/)
+**发布时间**: 2026-12-03 23:53
+
+#### [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/)
+**发布时间**: 2026-12-03 23:41
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Could AI be used to predict pregnancy complications?](https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203)
+**发布时间**: 2026-12-03 17:00
 
 ---
 

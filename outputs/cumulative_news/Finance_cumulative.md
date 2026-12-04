@@ -1,7 +1,68 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-03 22:04
+**最后更新时间**: 2026-12-04 11:30
+
+---
+
+## 🆕 最新更新 (2026-12-04 11:30)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow](https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 11:26
+
+#### [‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?](https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 11:15
+
+#### [Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health](https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 09:58
+
+#### [Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor](https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 08:11
+
+#### [Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut](https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 02:34
+
+#### [Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.](https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 01:30
+
+#### [Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 00:17
+
+#### [Tesla’s annual meeting covers everything under the sun — except what investors care about most](https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 23:23
+
+#### [‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.](https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-03 23:15
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [The humbling of Jensen Huang](https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 11:00
+
+#### [‘GTA VI’ sparks outrage in China over Taiwanese flag](https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 10:55
+
+#### [Wall Street set to open lower after new AI fears spook investors](https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 10:48
+
+#### [AI-led attacks pose ‘significant’ threat to economies, OECD warns](https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 10:00
+
+#### [Crypto executives see ‘existential’ risk for bitcoin amid encryption threat](https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 09:47
+
+#### [The incredible inefficiency of global trade](https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 05:00
+
+#### [Turkey’s double standard on justice](https://www.ft.com/content/fb83091f-46f0-49b0-b842-47429b89e0d7)
+**发布时间**: 2026-12-04 05:00
+
+#### [US doubles down on threats to major shipping nations over carbon tax](https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 05:00
+
+#### [The German machinery exporter caught in a Kremlin money laundering scheme](https://www.ft.com/content/4ade6eb1-c986-4fce-8008-e7d716693dda?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 05:00
 
 ---
 
