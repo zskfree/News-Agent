@@ -1,7 +1,62 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-04 11:30
+**最后更新时间**: 2026-12-05 04:09
+
+---
+
+## 🆕 最新更新 (2026-12-05 04:09)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony](https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 03:07
+
+#### [You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.](https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 02:02
+
+#### [The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors](https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 23:38
+
+#### [Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 23:08
+
+#### [Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan](https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-04 23:07
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Nvidia filing delay raises new questions for chip group](https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 02:50
+
+#### [US pilot rescued after F-16 fighter jet downed near Iran](https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 01:57
+
+#### [Nvidia finds ‘material weaknesses’ in controls over financial reporting](https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 23:08
+
+#### [Anthropic and OpenAI systems vulnerable to Chinese state hackers](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 21:53
+
+#### [Bitcoin plunges below $50,000 on fears AI could crack its security](https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 21:38
+
+#### [Trump says he ‘saw nothing criminal’ in Huang testimony](https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 21:15
+
+#### [US Supreme Court allows firing squad execution of former soldier](https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 20:47
+
+#### [Kazakh billionaire charged with $4bn fraud by SEC](https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 19:22
+
+#### [John Bolton sentenced to six months in prison for mishandling classified documents](https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 18:36
+
+#### [Damien Bertrand, the luxury veteran stepping up at Louis Vuitton](https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 18:00
+
+#### [The meaning of Warren Buffett](https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 17:45
 
 ---
 

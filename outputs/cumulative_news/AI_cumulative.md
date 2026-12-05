@@ -1,7 +1,46 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-04 11:27
+**最后更新时间**: 2026-12-05 04:07
+
+---
+
+## 🆕 最新更新 (2026-12-05 04:07)
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-05日刊](https://hex2077.dev/docs/2026-12/2026-12-05/)
+**发布时间**: 2026-12-05 02:56
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长](https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html)
+**发布时间**: 2026-12-04 23:08
+
+#### [AI Coding狂飙，离企业生产力还有多远？](https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html)
+**发布时间**: 2026-12-04 18:43
+
+#### [让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划](https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html)
+**发布时间**: 2026-12-04 17:35
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model](https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/)
+**发布时间**: 2026-12-04 16:37
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/)
+**发布时间**: 2026-12-04 16:05
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Monitor AWS Quick and Kiro usage and adoption across your organization](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/)
+**发布时间**: 2026-12-04 15:47
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+**发布时间**: 2026-12-04 15:30
 
 ---
 

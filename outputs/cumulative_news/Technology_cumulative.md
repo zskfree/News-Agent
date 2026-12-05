@@ -1,7 +1,63 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-04 11:30
+**最后更新时间**: 2026-12-05 04:09
+
+---
+
+## 🆕 最新更新 (2026-12-05 04:09)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [时代悲歌？月活连涨三个季度，QQ为何还是活成了“贴吧”](https://www.tmtpost.com/8229497.html)
+**发布时间**: 2026-12-05 11:55
+
+#### [无人再爱比特币](https://www.tmtpost.com/8229982.html)
+**发布时间**: 2026-12-05 11:08
+
+#### [“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人](https://www.tmtpost.com/8229365.html)
+**发布时间**: 2026-12-05 11:06
+
+#### [Edge AI Daily 早报（12月5日）](https://www.tmtpost.com/8229909.html)
+**发布时间**: 2026-12-05 09:07
+
+#### [字节何以多女将](https://www.tmtpost.com/8227972.html)
+**发布时间**: 2026-12-04 21:24
+
+#### [孙洁掌舵十年，携程不要诸侯了](https://www.tmtpost.com/8228276.html)
+**发布时间**: 2026-12-04 20:31
+
+#### [特斯拉FSD在华开推，6.4万元的生意还好做吗？](https://www.tmtpost.com/8229695.html)
+**发布时间**: 2026-12-04 20:28
+
+#### [剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线](https://www.tmtpost.com/8229664.html)
+**发布时间**: 2026-12-04 20:27
+
+#### [雪榕生物4500万跨界增资、标的成立刚“满月”，董事会3:2投票撕开内部分歧](https://www.tmtpost.com/8229452.html)
+**发布时间**: 2026-12-04 19:58
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意](https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-05 11:09
+
+#### [连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？](https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-05 11:00
+
+#### [电商广告模型的生成式演进与后训练实践｜AICon北京](https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-05 10:00
+
+#### [Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用](https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-05 10:00
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道](http://www.geekpark.net/news/374930)
+**发布时间**: 2026-12-05 08:10
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120038)
+**发布时间**: 2026-12-04 18:39
 
 ---
 
