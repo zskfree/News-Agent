@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 05 Dec 2026 04:07:00 GMT</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 04:09:50 GMT</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 14:02:00 GMT</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:05:42 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,75 +14,67 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>2026-12-05日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-05/</link>
-      <description>&lt;![CDATA[2026-12-05日刊]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 02:56:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-05/</guid>
+      <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
+      <link>https://www.qbitai.com/2026/12/515552.html</link>
+      <description>&lt;![CDATA[DeepSeek爆改成循环Transformer！4张GPU就能循环8轮]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 09:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长</title>
-      <link>https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html</link>
-      <description>&lt;![CDATA[IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 23:08:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html</guid>
+      <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
+      <link>https://www.qbitai.com/2026/12/515539.html</link>
+      <description>&lt;![CDATA[Claude预训练loss曲线公开！烧掉的算力远低预期]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 09:19:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>AI Coding狂飙，离企业生产力还有多远？</title>
-      <link>https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html</link>
-      <description>&lt;![CDATA[AI Coding狂飙，离企业生产力还有多远？]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 18:43:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html</guid>
+      <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
+      <link>https://www.qbitai.com/2026/12/515519.html</link>
+      <description>&lt;![CDATA[上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 09:13:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515519.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划</title>
-      <link>https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html</link>
-      <description>&lt;![CDATA[让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 17:35:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html</guid>
+      <title>刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</title>
+      <link>https://www.qbitai.com/2026/12/515507.html</link>
+      <description>&lt;![CDATA[刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 09:05:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515507.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model</title>
-      <link>https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</link>
-      <description>&lt;![CDATA[Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 16:37:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</guid>
+      <title>刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</title>
+      <link>https://www.qbitai.com/2026/12/515458.html</link>
+      <description>&lt;![CDATA[刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 07:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515458.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Commitment tuning: Training reasoning models without annotated rationales</title>
-      <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
-      <description>&lt;![CDATA[Commitment tuning: Training reasoning models without annotated rationales]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 16:05:00 GMT</pubDate>
-      <guid isPermaLink="true">https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</guid>
+      <title>最新研究：失眠怕不是缺维D了</title>
+      <link>https://www.qbitai.com/2026/12/515422.html</link>
+      <description>&lt;![CDATA[最新研究：失眠怕不是缺维D了]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 05:18:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515422.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Monitor AWS Quick and Kiro usage and adoption across your organization</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</link>
-      <description>&lt;![CDATA[Monitor AWS Quick and Kiro usage and adoption across your organization]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 15:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</guid>
+      <title>Claude之父：黄仁勋是个贪婪的人</title>
+      <link>https://www.qbitai.com/2026/12/515393.html</link>
+      <description>&lt;![CDATA[Claude之父：黄仁勋是个贪婪的人]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 05:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515393.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Ash: a leading Physical AI model built for the edge</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-      <description>&lt;![CDATA[Ash: a leading Physical AI model built for the edge]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 15:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长</title>
-      <link>https://www.leiphone.com/category/industrynews/hjq9nTFl42WMZo3Y.html</link>
-      <description>&lt;![CDATA[超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长]]&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 14:17:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/hjq9nTFl42WMZo3Y.html</guid>
+      <title>给机器人算时薪、给skill建工厂，逐际动力又爆非共识了</title>
+      <link>https://www.qbitai.com/2026/12/515122.html</link>
+      <description>&lt;![CDATA[给机器人算时薪、给skill建工厂，逐际动力又爆非共识了]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 05:13:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515122.html</guid>
       <category>Ai</category>
     </item>
   </channel>

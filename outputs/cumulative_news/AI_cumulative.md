@@ -1,7 +1,74 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-05 04:07
+**最后更新时间**: 2026-12-05 14:02
+
+---
+
+## 🆕 最新更新 (2026-12-05 14:02)
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [DeepSeek爆改成循环Transformer！4张GPU就能循环8轮](https://www.qbitai.com/2026/12/515552.html)
+**发布时间**: 2026-12-05 09:22
+
+#### [Claude预训练loss曲线公开！烧掉的算力远低预期](https://www.qbitai.com/2026/12/515539.html)
+**发布时间**: 2026-12-05 09:19
+
+#### [上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品](https://www.qbitai.com/2026/12/515519.html)
+**发布时间**: 2026-12-05 09:13
+
+#### [刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！](https://www.qbitai.com/2026/12/515507.html)
+**发布时间**: 2026-12-05 09:05
+
+#### [刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑](https://www.qbitai.com/2026/12/515458.html)
+**发布时间**: 2026-12-05 07:43
+
+#### [最新研究：失眠怕不是缺维D了](https://www.qbitai.com/2026/12/515422.html)
+**发布时间**: 2026-12-05 05:18
+
+#### [Claude之父：黄仁勋是个贪婪的人](https://www.qbitai.com/2026/12/515393.html)
+**发布时间**: 2026-12-05 05:16
+
+#### [给机器人算时薪、给skill建工厂，逐际动力又爆非共识了](https://www.qbitai.com/2026/12/515122.html)
+**发布时间**: 2026-12-05 05:13
+
+#### [克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊](https://www.qbitai.com/2026/12/515109.html)
+**发布时间**: 2026-12-05 02:55
+
+#### [屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了](https://www.qbitai.com/2026/12/515097.html)
+**发布时间**: 2026-12-05 02:22
+
+### 📰 来源: [BAIR Blog](https://bair.berkeley.edu/blog/feed.xml)
+
+#### [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)
+**发布时间**: 2026-12-05 01:00
+
+#### [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
+**发布时间**: 2026-12-04 01:00
+
+#### [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+**发布时间**: 2026-12-03 01:00
+
+#### [How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)
+**发布时间**: 2026-12-02 01:00
+
+#### [BAIR at CoRL 2026](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)
+**发布时间**: 2026-11-09 01:00
+
+#### [From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon](https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/)
+**发布时间**: 2026-07-29 02:00
+
+#### [Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction](https://bair.berkeley.edu/blog/2026/07/26/abbel/)
+**发布时间**: 2026-07-26 02:00
+
+#### [Intelligence is Free, Now What?  Data Systems for, of, and by Agents](https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/)
+**发布时间**: 2026-07-07 02:00
+
+#### [2026 BAIR Graduate Showcase](https://bair.berkeley.edu/blog/2026/07/01/grads-2026/)
+**发布时间**: 2026-07-01 02:00
+
+#### [Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling](https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/)
+**发布时间**: 2026-05-08 02:00
 
 ---
 

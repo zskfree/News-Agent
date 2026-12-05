@@ -1,7 +1,59 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-05 04:09
+**最后更新时间**: 2026-12-05 14:05
+
+---
+
+## 🆕 最新更新 (2026-12-05 14:05)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.](https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:31
+
+#### [Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.](https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:30
+
+#### [Social Security’s full retirement age is now 67 for everyone — and it may need to change again](https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:16
+
+#### [Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes](https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:16
+
+#### [How to invest your retirement account like Warren Buffett](https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:14
+
+#### [Why has the stock market’s most famous predictor failed?](https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:14
+
+#### [What it’s like to study abroad — 40 years after graduating from college](https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:13
+
+#### [Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000](https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:08
+
+#### [What Warren Buffett can teach families about estate planning](https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 13:08
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [‘Warren Buffett’s town’: Omaha grieves for its local hero](https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 12:00
+
+#### [UK spy chief warns over Russian use of AI for ‘cognitive warfare’](https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 09:50
+
+#### [Warren Buffett and the triumph of the casino](https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac)
+**发布时间**: 2026-12-05 05:00
+
+#### [Suffer more to savour more](https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 05:00
+
+#### [Jensen Huang’s closed-door House testimony: five takeaways](https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 04:18
+
+#### [Moscow summons UK and French envoys over alleged Macron-Burnham call](https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1)
+**发布时间**: 2026-12-04 17:04
 
 ---
 
