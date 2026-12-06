@@ -1,7 +1,50 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-06 03:59
+**最后更新时间**: 2026-12-06 14:15
+
+---
+
+## 🆕 最新更新 (2026-12-06 14:15)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates](https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-06 14:00
+
+#### [U.S. dollar rally faces a major test as the Fed and a key inflation report loom](https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-06 13:00
+
+#### [Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.](https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories)
+**发布时间**: 2026-12-06 12:00
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Senate Democratic leader Schumer to step down in 2028](https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 13:22
+
+#### [Trump is running out of time in Iran as Democrats vow to defund his war](https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 11:12
+
+#### [A Wall Street flame-thrower learns the art of diplomacy](https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 11:00
+
+#### [David Ellison’s prized Warner Bros is having a bad year at the box office](https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 11:00
+
+#### [The concert that pitted a hardline cleric against Iran’s president](https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 05:00
+
+#### [‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk](https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 05:00
+
+#### [The mighty dollar is back](https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 05:00
+
+#### [Wall Street prepares to pull an all-nighter on stock trading](https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 05:00
+
+#### [BCG ties promotions to Saudi relocation for Dubai staff](https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 05:00
 
 ---
 

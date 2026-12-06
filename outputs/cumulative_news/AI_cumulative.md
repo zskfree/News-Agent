@@ -1,7 +1,28 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-06 03:43
+**最后更新时间**: 2026-12-06 14:13
+
+---
+
+## 🆕 最新更新 (2026-12-06 14:13)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”](https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html)
+**发布时间**: 2026-12-06 14:24
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text](https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/)
+**发布时间**: 2026-12-06 04:15
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness](https://www.qbitai.com/2026/12/515599.html)
+**发布时间**: 2026-12-06 04:13
+
+#### [黄仁勋，硅谷最后的古典CEO，站在二次出局路口](https://www.qbitai.com/2026/12/515585.html)
+**发布时间**: 2026-12-06 04:01
 
 ---
 

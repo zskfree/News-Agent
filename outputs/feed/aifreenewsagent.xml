@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 06 Dec 2026 03:43:00 GMT</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 03:59:41 GMT</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 14:13:00 GMT</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:15:54 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,19 +14,35 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>2026-12-06日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-06/</link>
-      <description>&lt;![CDATA[2026-12-06日刊]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 03:14:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-06/</guid>
+      <title>在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”</title>
+      <link>https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html</link>
+      <description>&lt;![CDATA[在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”]]&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 14:24:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
-      <link>https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/</link>
-      <description>&lt;![CDATA[Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 15:18:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/</guid>
+      <title>Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text</title>
+      <link>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/</link>
+      <description>&lt;![CDATA[Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text]]&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</title>
+      <link>https://www.qbitai.com/2026/12/515599.html</link>
+      <description>&lt;![CDATA[MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness]]&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 04:13:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515599.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>黄仁勋，硅谷最后的古典CEO，站在二次出局路口</title>
+      <link>https://www.qbitai.com/2026/12/515585.html</link>
+      <description>&lt;![CDATA[黄仁勋，硅谷最后的古典CEO，站在二次出局路口]]&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 04:01:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515585.html</guid>
       <category>Ai</category>
     </item>
   </channel>
