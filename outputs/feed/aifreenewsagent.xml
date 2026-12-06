@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 05 Dec 2026 14:02:00 GMT</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 14:05:42 GMT</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 03:43:00 GMT</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:59:41 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,67 +14,19 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
-      <link>https://www.qbitai.com/2026/12/515552.html</link>
-      <description>&lt;![CDATA[DeepSeek爆改成循环Transformer！4张GPU就能循环8轮]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 09:22:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515552.html</guid>
+      <title>2026-12-06日刊</title>
+      <link>https://hex2077.dev/docs/2026-12/2026-12-06/</link>
+      <description>&lt;![CDATA[2026-12-06日刊]]&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 03:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-06/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
-      <link>https://www.qbitai.com/2026/12/515539.html</link>
-      <description>&lt;![CDATA[Claude预训练loss曲线公开！烧掉的算力远低预期]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 09:19:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515539.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
-      <link>https://www.qbitai.com/2026/12/515519.html</link>
-      <description>&lt;![CDATA[上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 09:13:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515519.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</title>
-      <link>https://www.qbitai.com/2026/12/515507.html</link>
-      <description>&lt;![CDATA[刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 09:05:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515507.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</title>
-      <link>https://www.qbitai.com/2026/12/515458.html</link>
-      <description>&lt;![CDATA[刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 07:43:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515458.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>最新研究：失眠怕不是缺维D了</title>
-      <link>https://www.qbitai.com/2026/12/515422.html</link>
-      <description>&lt;![CDATA[最新研究：失眠怕不是缺维D了]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 05:18:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515422.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Claude之父：黄仁勋是个贪婪的人</title>
-      <link>https://www.qbitai.com/2026/12/515393.html</link>
-      <description>&lt;![CDATA[Claude之父：黄仁勋是个贪婪的人]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 05:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515393.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>给机器人算时薪、给skill建工厂，逐际动力又爆非共识了</title>
-      <link>https://www.qbitai.com/2026/12/515122.html</link>
-      <description>&lt;![CDATA[给机器人算时薪、给skill建工厂，逐际动力又爆非共识了]]&gt;</description>
-      <pubDate>Sat, 05 Dec 2026 05:13:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515122.html</guid>
+      <title>Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
+      <link>https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/</link>
+      <description>&lt;![CDATA[Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework]]&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 15:18:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/</guid>
       <category>Ai</category>
     </item>
   </channel>

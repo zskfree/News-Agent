@@ -1,7 +1,35 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-05 14:05
+**最后更新时间**: 2026-12-06 03:59
+
+---
+
+## 🆕 最新更新 (2026-12-06 03:59)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Jensen Huang’s Senate performance was revealing — but not because of his answers](https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 22:00
+
+#### [My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?](https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 16:16
+
+#### [‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?](https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-05 16:01
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Apollo settles lawsuit over alleged sweetheart tax deal for founders](https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 21:31
+
+#### [US military executes Fort Hood murderer by firing squad](https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 21:07
+
+#### [OpenAI and Anthropic accelerate plans to overhaul encryption systems](https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 19:33
+
+#### [Eric Trump joins New York hedge fund targeting ‘special situations’](https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-05 15:37
 
 ---
 

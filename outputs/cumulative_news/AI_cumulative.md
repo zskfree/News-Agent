@@ -1,7 +1,20 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-05 14:02
+**最后更新时间**: 2026-12-06 03:43
+
+---
+
+## 🆕 最新更新 (2026-12-06 03:43)
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-06日刊](https://hex2077.dev/docs/2026-12/2026-12-06/)
+**发布时间**: 2026-12-06 03:14
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework](https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/)
+**发布时间**: 2026-12-05 15:18
 
 ---
 

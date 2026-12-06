@@ -1,7 +1,52 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-05 14:05
+**最后更新时间**: 2026-12-06 03:59
+
+---
+
+## 🆕 最新更新 (2026-12-06 03:59)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-06 11:00
+
+#### [Vercel 推出实验性看板，实现人类与代码智能体协同任务调度](https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-06 10:00
+
+#### [大模型后训练：AReno 训推一体架构设计｜AICon北京](https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-06 10:00
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [Edge AI Daily 早报（12月6日）](https://www.tmtpost.com/8230339.html)
+**发布时间**: 2026-12-06 09:47
+
+#### [从追问垄断到自证忠诚：六场听证里的硅谷28年](https://www.tmtpost.com/8229054.html)
+**发布时间**: 2026-12-06 09:39
+
+#### [关店潮之后：摸索三年，超市是否摸出一条新路？](https://www.tmtpost.com/8230211.html)
+**发布时间**: 2026-12-06 09:25
+
+#### [短剧放慢，不是惩罚，是补考](https://www.tmtpost.com/8230254.html)
+**发布时间**: 2026-12-06 09:25
+
+#### [美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段](https://www.tmtpost.com/8230262.html)
+**发布时间**: 2026-12-06 09:25
+
+#### [汽车出口专列破万，铁路运车的生意变天了](https://www.tmtpost.com/8230329.html)
+**发布时间**: 2026-12-06 09:14
+
+#### [船一延期，这座县级市的外贸就掉一成；船一交付，一年就涨五成](https://www.tmtpost.com/8230341.html)
+**发布时间**: 2026-12-06 09:14
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元](http://www.geekpark.net/news/374941)
+**发布时间**: 2026-12-06 08:38
+
+#### [刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27](http://www.geekpark.net/news/374938)
+**发布时间**: 2026-12-05 22:16
 
 ---
 
