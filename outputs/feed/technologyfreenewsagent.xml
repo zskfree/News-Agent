@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 06 Dec 2026 14:15:00 GMT</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 14:15:54 GMT</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 04:04:00 GMT</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:05:04 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化</title>
-      <link>https://www.tmtpost.com/8230850.html</link>
-      <description>&lt;![CDATA[MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 19:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230850.html</guid>
+      <title>【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询</title>
+      <link>https://www.tmtpost.com/8230842.html</link>
+      <description>&lt;![CDATA[【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 07:20:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8230842.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>当好产品开始懂得「分寸感」：2026 年度极客最爱好物</title>
-      <link>http://www.geekpark.net/news/374948</link>
-      <description>&lt;![CDATA[当好产品开始懂得「分寸感」：2026 年度极客最爱好物]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 17:09:00 GMT</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374948</guid>
+      <title>企业自建 AI 应用开发平台，有哪些绕不开的工程问题？</title>
+      <link>https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[企业自建 AI 应用开发平台，有哪些绕不开的工程问题？]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 11:52:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>公募基金市场近期关注</title>
-      <link>https://www.tmtpost.com/8230841.html</link>
-      <description>&lt;![CDATA[公募基金市场近期关注]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230841.html</guid>
+      <title>用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了</title>
+      <link>https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 11:53:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？</title>
-      <link>https://www.tmtpost.com/8230834.html</link>
-      <description>&lt;![CDATA[辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230834.html</guid>
+      <title>让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了</title>
+      <link>https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 11:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>从行业分类与层级偏离度视角，看A股行业市盈率梯队</title>
-      <link>https://www.tmtpost.com/8230831.html</link>
-      <description>&lt;![CDATA[从行业分类与层级偏离度视角，看A股行业市盈率梯队]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230831.html</guid>
+      <title>从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京</title>
+      <link>https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>价值判断：涨停板的机会与风险（12月4日）｜上市公司观察</title>
-      <link>https://www.tmtpost.com/8230823.html</link>
-      <description>&lt;![CDATA[价值判断：涨停板的机会与风险（12月4日）｜上市公司观察]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230823.html</guid>
+      <title>从硅谷到北京，双城智能大迁移，2026 T-EDGE完整时间表来啦</title>
+      <link>https://www.tmtpost.com/8230863.html</link>
+      <description>&lt;![CDATA[从硅谷到北京，双城智能大迁移，2026 T-EDGE完整时间表来啦]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8230863.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>巴菲特之后，普通投资者该如何理解价值投资？</title>
-      <link>https://www.tmtpost.com/8230811.html</link>
-      <description>&lt;![CDATA[巴菲特之后，普通投资者该如何理解价值投资？]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:54:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230811.html</guid>
+      <title>迟到的FSD，还能搅动中国汽车市场吗？</title>
+      <link>https://www.tmtpost.com/8231026.html</link>
+      <description>&lt;![CDATA[迟到的FSD，还能搅动中国汽车市场吗？]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 09:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8231026.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>从台积电手中抢单的最好时机，来了？</title>
-      <link>https://www.tmtpost.com/8230416.html</link>
-      <description>&lt;![CDATA[从台积电手中抢单的最好时机，来了？]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:41:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230416.html</guid>
+      <title>告别星巴克，中年人挤进自习室</title>
+      <link>https://www.tmtpost.com/8230896.html</link>
+      <description>&lt;![CDATA[告别星巴克，中年人挤进自习室]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 09:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8230896.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？</title>
-      <link>https://www.tmtpost.com/8230425.html</link>
-      <description>&lt;![CDATA[固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:36:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230425.html</guid>
+      <title>Edge AI Daily 早报（12月7日）</title>
+      <link>https://www.tmtpost.com/8230962.html</link>
+      <description>&lt;![CDATA[Edge AI Daily 早报（12月7日）]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 08:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8230962.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AI巨头发现加密漏洞：密码信任崩塌</title>
-      <link>https://www.tmtpost.com/8230414.html</link>
-      <description>&lt;![CDATA[AI巨头发现加密漏洞：密码信任崩塌]]&gt;</description>
-      <pubDate>Sun, 06 Dec 2026 18:35:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8230414.html</guid>
+      <title>LaunchOS：原生的启动台，给念旧的你</title>
+      <link>https://sspai.com/post/103701</link>
+      <description>&lt;![CDATA[LaunchOS：原生的启动台，给念旧的你]]&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 10:32:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/103701</guid>
       <category>Technology</category>
     </item>
   </channel>

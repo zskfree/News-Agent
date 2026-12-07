@@ -1,7 +1,23 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-06 14:13
+**最后更新时间**: 2026-12-07 04:03
+
+---
+
+## 🆕 最新更新 (2026-12-07 04:03)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [中国模型的大规模 RL 终于跑通了](https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html)
+**发布时间**: 2026-12-07 09:59
+
+#### [德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换本土工厂不关闭；腾讯取消对外部模型额度比例限制；法拉第未来被纳斯达克通知退市](https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html)
+**发布时间**: 2026-12-07 08:40
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-07日刊](https://hex2077.dev/docs/2026-12/2026-12-07/)
+**发布时间**: 2026-12-07 03:08
 
 ---
 

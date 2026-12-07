@@ -1,7 +1,54 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-06 14:15
+**最后更新时间**: 2026-12-07 04:04
+
+---
+
+## 🆕 最新更新 (2026-12-07 04:04)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了](https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 11:53
+
+#### [企业自建 AI 应用开发平台，有哪些绕不开的工程问题？](https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 11:52
+
+#### [让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了](https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 11:33
+
+#### [从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京](https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 10:00
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [从硅谷到北京，双城智能大迁移，2026 T-EDGE完整时间表来啦](https://www.tmtpost.com/8230863.html)
+**发布时间**: 2026-12-07 11:00
+
+#### [迟到的FSD，还能搅动中国汽车市场吗？](https://www.tmtpost.com/8231026.html)
+**发布时间**: 2026-12-07 09:57
+
+#### [告别星巴克，中年人挤进自习室](https://www.tmtpost.com/8230896.html)
+**发布时间**: 2026-12-07 09:57
+
+#### [Edge AI Daily 早报（12月7日）](https://www.tmtpost.com/8230962.html)
+**发布时间**: 2026-12-07 08:30
+
+#### [【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询](https://www.tmtpost.com/8230842.html)
+**发布时间**: 2026-12-07 07:20
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [LaunchOS：原生的启动台，给念旧的你](https://sspai.com/post/103701)
+**发布时间**: 2026-12-07 10:32
+
+#### [派早报：特斯拉 FSD 在中国落地](https://sspai.com/post/120108)
+**发布时间**: 2026-12-07 07:28
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI](http://www.geekpark.net/news/374949)
+**发布时间**: 2026-12-07 08:27
 
 ---
 

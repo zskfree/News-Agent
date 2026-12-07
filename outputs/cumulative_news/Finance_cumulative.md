@@ -1,7 +1,47 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-06 14:15
+**最后更新时间**: 2026-12-07 04:04
+
+---
+
+## 🆕 最新更新 (2026-12-07 04:04)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Wall Street begins 23-hour trading](https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 03:09
+
+#### [‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher](https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1)
+**发布时间**: 2026-12-07 01:40
+
+#### [Israel’s Eisenkot says he can form government](https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6)
+**发布时间**: 2026-12-06 21:30
+
+#### [Crashed US F-16 was mistakenly shot down by American aircraft](https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 21:28
+
+#### [Six things we learnt from the Man City ruling](https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 20:41
+
+#### [Man City leaders rebuked in full misconduct ruling](https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 17:28
+
+#### [StanChart suffers digital outage while upgrading security systems](https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 15:39
+
+#### [How Poland caught up with Japan and Britain](https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-06 12:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip](https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 02:37
+
+#### [The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.](https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories)
+**发布时间**: 2026-12-06 18:39
+
+#### [Don’t sleep on the stock market today. Trading will go on for 23 hours.](https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories)
+**发布时间**: 2026-12-06 17:32
 
 ---
 
