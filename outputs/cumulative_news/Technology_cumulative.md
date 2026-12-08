@@ -1,7 +1,158 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-07 04:04
+**最后更新时间**: 2026-12-08 08:06
+
+---
+
+## 🆕 最新更新 (2026-12-08 08:06)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [千寻智能高阳：用大模型驱动机器人，是用爱因斯坦的脑子做番茄炒蛋](https://www.tmtpost.com/8232650.html)
+**发布时间**: 2026-12-08 15:59
+
+#### [亦诺微医药：十年累亏超26.5亿，流动性风险突出](https://www.tmtpost.com/8231353.html)
+**发布时间**: 2026-12-08 15:12
+
+#### [博纳西亚：营收连降，申报前夕现突击入股，实控人四年持续套现超2.7亿](https://www.tmtpost.com/8231358.html)
+**发布时间**: 2026-12-08 15:11
+
+#### [2026，谁是IPO第一城？](https://www.tmtpost.com/8232724.html)
+**发布时间**: 2026-12-08 14:26
+
+#### [OpenAI：糟了，我成北美大豆包了](https://www.tmtpost.com/8232723.html)
+**发布时间**: 2026-12-08 14:20
+
+#### [“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马](https://www.tmtpost.com/8232302.html)
+**发布时间**: 2026-12-08 14:11
+
+#### [光伏企业出海扩产为何踩刹车？钧达股份叫停阿曼2.8亿美元项目，两年筹划落空](https://www.tmtpost.com/8232688.html)
+**发布时间**: 2026-12-08 14:08
+
+#### [雷军一年收获11个IPO，押中宇树、智谱、MiniMax](https://www.tmtpost.com/8232693.html)
+**发布时间**: 2026-12-08 14:08
+
+#### [梁文锋的作业，印度抄成了笑话](https://www.tmtpost.com/8232653.html)
+**发布时间**: 2026-12-08 14:06
+
+#### [45秒一次成片，阿里HappyWan能平衡好效果与价格吗](https://www.tmtpost.com/8232553.html)
+**发布时间**: 2026-12-08 14:05
+
+#### [物理AI第一章，为什么是智驾？](https://www.tmtpost.com/8232555.html)
+**发布时间**: 2026-12-08 13:27
+
+#### [一年造 91 艘船，新接的订单比造完的还多出七成，这是个县级市](https://www.tmtpost.com/8232546.html)
+**发布时间**: 2026-12-08 13:27
+
+#### [管理费打六折、尾佣归零：T类份额改写公募投顾的收费规则](https://www.tmtpost.com/8232481.html)
+**发布时间**: 2026-12-08 13:27
+
+#### [Thrun Says the Future of Transportation Will Leave the Roads Behind](https://www.tmtpost.com/8232680.html)
+**发布时间**: 2026-12-08 13:09
+
+#### [亚马逊清退AI玩具：卖家手里的CPC证书，只是硬件安全](https://www.tmtpost.com/8231147.html)
+**发布时间**: 2026-12-08 12:19
+
+#### [Google X Founder Says AI Pushes Humanity Towards Technological Escape Velocity](https://www.tmtpost.com/8232652.html)
+**发布时间**: 2026-12-08 12:15
+
+#### [苹果酝酿AI版App Store，一场比“苹果税”更大的生意](https://www.tmtpost.com/8232549.html)
+**发布时间**: 2026-12-08 12:13
+
+#### [明星下场抢生意、陷高溢价争议，“杂货界爱马仕”还能红多久？](https://www.tmtpost.com/8232541.html)
+**发布时间**: 2026-12-08 12:09
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 15:37
+
+#### [BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码](https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 15:00
+
+#### [AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京](https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 15:00
+
+#### [使用Amazon Bedrock AgentCore可观察性优化生产代理](https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 14:52
+
+#### [AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗](https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 14:41
+
+#### [从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？](https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 14:18
+
+#### [亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业](https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 14:00
+
+#### [Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型](https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 13:00
+
+#### [从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京](https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 12:00
+
+#### [GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动](https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 12:00
+
+#### [Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J](https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 11:00
+
+#### [面向企业私有化场景的推理基础设施：部署适配、服务质量与持续优化｜AICon北京](https://www.infoq.cn/article/3vfJbjUisl7DJoz25DAI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-08 10:00
+
+#### [瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证](https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 19:00
+
+#### [传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机](https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 18:50
+
+#### [从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察](https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 18:32
+
+#### [叶军（不穷）的创业构思、待办、未来策略，以及8个值得追的问题](https://www.infoq.cn/article/dpjZgrKQoOKHIxLmI6y1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 18:16
+
+#### [从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京](https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:39
+
+#### [2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录](https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:25
+
+#### [Self-Evolving Agents 的底座：蚂蚁集团 Ontology 的设计与实践｜AICon北京](https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:25
+
+#### [缓存从“可选”走向“推荐默认”：Next.js 16.4 为 17 铺路](https://www.infoq.cn/article/afl2A0B3rOfQhBHYWBDZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-07 16:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065)
+**发布时间**: 2026-12-08 11:09
+
+#### [派早报：英国政府将于明年五月启动社交平台未成年人禁令等](https://sspai.com/post/120177)
+**发布时间**: 2026-12-08 08:15
+
+#### [派评 | 近期值得关注的 App](https://sspai.com/post/120157)
+**发布时间**: 2026-12-07 18:13
+
+#### [工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)
+**发布时间**: 2026-12-07 15:00
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道](http://www.geekpark.net/news/375031)
+**发布时间**: 2026-12-08 08:41
+
+#### [2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了](http://www.geekpark.net/news/375030)
+**发布时间**: 2026-12-08 01:43
+
+#### [国产大模型，出了一口恶气](http://www.geekpark.net/news/375027)
+**发布时间**: 2026-12-07 22:19
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [逛 GitHub 发现一个 4000+ 人点赞的实时翻译工具，实用性很高。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539074&idx=1&sn=be13ae3e763e22ede13c55ba398ea23f)
+**发布时间**: 2026-12-07 11:43
 
 ---
 

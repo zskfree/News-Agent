@@ -1,7 +1,65 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-07 04:04
+**最后更新时间**: 2026-12-08 08:06
+
+---
+
+## 🆕 最新更新 (2026-12-08 08:06)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Chinese smugglers reroute AI chips through Europe](https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 05:00
+
+#### [Investment-grade inflation](https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 05:00
+
+#### [Who killed the teen Saturday job?](https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 05:00
+
+#### [The book industry is riven with Pangram angst](https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 05:00
+
+#### [US in talks with Glencore and First Quantum to build copper smelter](https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 05:00
+
+#### [China’s exports jump by a third despite pushback from EU and US](https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 03:14
+
+#### [Trump threatens to cut military aid to Ukraine](https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 02:06
+
+#### [Nvidia legal chief distances himself from customer vetting over smuggling](https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1)
+**发布时间**: 2026-12-08 01:50
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst](https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 00:38
+
+#### [How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours](https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 00:27
+
+#### [My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?](https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 23:15
+
+#### [Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?](https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 21:51
+
+#### [Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings](https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 21:30
+
+#### [Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound](https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 21:27
+
+#### [Two reasons why CoreWeave and other neocloud stocks fell on Monday](https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 21:24
+
+#### [Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’](https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 21:20
+
+#### [Why Meta’s stock is bucking the tech sector’s weakness and charming investors](https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-07 21:18
 
 ---
 
