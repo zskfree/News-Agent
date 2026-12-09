@@ -1,7 +1,100 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-09 07:30
+**最后更新时间**: 2026-12-09 23:08
+
+---
+
+## 🆕 最新更新 (2026-12-09 23:08)
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+**发布时间**: 2026-12-09 19:14
+
+#### [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+**发布时间**: 2026-12-09 17:04
+
+#### [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
+**发布时间**: 2026-12-09 00:00
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [百曜科技受邀作为唯一企业代表，出席中科院高级别闭门研讨会](https://www.leiphone.com/category/industrynews/qcThlYbksmLESmvo.html)
+**发布时间**: 2026-12-09 19:03
+
+#### [外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了](https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html)
+**发布时间**: 2026-12-09 17:34
+
+#### [四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代](https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html)
+**发布时间**: 2026-12-09 14:48
+
+#### [Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药](https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html)
+**发布时间**: 2026-12-09 14:31
+
+#### [奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起](https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html)
+**发布时间**: 2026-12-09 13:59
+
+#### [2026生物计算大会在京举办 聚焦“从虚拟细胞到虚拟生物万物”](https://www.leiphone.com/category/industrynews/o6rcpeyfhQEvnDLV.html)
+**发布时间**: 2026-12-09 13:47
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Enable safe agentic payments through your agent with AgentCore payments](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/)
+**发布时间**: 2026-12-09 17:59
+
+#### [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/)
+**发布时间**: 2026-12-09 17:59
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Tackling society’s biggest challenges with interdisciplinary expertise](https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209)
+**发布时间**: 2026-12-09 17:15
+
+#### [An AI sensor can tell from thin air when someone is taking an antidepressant](https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209)
+**发布时间**: 2026-12-09 11:25
+
+#### [MIT to site a Google quantum computer at its new Quantum Systems Laboratory](https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209)
+**发布时间**: 2026-12-09 06:30
+
+#### [A better way to identify unknown molecules](https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209)
+**发布时间**: 2026-12-09 05:00
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！](https://www.qbitai.com/2026/12/516225.html)
+**发布时间**: 2026-12-09 15:49
+
+#### [抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒](https://www.qbitai.com/2026/12/516214.html)
+**发布时间**: 2026-12-09 15:22
+
+#### [AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027](https://www.qbitai.com/2026/12/516191.html)
+**发布时间**: 2026-12-09 10:24
+
+#### [暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体](https://www.qbitai.com/2026/12/516185.html)
+**发布时间**: 2026-12-09 10:02
+
+#### [浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕](https://www.qbitai.com/2026/12/516163.html)
+**发布时间**: 2026-12-09 09:56
+
+#### [信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内](https://www.qbitai.com/2026/12/516148.html)
+**发布时间**: 2026-12-09 09:03
+
+#### [中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”](https://www.qbitai.com/2026/12/516144.html)
+**发布时间**: 2026-12-09 08:49
+
+#### [昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio](https://www.qbitai.com/2026/12/516116.html)
+**发布时间**: 2026-12-09 08:26
+
+#### [这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了](https://www.qbitai.com/2026/12/516096.html)
+**发布时间**: 2026-12-09 06:37
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks](https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/)
+**发布时间**: 2026-12-09 12:11
+
+#### [Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency](https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/)
+**发布时间**: 2026-12-09 11:34
 
 ---
 

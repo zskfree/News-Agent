@@ -1,7 +1,68 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-09 07:34
+**最后更新时间**: 2026-12-09 23:11
+
+---
+
+## 🆕 最新更新 (2026-12-09 23:11)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q](https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 23:03
+
+#### [Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on](https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 22:52
+
+#### [Microsoft’s stock just had its worst day since June. Here’s why.](https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 22:38
+
+#### [More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’](https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 22:33
+
+#### [The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.](https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 22:27
+
+#### [Your boss is buying lunch. Is it rude to order a $54 lobster salad?](https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 22:27
+
+#### [Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy](https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 22:27
+
+#### [Why stocks staged a late comeback, even after the Fed warned of more rate hikes](https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 22:10
+
+#### [Adobe’s stock falls as weak outlook adds to the software sector’s gloom](https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 21:55
+
+#### [Broadcom’s stock rises as the chip maker expects revenue to double](https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 21:48
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal](https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 22:35
+
+#### [Nvidia says it was subpoenaed over Megaspeed in delayed financial filing](https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 22:29
+
+#### [Fed defies Trump with interest rate rise and ‘hawkish’ projections](https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 21:48
+
+#### [US pleads with shipowners to take more risk to get oil through Strait of Hormuz](https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 20:46
+
+#### [Supreme Court questions Trump’s 24-hour deportations to third countries](https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 19:04
+
+#### [Weil’s London staff angered over pay deal U-turn](https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 18:15
+
+#### [Apollo chief warns Nvidia turmoil could undermine AI investment boom](https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 17:39
+
+#### [How the Democrats could still mess up 2028](https://www.ft.com/content/2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 12:41
 
 ---
 

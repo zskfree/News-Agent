@@ -1,7 +1,110 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-09 07:34
+**最后更新时间**: 2026-12-09 23:11
+
+---
+
+## 🆕 最新更新 (2026-12-09 23:11)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席](https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 22:53
+
+#### [AI越来越强，那我还需要跟人学吗?｜极客邦开放日](https://www.infoq.cn/video/JJBsjGzOD2UJawUwCYer?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 16:49
+
+#### [“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码](https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-09 15:37
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [骏成科技的Tier1野心：拟1.05亿控股新通达，跻身吉利一级供应商 | 并购一线](https://www.tmtpost.com/8234613.html)
+**发布时间**: 2026-12-09 22:06
+
+#### [凯莱英35亿加码新分子CDMO：新兴业务撑起1/3营收，资本开支考验现金流](https://www.tmtpost.com/8234590.html)
+**发布时间**: 2026-12-09 21:38
+
+#### [锂电梦醒，回防主业，福鞍股份3.12亿卖出最赚钱资产低位离场](https://www.tmtpost.com/8234607.html)
+**发布时间**: 2026-12-09 21:21
+
+#### [Beijing Blizzard Exposes Limits of ‘All-Scenario’ Driver Assistance](https://www.tmtpost.com/8234609.html)
+**发布时间**: 2026-12-09 20:48
+
+#### [莆田纺织资本最高10亿分步入主，戴氏债务压顶让出保龄宝控制权](https://www.tmtpost.com/8234530.html)
+**发布时间**: 2026-12-09 20:43
+
+#### [字节拆墙，阿里砌墙](https://www.tmtpost.com/8234362.html)
+**发布时间**: 2026-12-09 19:02
+
+#### [陈宇森“四合一”，阿里把办公AI拧成一股绳](https://www.tmtpost.com/8234368.html)
+**发布时间**: 2026-12-09 19:02
+
+#### [单卡时薪118元，DeepSeek打开AI算力新想象](https://www.tmtpost.com/8234374.html)
+**发布时间**: 2026-12-09 19:02
+
+#### [阿里与字节的“二选一”罗生门](https://www.tmtpost.com/8234353.html)
+**发布时间**: 2026-12-09 19:02
+
+#### [TMTPOST SELECT启航，首批AI新物种登台亮相｜2026 T-EDGE](https://www.tmtpost.com/8233699.html)
+**发布时间**: 2026-12-09 18:56
+
+#### [钛媒体「年度科技产品」揭榜 | 2026 EDGE AWARDS](https://www.tmtpost.com/8233602.html)
+**发布时间**: 2026-12-09 18:18
+
+#### [lululemon将于明年上半年退出鞋类业务](https://www.tmtpost.com/8234473.html)
+**发布时间**: 2026-12-09 18:17
+
+#### [蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中](https://www.tmtpost.com/8234370.html)
+**发布时间**: 2026-12-09 18:10
+
+#### [独家 | 它石智航完成股改，传瑞银背景CFO加盟](https://www.tmtpost.com/8233926.html)
+**发布时间**: 2026-12-09 18:08
+
+#### [灵溪实验室CEO汪明浩：心理健康AI不能只“懂你”，更要真正“帮你”](https://www.tmtpost.com/8232843.html)
+**发布时间**: 2026-12-09 17:34
+
+#### [别迷恋“超级大脑” AI重塑制造业拼的是“算得清账”｜2026 T-EDGE](https://www.tmtpost.com/8234405.html)
+**发布时间**: 2026-12-09 17:26
+
+#### [里斯赵春璋：新能源汽车的十年，是人形机器人的前车之鉴](https://www.tmtpost.com/8232719.html)
+**发布时间**: 2026-12-09 17:26
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光](http://www.geekpark.net/news/375149)
+**发布时间**: 2026-12-09 21:25
+
+#### [字节告别「APP 工厂」](http://www.geekpark.net/news/375150)
+**发布时间**: 2026-12-09 21:05
+
+#### [决战 384 天：阿里与荣耀战略合作始末](http://www.geekpark.net/news/375142)
+**发布时间**: 2026-12-09 18:22
+
+#### [不是「用 AI 改造一切」，而是「为 AI 改造一切」](http://www.geekpark.net/news/375115)
+**发布时间**: 2026-12-09 14:02
+
+#### [对话即梦 AI：500 天后，视频能像文字一样被编辑吗？](http://www.geekpark.net/news/375098)
+**发布时间**: 2026-12-09 10:36
+
+#### [姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？](http://www.geekpark.net/news/375094)
+**发布时间**: 2026-12-09 10:26
+
+#### [字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道](http://www.geekpark.net/news/375087)
+**发布时间**: 2026-12-09 07:48
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
+**发布时间**: 2026-12-09 17:30
+
+#### [当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事](https://sspai.com/post/120224)
+**发布时间**: 2026-12-09 15:00
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [豆包工作这个功能有点东西，读财报、研究公司就靠她了。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539082&idx=1&sn=363ad7e17073b152a171011cfaa5ec21)
+**发布时间**: 2026-12-09 12:07
 
 ---
 
