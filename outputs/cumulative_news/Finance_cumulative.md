@@ -1,7 +1,68 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-08 08:06
+**最后更新时间**: 2026-12-09 07:34
+
+---
+
+## 🆕 最新更新 (2026-12-09 07:34)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet](https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 05:00
+
+#### [Beijing’s bid to control the South China Sea](https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 05:00
+
+#### [China shock 2.0 is shaking global trade](https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 05:00
+
+#### [Young people’s financial desperation is being exploited](https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 05:00
+
+#### [Investors bet on higher interest rates into 2029](https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 05:00
+
+#### [Polymarket’s $1bn fundraising held up as investors fret over political backlash](https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 05:00
+
+#### [US budget watchdog chief warns of reckoning over ballooning debt](https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 05:00
+
+#### [Trump aide Natalie Harp emailed Fed officials to demand rate cut](https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 04:51
+
+#### [Surging dollar hits lucrative carry trades](https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 04:00
+
+#### [Houthi attack on Saudi Arabia’s Kingdom Tower injures 13](https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1)
+**发布时间**: 2026-12-09 02:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [How to stop money anxiety from ruining your holidays](https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 04:08
+
+#### [Lululemon is staring down yet another reset: ‘Our beloved icons became stale’](https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 01:03
+
+#### [My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.](https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories)
+**发布时间**: 2026-12-09 00:31
+
+#### [Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says](https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 23:15
+
+#### [Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says](https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 22:26
+
+#### [A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.](https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 22:24
+
+#### [DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.](https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 22:20
+
+#### [Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter](https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-08 22:16
 
 ---
 

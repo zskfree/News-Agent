@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Tue, 08 Dec 2026 08:06:00 GMT</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 08:06:40 GMT</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 07:34:00 GMT</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:34:26 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马</title>
-      <link>https://www.tmtpost.com/8232302.html</link>
-      <description>&lt;![CDATA[“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 14:11:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8232302.html</guid>
+      <title>【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？</title>
+      <link>https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 16:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业</title>
-      <link>https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&amp;utm_medium=article</guid>
+      <title>光帆科技董红光：AI要走出屏幕，从理解需求走向主动行动｜2026 T-EDGE</title>
+      <link>https://www.tmtpost.com/8233494.html</link>
+      <description>&lt;![CDATA[光帆科技董红光：AI要走出屏幕，从理解需求走向主动行动｜2026 T-EDGE]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8233494.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>派早报：英国政府将于明年五月启动社交平台未成年人禁令等</title>
-      <link>https://sspai.com/post/120177</link>
-      <description>&lt;![CDATA[派早报：英国政府将于明年五月启动社交平台未成年人禁令等]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 08:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/120177</guid>
+      <title>派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等</title>
+      <link>https://sspai.com/post/120249</link>
+      <description>&lt;![CDATA[派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 08:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120249</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>千寻智能高阳：用大模型驱动机器人，是用爱因斯坦的脑子做番茄炒蛋</title>
-      <link>https://www.tmtpost.com/8232650.html</link>
-      <description>&lt;![CDATA[千寻智能高阳：用大模型驱动机器人，是用爱因斯坦的脑子做番茄炒蛋]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 15:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8232650.html</guid>
+      <title>从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力</title>
+      <link>https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 15:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>亦诺微医药：十年累亏超26.5亿，流动性风险突出</title>
-      <link>https://www.tmtpost.com/8231353.html</link>
-      <description>&lt;![CDATA[亦诺微医药：十年累亏超26.5亿，流动性风险突出]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 15:12:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8231353.html</guid>
+      <title>从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京</title>
+      <link>https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>博纳西亚：营收连降，申报前夕现突击入股，实控人四年持续套现超2.7亿</title>
-      <link>https://www.tmtpost.com/8231358.html</link>
-      <description>&lt;![CDATA[博纳西亚：营收连降，申报前夕现突击入股，实控人四年持续套现超2.7亿]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 15:11:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8231358.html</guid>
+      <title>AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营</title>
+      <link>https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 14:08:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>2026，谁是IPO第一城？</title>
-      <link>https://www.tmtpost.com/8232724.html</link>
-      <description>&lt;![CDATA[2026，谁是IPO第一城？]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 14:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8232724.html</guid>
+      <title>基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理</title>
+      <link>https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 14:07:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>OpenAI：糟了，我成北美大豆包了</title>
-      <link>https://www.tmtpost.com/8232723.html</link>
-      <description>&lt;![CDATA[OpenAI：糟了，我成北美大豆包了]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 14:20:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8232723.html</guid>
+      <title>DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流</title>
+      <link>https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>光伏企业出海扩产为何踩刹车？钧达股份叫停阿曼2.8亿美元项目，两年筹划落空</title>
-      <link>https://www.tmtpost.com/8232688.html</link>
-      <description>&lt;![CDATA[光伏企业出海扩产为何踩刹车？钧达股份叫停阿曼2.8亿美元项目，两年筹划落空]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 14:08:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8232688.html</guid>
+      <title>从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换</title>
+      <link>https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[从 XCTest 迁到 Swift Testing：1 万个测试，Depop 让 AI 跑流程，脚本做转换]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>雷军一年收获11个IPO，押中宇树、智谱、MiniMax</title>
-      <link>https://www.tmtpost.com/8232693.html</link>
-      <description>&lt;![CDATA[雷军一年收获11个IPO，押中宇树、智谱、MiniMax]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 14:08:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8232693.html</guid>
+      <title>生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京</title>
+      <link>https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
   </channel>
