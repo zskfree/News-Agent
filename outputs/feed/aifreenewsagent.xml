@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 09 Dec 2026 23:08:00 GMT</pubDate>
-    <lastBuildDate>Wed, 09 Dec 2026 23:11:23 GMT</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 20:38:00 GMT</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:40:42 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <description>&lt;![CDATA[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 19:14:00 GMT</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+      <title>今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？</title>
+      <link>https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</link>
+      <description>&lt;![CDATA[今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 21:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
-      <description>&lt;![CDATA[Agents That Wake Up: How CUGA Listens, Acts and Reports Back]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 17:04:00 GMT</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+      <title>独家丨理想AI眼镜或将独立融资，范皓宇担任负责人</title>
+      <link>https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html</link>
+      <description>&lt;![CDATA[独家丨理想AI眼镜或将独立融资，范皓宇担任负责人]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 21:51:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>百曜科技受邀作为唯一企业代表，出席中科院高级别闭门研讨会</title>
-      <link>https://www.leiphone.com/category/industrynews/qcThlYbksmLESmvo.html</link>
-      <description>&lt;![CDATA[百曜科技受邀作为唯一企业代表，出席中科院高级别闭门研讨会]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 19:03:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/qcThlYbksmLESmvo.html</guid>
+      <title>鸿蒙终端破亿，独立开发者和大厂都在寻找新机会</title>
+      <link>https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html</link>
+      <description>&lt;![CDATA[鸿蒙终端破亿，独立开发者和大厂都在寻找新机会]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 18:45:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了</title>
-      <link>https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html</link>
-      <description>&lt;![CDATA[外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 17:34:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html</guid>
+      <title>阿里最新视频生成大模型 HappyWan 已上架百度词元所</title>
+      <link>https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html</link>
+      <description>&lt;![CDATA[阿里最新视频生成大模型 HappyWan 已上架百度词元所]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 17:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代</title>
-      <link>https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html</link>
-      <description>&lt;![CDATA[四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 14:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html</guid>
+      <title>银河通用 2026 生态大会：发布全尺寸双足人形机器人</title>
+      <link>https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html</link>
+      <description>&lt;![CDATA[银河通用 2026 生态大会：发布全尺寸双足人形机器人]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 17:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药</title>
-      <link>https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html</link>
-      <description>&lt;![CDATA[Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 14:31:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html</guid>
+      <title>蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”</title>
+      <link>https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html</link>
+      <description>&lt;![CDATA[蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 16:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起</title>
-      <link>https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html</link>
-      <description>&lt;![CDATA[奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 13:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html</guid>
+      <title>大疆农业发布多款智能农机装备 首次推出自动补给与田间灌溉系统</title>
+      <link>https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html</link>
+      <description>&lt;![CDATA[大疆农业发布多款智能农机装备 首次推出自动补给与田间灌溉系统]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 16:47:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>2026生物计算大会在京举办 聚焦“从虚拟细胞到虚拟生物万物”</title>
-      <link>https://www.leiphone.com/category/industrynews/o6rcpeyfhQEvnDLV.html</link>
-      <description>&lt;![CDATA[2026生物计算大会在京举办 聚焦“从虚拟细胞到虚拟生物万物”]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 13:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/o6rcpeyfhQEvnDLV.html</guid>
+      <title>ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD</title>
+      <link>https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html</link>
+      <description>&lt;![CDATA[ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 15:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Enable safe agentic payments through your agent with AgentCore payments</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</link>
-      <description>&lt;![CDATA[Enable safe agentic payments through your agent with AgentCore payments]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 17:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</guid>
+      <title>让 AI Agent 接管机器人研发，是具身的 Scaling Law?</title>
+      <link>https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html</link>
+      <description>&lt;![CDATA[让 AI Agent 接管机器人研发，是具身的 Scaling Law?]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 15:37:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/</link>
-      <description>&lt;![CDATA[AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 17:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/</guid>
+      <title>蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目</title>
+      <link>https://www.leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html</link>
+      <description>&lt;![CDATA[蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 15:11:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html</guid>
       <category>Ai</category>
     </item>
   </channel>

@@ -1,7 +1,74 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-09 23:11
+**最后更新时间**: 2026-12-10 20:40
+
+---
+
+## 🆕 最新更新 (2026-12-10 20:40)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Gadi Eisenkot wins confidence vote to form new government in Israel](https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 20:21
+
+#### [Nvidia proposes renting its chips to foreign customers to limit smuggling](https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 20:16
+
+#### [Stocks slide and dollar surges after Fed signals further rate rises](https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 20:02
+
+#### [Nscale board considers selling off flagship West Virginia site](https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 19:29
+
+#### [Huang apologises for ‘poor judgment’ in intelligence committee testimony](https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 19:16
+
+#### [Why Trump’s targeted tariffs are needed](https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c)
+**发布时间**: 2026-12-10 18:49
+
+#### [KPMG headcount falls for first time since 2010](https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 16:39
+
+#### [Putin vows to expand Crimea corridor and fortify Kaliningrad](https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 12:02
+
+#### [How the plan to topple Iran’s regime fell apart](https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 05:00
+
+#### [Ukraine’s postwar defence to cost up to $900bn](https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 05:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more](https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 20:19
+
+#### [I used to avoid returning things. These 3 tips helped me get $135 back this fall.](https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 19:40
+
+#### [Time magazine’s person of the year Dario Amodei is now the face of AI](https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 19:25
+
+#### [The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.](https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 19:21
+
+#### [Fed rate hikes are flattening the yield curve again. Could a recession warning be next?](https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 19:03
+
+#### [Over 65? You have 2 years left to convert to a Roth with this tax break.](https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 18:47
+
+#### [Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech](https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 18:41
+
+#### [Could you stomach a bitcoin-funded retirement right now?](https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 18:21
+
+#### [Private equity in your 401(k)? Trump says yes. Warren Buffett said no.](https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 18:20
+
+#### [‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?](https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 18:15
 
 ---
 

@@ -1,7 +1,152 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-09 23:11
+**最后更新时间**: 2026-12-10 20:40
+
+---
+
+## 🆕 最新更新 (2026-12-10 20:40)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [AI板块抛售潮让Booking及其他成长股出现了买入机会](https://www.tmtpost.com/8236523.html)
+**发布时间**: 2026-12-10 22:42
+
+#### [纽约市的亚马逊法案，挡不住摩根大通喊出“卖出UPS”](https://www.tmtpost.com/8236519.html)
+**发布时间**: 2026-12-10 22:41
+
+#### [芯爱科技冲刺A股：五年半获超50亿元社会资本，百亿产能押注高端基板](https://www.tmtpost.com/8236404.html)
+**发布时间**: 2026-12-10 20:42
+
+#### [上会前最后一道函：瀚蓝环境29.98亿收购粤丰环保剩余权益](https://www.tmtpost.com/8236349.html)
+**发布时间**: 2026-12-10 20:34
+
+#### [运输收入腰斩、中药业务补位，乐氏国际控股调整2580万港元募资投向中药仓储](https://www.tmtpost.com/8236303.html)
+**发布时间**: 2026-12-10 20:15
+
+#### [亚马逊能拿到中国商家的“大结果”吗？](https://www.tmtpost.com/8234455.html)
+**发布时间**: 2026-12-10 20:14
+
+#### [HappyWan爆火背后，阿里不再需要那么多“小阿里”](https://www.tmtpost.com/8234614.html)
+**发布时间**: 2026-12-10 20:11
+
+#### [业绩刚回暖的虎牙，又双叒叕因直播内容违规“吃罚单”](https://www.tmtpost.com/8234652.html)
+**发布时间**: 2026-12-10 20:10
+
+#### [硅光元年，国产芯片产业链机会来了？](https://www.tmtpost.com/8236056.html)
+**发布时间**: 2026-12-10 19:27
+
+#### [桐乡的工业涨了 10%，撑住它的不是那根最有名的丝，是三条新腿](https://www.tmtpost.com/8235952.html)
+**发布时间**: 2026-12-10 19:27
+
+#### [给AI「喂料」的公司，被百度腾讯抄了后路](https://www.tmtpost.com/8234398.html)
+**发布时间**: 2026-12-10 19:27
+
+#### [围剿老铺黄金的，怎么都是贵替？](https://www.tmtpost.com/8235919.html)
+**发布时间**: 2026-12-10 19:16
+
+#### [此刻的超级工业浪潮，散热开始与芯片、HBM平起平坐](https://www.tmtpost.com/8235706.html)
+**发布时间**: 2026-12-10 19:16
+
+#### [7-Eleven将开1800平7-Market超市](https://www.tmtpost.com/8235300.html)
+**发布时间**: 2026-12-10 19:15
+
+#### [近1亿收购关联方亏损标的，业绩补偿上限1386万元：望变电气涨停仍有风险账 | 并购一线](https://www.tmtpost.com/8236187.html)
+**发布时间**: 2026-12-10 19:09
+
+#### [钛媒体「年度汽车科技产品」揭榜 | 2026 EDGE AWARDS](https://www.tmtpost.com/8234651.html)
+**发布时间**: 2026-12-10 18:08
+
+#### [钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS](https://www.tmtpost.com/8235984.html)
+**发布时间**: 2026-12-10 17:35
+
+#### [业内预判明年智能手机出货量跌破10亿部，但还会涨价](https://www.tmtpost.com/8236082.html)
+**发布时间**: 2026-12-10 17:33
+
+#### [光伏装机超越煤电，光储融合重构新型电力下半场](https://www.tmtpost.com/8235948.html)
+**发布时间**: 2026-12-10 17:26
+
+#### [钛媒体「年度大健康产业」揭榜丨2026 EDGE AWARDS](https://www.tmtpost.com/8235453.html)
+**发布时间**: 2026-12-10 17:22
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？](https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 21:39
+
+#### [跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力](https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 18:41
+
+#### [AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京](https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 15:00
+
+#### [昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio](https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 14:57
+
+#### [Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险](https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 14:00
+
+#### [Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为](https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 13:00
+
+#### [打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京](https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 12:00
+
+#### [一个端点开放整段 CIDR：PrivateLink 是更方便了，还是风险更大了？](https://www.infoq.cn/article/TfaWZ7jsmklzk7P04J4I?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 12:00
+
+#### [谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件](https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 12:00
+
+#### [NetWasm 0.10 提升了 C# 在 WebAssembly 上的运行速度，现已比 Mono AOT 更快](https://www.infoq.cn/article/C0LddjN8X22ofcUf7pS2?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 11:00
+
+#### [AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京](https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 10:00
+
+#### [AI Infra 的下一场效率革命：从极致优化到自我进化](https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 10:00
+
+#### [谷歌如何将 GKE API 超时问题追溯到 Linux 内核中的一个 TCP 漏洞](https://www.infoq.cn/article/yO0cECe8FEjuJZODrFM2?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 10:00
+
+#### [不止买量：中国App出海如何建立增长新引擎](https://www.infoq.cn/article/o7268l5ooXWbQWZMiq5l?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 08:36
+
+#### [机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra](https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 08:00
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争](http://www.geekpark.net/news/375235)
+**发布时间**: 2026-12-10 21:03
+
+#### [70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」](http://www.geekpark.net/news/375233)
+**发布时间**: 2026-12-10 20:18
+
+#### [当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」](http://www.geekpark.net/news/375231)
+**发布时间**: 2026-12-10 19:24
+
+#### [一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业](http://www.geekpark.net/news/375230)
+**发布时间**: 2026-12-10 19:07
+
+#### [新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」](http://www.geekpark.net/news/375204)
+**发布时间**: 2026-12-10 15:23
+
+#### [英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道](http://www.geekpark.net/news/375151)
+**发布时间**: 2026-12-10 08:16
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
+**发布时间**: 2026-12-10 14:10
+
+#### [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
+**发布时间**: 2026-12-10 08:15
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [这个开源模型登上热榜 No.1，我用 16GB 的 Mac 跑起来了。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539083&idx=1&sn=0c01fe87b3c4b33fde77dc727cbff30b)
+**发布时间**: 2026-12-10 11:04
 
 ---
 

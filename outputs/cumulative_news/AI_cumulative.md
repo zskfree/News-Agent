@@ -1,7 +1,153 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-09 23:08
+**最后更新时间**: 2026-12-10 20:38
+
+---
+
+## 🆕 最新更新 (2026-12-10 20:38)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？](https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html)
+**发布时间**: 2026-12-10 21:54
+
+#### [独家丨理想AI眼镜或将独立融资，范皓宇担任负责人](https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html)
+**发布时间**: 2026-12-10 21:51
+
+#### [鸿蒙终端破亿，独立开发者和大厂都在寻找新机会](https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html)
+**发布时间**: 2026-12-10 18:45
+
+#### [阿里最新视频生成大模型 HappyWan 已上架百度词元所](https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html)
+**发布时间**: 2026-12-10 17:26
+
+#### [银河通用 2026 生态大会：发布全尺寸双足人形机器人](https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html)
+**发布时间**: 2026-12-10 17:23
+
+#### [蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”](https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html)
+**发布时间**: 2026-12-10 16:49
+
+#### [大疆农业发布多款智能农机装备 首次推出自动补给与田间灌溉系统](https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html)
+**发布时间**: 2026-12-10 16:47
+
+#### [ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD](https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html)
+**发布时间**: 2026-12-10 15:42
+
+#### [让 AI Agent 接管机器人研发，是具身的 Scaling Law?](https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html)
+**发布时间**: 2026-12-10 15:37
+
+#### [蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目](https://www.leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html)
+**发布时间**: 2026-12-10 15:11
+
+#### [腾讯音乐副总裁潘才俊发文支持谷建芬维权](https://www.leiphone.com/category/industrynews/8PXgWjS3gZOYytYf.html)
+**发布时间**: 2026-12-10 11:50
+
+#### [好技术人人可享！比亚迪天神之眼坚持软件标配，不搞订阅收费](https://www.leiphone.com/category/industrynews/t6rD5Q9xO6CfjzXA.html)
+**发布时间**: 2026-12-10 11:34
+
+#### [DJI大疆发布Osmo Pocket 4P增距镜，拉近远处精彩](https://www.leiphone.com/category/industrynews/fbM4VRmS73ko7548.html)
+**发布时间**: 2026-12-10 11:08
+
+#### [全行业首发！昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟](https://www.leiphone.com/category/ai/ON498vAx4Zcjc0sb.html)
+**发布时间**: 2026-12-10 10:24
+
+#### [千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作](https://www.leiphone.com/category/industrynews/FJy1pGOFXEd9UMku.html)
+**发布时间**: 2026-12-10 10:14
+
+#### [守交规骑手获万元现金大奖，美团“不闯红灯”激励活动深圳收官](https://www.leiphone.com/category/industrynews/T9afl1rcxZhdnfiY.html)
+**发布时间**: 2026-12-10 10:09
+
+#### [英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流](https://www.leiphone.com/category/industrynews/xexltfTUIVOkoKwb.html)
+**发布时间**: 2026-12-10 09:54
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)
+**发布时间**: 2026-12-10 20:12
+
+#### [Track agent failures with continuous insights in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-10 19:11
+
+#### [Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/)
+**发布时间**: 2026-12-10 18:52
+
+#### [Accelerate data preparation with the Amazon SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/)
+**发布时间**: 2026-12-10 17:09
+
+#### [From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore](https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/)
+**发布时间**: 2026-12-10 17:02
+
+#### [How GUESS builds shoppable looks with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/)
+**发布时间**: 2026-12-10 16:52
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
+**发布时间**: 2026-12-10 19:15
+
+#### [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
+**发布时间**: 2026-12-10 15:05
+
+#### [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
+**发布时间**: 2026-12-10 09:18
+
+#### [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages)
+**发布时间**: 2026-12-10 00:00
+
+#### [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)
+**发布时间**: 2026-12-10 00:00
+
+#### [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)
+**发布时间**: 2026-12-10 00:00
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report](https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/)
+**发布时间**: 2026-12-10 15:32
+
+#### [Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance](https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/)
+**发布时间**: 2026-12-10 11:12
+
+#### [MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed](https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/)
+**发布时间**: 2026-12-10 04:21
+
+#### [Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model](https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/)
+**发布时间**: 2026-12-09 23:43
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [21位AI一线大牛在北京分享的年度认知，已被300万人围观](https://www.qbitai.com/2026/12/516410.html)
+**发布时间**: 2026-12-10 10:39
+
+#### [突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了](https://www.qbitai.com/2026/12/516403.html)
+**发布时间**: 2026-12-10 09:09
+
+#### [四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2](https://www.qbitai.com/2026/12/516393.html)
+**发布时间**: 2026-12-10 08:54
+
+#### [17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光](https://www.qbitai.com/2026/12/516330.html)
+**发布时间**: 2026-12-10 07:23
+
+#### [OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！](https://www.qbitai.com/2026/12/516326.html)
+**发布时间**: 2026-12-10 07:10
+
+#### [PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声](https://www.qbitai.com/2026/12/516318.html)
+**发布时间**: 2026-12-10 06:13
+
+#### [昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟](https://www.qbitai.com/2026/12/516312.html)
+**发布时间**: 2026-12-10 06:07
+
+#### [考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一](https://www.qbitai.com/2026/12/516244.html)
+**发布时间**: 2026-12-10 03:56
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-10日刊](https://hex2077.dev/docs/2026-12/2026-12-10/)
+**发布时间**: 2026-12-10 03:12
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Reasoning system guides LLMs to choose the best problem-solving strategy](https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210)
+**发布时间**: 2026-12-10 00:00
 
 ---
 
