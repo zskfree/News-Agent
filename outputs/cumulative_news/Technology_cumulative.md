@@ -1,7 +1,123 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-10 20:40
+**最后更新时间**: 2026-12-11 11:58
+
+---
+
+## 🆕 最新更新 (2026-12-11 11:58)
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [杨慧：AI 的下一次提速，可能来自量子计算](http://www.geekpark.net/news/375287)
+**发布时间**: 2026-12-11 19:44
+
+#### [小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起](http://www.geekpark.net/news/375238)
+**发布时间**: 2026-12-11 08:21
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [年轻人的闲置经济学：一场2万亿的消费转向](https://www.tmtpost.com/8237091.html)
+**发布时间**: 2026-12-11 19:38
+
+#### [山姆美团阿里，猛攻前置仓](https://www.tmtpost.com/8237375.html)
+**发布时间**: 2026-12-11 19:38
+
+#### [顺丰代收货款潜行1460天](https://www.tmtpost.com/8237355.html)
+**发布时间**: 2026-12-11 19:38
+
+#### [正浩EcoFlow的“第二曲线”考题](https://www.tmtpost.com/8237252.html)
+**发布时间**: 2026-12-11 18:47
+
+#### [回款1亿才付钱：*ST明德2850万买下一笔2.65亿旧账的追偿权](https://www.tmtpost.com/8237281.html)
+**发布时间**: 2026-12-11 18:32
+
+#### [2026 EDGE AWARDS年度十大科技人物重磅揭晓](https://www.tmtpost.com/8237518.html)
+**发布时间**: 2026-12-11 18:21
+
+#### [AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE](https://www.tmtpost.com/8237373.html)
+**发布时间**: 2026-12-11 18:17
+
+#### [腾讯游戏告别“洋枪队”](https://www.tmtpost.com/8237296.html)
+**发布时间**: 2026-12-11 18:03
+
+#### [GLP-1竞争存在一条“暗线”](https://www.tmtpost.com/8237299.html)
+**发布时间**: 2026-12-11 18:03
+
+#### [机器人赛道，突然挤满了大模型公司](https://www.tmtpost.com/8237183.html)
+**发布时间**: 2026-12-11 18:03
+
+#### [GPU只租不卖，黄仁勋爆改向Neocloud供货模式](https://www.tmtpost.com/8237260.html)
+**发布时间**: 2026-12-11 17:54
+
+#### [实测Nano Banana 3：生图模型开始交“源文件”，设计师要爽翻了？](https://www.tmtpost.com/8237235.html)
+**发布时间**: 2026-12-11 17:48
+
+#### [不想变老的打工人，把山姆399元的抗炎三件套买火了](https://www.tmtpost.com/8237357.html)
+**发布时间**: 2026-12-11 17:48
+
+#### [我国牵头制定的全球首个法定数字货币ISO国际标准发布](https://www.tmtpost.com/8237432.html)
+**发布时间**: 2026-12-11 17:48
+
+#### [吃大红果长大的AI短剧们，也想拿IP复利的大结果](https://www.tmtpost.com/8237203.html)
+**发布时间**: 2026-12-11 17:34
+
+#### [一个警告AI会毁灭人类的人，成了《时代》年度人物](https://www.tmtpost.com/8237195.html)
+**发布时间**: 2026-12-11 17:34
+
+#### [2027WAIC香港：AI产业的竞争，已经从"生成可能"转向"选择方向"](https://www.tmtpost.com/8237348.html)
+**发布时间**: 2026-12-11 17:28
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
+**发布时间**: 2026-12-11 18:43
+
+#### [Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834)
+**发布时间**: 2026-12-11 15:00
+
+#### [AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462)
+**发布时间**: 2026-12-11 10:45
+
+#### [派早报：小米推出多款新品等](https://sspai.com/post/120372)
+**发布时间**: 2026-12-11 08:43
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？](https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 15:48
+
+#### [业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验](https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 15:37
+
+#### [企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京](https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 15:00
+
+#### [DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了](https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 14:00
+
+#### [让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测](https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 13:36
+
+#### [15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟](https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 13:00
+
+#### [SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京](https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 12:00
+
+#### [容器普及了，虚拟机退场了吗？CNCF 调研：平均 53% 的生产应用仍跑在虚拟机上](https://www.infoq.cn/article/RHgU7pYbY9qOrF2iOHdf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 12:00
+
+#### [Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？](https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 11:00
+
+#### [AlwaysPreTouch 可以删了吗？JDK 28 把 ZGC 内存准备搬到后台](https://www.infoq.cn/article/Cpqjbi32WY0hBBEsbd4v?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 10:00
+
+#### [AI Friendly 架构：大规模微服务的可读性实践｜AICon北京](https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-11 10:00
+
+#### [Claude 写了 800 行脚本完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险](https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-10 14:00
 
 ---
 

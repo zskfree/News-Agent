@@ -1,7 +1,71 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-10 20:38
+**最后更新时间**: 2026-12-11 11:56
+
+---
+
+## 🆕 最新更新 (2026-12-11 11:56)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一](https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html)
+**发布时间**: 2026-12-11 16:56
+
+#### [不动液冷系统，只换一块冷板，GPU就能再降10℃？](https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html)
+**发布时间**: 2026-12-11 16:44
+
+#### [智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)
+**发布时间**: 2026-12-11 15:24
+
+#### [扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作](https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html)
+**发布时间**: 2026-12-11 13:48
+
+#### [独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机](https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html)
+**发布时间**: 2026-12-11 13:42
+
+#### [工具派失灵，三元课堂兴起：AI 教育走到新的分水岭](https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html)
+**发布时间**: 2026-12-11 13:28
+
+#### [独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿](https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html)
+**发布时间**: 2026-12-11 11:18
+
+#### [出口大涨！阿里国际站面向中小商家推出海三重利好](https://www.leiphone.com/category/industrynews/JaGWXr3JJSXiC0rM.html)
+**发布时间**: 2026-12-11 11:16
+
+#### [“千问大小姐”上线引版权关注，千问官方已确认购买版权](https://www.leiphone.com/category/industrynews/pQSTekcsiCpnzg01.html)
+**发布时间**: 2026-12-11 11:11
+
+#### [独家丨华工博士团队创业，瞄准仿生机器人「造脸」](https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html)
+**发布时间**: 2026-12-11 10:26
+
+#### [重塑民企渠道一年多，WPS 365在制造业跑出「新样本」](https://www.leiphone.com/category/gypractice/EpkUKfdCs50abtRH.html)
+**发布时间**: 2026-12-11 09:54
+
+#### [美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报](https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html)
+**发布时间**: 2026-12-11 09:15
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code](https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/)
+**发布时间**: 2026-12-11 03:32
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-11日刊](https://hex2077.dev/docs/2026-12/2026-12-11/)
+**发布时间**: 2026-12-11 02:55
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)
+**发布时间**: 2026-12-11 00:00
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-10 22:29
+
+#### [Build conversational voice agents on WebRTC with Amazon IVS](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)
+**发布时间**: 2026-12-10 21:29
 
 ---
 

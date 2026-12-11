@@ -1,7 +1,74 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-10 20:40
+**最后更新时间**: 2026-12-11 11:58
+
+---
+
+## 🆕 最新更新 (2026-12-11 11:58)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.](https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 11:51
+
+#### [Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns](https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 11:47
+
+#### [Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans](https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 11:28
+
+#### [The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow](https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 11:24
+
+#### [Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million](https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 10:02
+
+#### [My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.](https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 10:00
+
+#### [GameStop’s stock drops 13% after the company proposes more than doubling its share count](https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 00:16
+
+#### [Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out](https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 23:32
+
+#### [Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return](https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-10 22:41
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Oil sinks to four-month low on Iran peace hopes](https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 11:21
+
+#### [Emerging markets aren’t what you think](https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 10:33
+
+#### [Bessent’s market interventions fade as investors bet against ‘the house’](https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 09:45
+
+#### [Eisenkot replaces Netanyahu as Israel’s prime minister](https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 09:44
+
+#### [Tech stocks stabilise after sharp sell-off](https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 09:06
+
+#### [Can Netanyahu make a comeback?](https://www.ft.com/content/ca9240ef-d205-48e5-8bbe-20f8b644e54b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 05:00
+
+#### [Trump’s fight for cultural capital in his new Gilded Age](https://www.ft.com/content/f961dfb0-2e86-44e8-af3a-5d3ea2621481?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 05:00
+
+#### [China takes aim at Europe’s last shipbuilding stronghold](https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 05:00
+
+#### [Germany to install anti-ballistic radars on Nato’s eastern flank](https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 05:00
+
+#### [Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says](https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 01:35
+
+#### [Eisenkot’s next test: ‘repair’ Israel](https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-10 22:06
 
 ---
 
