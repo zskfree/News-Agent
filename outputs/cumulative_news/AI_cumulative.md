@@ -1,7 +1,93 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-11 11:56
+**最后更新时间**: 2026-12-12 12:11
+
+---
+
+## 🆕 最新更新 (2026-12-12 12:11)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”](https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html)
+**发布时间**: 2026-12-12 14:02
+
+#### [羊年贺岁装帧册首次线上发行，支付宝上可预约](https://www.leiphone.com/category/industrynews/dEwYMUs9gWDZEPry.html)
+**发布时间**: 2026-12-11 21:19
+
+#### [美团民宿报告：约48万家民宿开在非遗美食200米生活圈内](https://www.leiphone.com/category/industrynews/GpfobgykqeaIZg7R.html)
+**发布时间**: 2026-12-11 21:07
+
+#### [中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统](https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html)
+**发布时间**: 2026-12-11 20:22
+
+#### [小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区](https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html)
+**发布时间**: 2026-12-11 19:29
+
+#### [颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM](https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html)
+**发布时间**: 2026-12-11 18:42
+
+#### [Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？](https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html)
+**发布时间**: 2026-12-11 18:38
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-12日刊](https://hex2077.dev/docs/2026-12/2026-12-12/)
+**发布时间**: 2026-12-12 02:51
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model](https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/)
+**发布时间**: 2026-12-12 00:56
+
+#### [Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding](https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/)
+**发布时间**: 2026-12-11 12:02
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)
+**发布时间**: 2026-12-11 17:00
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Introducing Claude Managed Agents for Amazon Bedrock (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)
+**发布时间**: 2026-12-11 16:12
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的](https://www.qbitai.com/2026/12/516661.html)
+**发布时间**: 2026-12-11 14:12
+
+#### [刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜](https://www.qbitai.com/2026/12/516571.html)
+**发布时间**: 2026-12-11 13:53
+
+#### [MiniMax还有高手！内部模型MIM，今起向科研机构分级开放](https://www.qbitai.com/2026/12/516558.html)
+**发布时间**: 2026-12-11 10:59
+
+#### [网易有道CEO周枫：2026 年终观察——生产力 AI 的起点](https://www.qbitai.com/2026/12/516554.html)
+**发布时间**: 2026-12-11 08:36
+
+#### [无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地](https://www.qbitai.com/2026/12/516549.html)
+**发布时间**: 2026-12-11 08:31
+
+#### [刚刚，OpenAI被曝解散了数学团队](https://www.qbitai.com/2026/12/516523.html)
+**发布时间**: 2026-12-11 05:29
+
+#### [刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code](https://www.qbitai.com/2026/12/516515.html)
+**发布时间**: 2026-12-11 02:50
+
+#### [超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场](https://www.qbitai.com/2026/12/516501.html)
+**发布时间**: 2026-12-11 02:35
+
+#### [智己压轴旗舰33.98万开卖，后轮转向也能交给AI了](https://www.qbitai.com/2026/12/516470.html)
+**发布时间**: 2026-12-11 01:44
+
+#### [OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027](https://www.qbitai.com/2026/12/516452.html)
+**发布时间**: 2026-12-11 01:35
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)
+**发布时间**: 2026-12-11 00:00
 
 ---
 

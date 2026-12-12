@@ -1,7 +1,99 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-11 11:58
+**最后更新时间**: 2026-12-12 12:13
+
+---
+
+## 🆕 最新更新 (2026-12-12 12:13)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑](https://www.tmtpost.com/8238148.html)
+**发布时间**: 2026-12-12 18:07
+
+#### [固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？](https://www.tmtpost.com/8238170.html)
+**发布时间**: 2026-12-12 18:06
+
+#### [全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁](https://www.tmtpost.com/8238236.html)
+**发布时间**: 2026-12-12 18:06
+
+#### [腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台](https://www.tmtpost.com/8237989.html)
+**发布时间**: 2026-12-12 17:55
+
+#### [2026年，打工人给AI烧了多少钱？](https://www.tmtpost.com/8238085.html)
+**发布时间**: 2026-12-12 17:55
+
+#### [想不起扔在哪的机械硬盘，还有大批人在狂买](https://www.tmtpost.com/8238141.html)
+**发布时间**: 2026-12-12 17:55
+
+#### [34万元甩卖55%股权，美锦能源断臂止损，煤焦化持续失血，氢能仍未盈利，第二曲线何时跑通？](https://www.tmtpost.com/8238169.html)
+**发布时间**: 2026-12-12 17:54
+
+#### [独家｜轻舟智航两位高管离职，业务量正在调整](https://www.tmtpost.com/8237799.html)
+**发布时间**: 2026-12-12 17:14
+
+#### [从资本造梦到泡沫退潮，低空经济开始重新算账](https://www.tmtpost.com/8238121.html)
+**发布时间**: 2026-12-12 16:28
+
+#### [被挤压的中腰部茶饮：坚守已是胜利](https://www.tmtpost.com/8237946.html)
+**发布时间**: 2026-12-12 14:48
+
+#### [当字节开始为故事下注](https://www.tmtpost.com/8238009.html)
+**发布时间**: 2026-12-12 14:48
+
+#### [视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦](https://www.tmtpost.com/8238012.html)
+**发布时间**: 2026-12-12 14:48
+
+#### [百度，成了BAT里最后一个给老板送礼的](https://www.tmtpost.com/8237990.html)
+**发布时间**: 2026-12-12 14:48
+
+#### [中国人形机器人，会重演无人机的“大疆时刻”吗？](https://www.tmtpost.com/8238044.html)
+**发布时间**: 2026-12-12 13:31
+
+#### [一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场](https://www.tmtpost.com/8237660.html)
+**发布时间**: 2026-12-12 11:12
+
+#### [具身机器人的人才战：大脑在升值，算法年薪高达300万元](https://www.tmtpost.com/8236799.html)
+**发布时间**: 2026-12-12 11:06
+
+#### [OpenAI 计划于 2027 年初进行 IPO](https://www.tmtpost.com/8237829.html)
+**发布时间**: 2026-12-12 10:57
+
+#### [2025 年泰州第二，2026 年前三季度第五，兴化掉在哪一步](https://www.tmtpost.com/8237812.html)
+**发布时间**: 2026-12-12 10:50
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
+**发布时间**: 2026-12-12 15:53
+
+#### [2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
+**发布时间**: 2026-12-12 14:40
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京](https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-12 15:00
+
+#### [面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京](https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-12 12:00
+
+#### [我看着没问题：评判 AI 输出，需要你自身具备知识基础](https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-12 11:00
+
+#### [面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京](https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-12 10:00
+
+#### [LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统](https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-12 10:00
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道](http://www.geekpark.net/news/375291)
+**发布时间**: 2026-12-12 08:44
+
+#### [爆款沉淀一年半后，小米眼镜想帮 AI 看清你](http://www.geekpark.net/news/375290)
+**发布时间**: 2026-12-12 00:37
 
 ---
 

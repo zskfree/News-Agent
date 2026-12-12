@@ -1,7 +1,65 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-11 11:58
+**最后更新时间**: 2026-12-12 12:13
+
+---
+
+## 🆕 最新更新 (2026-12-12 12:13)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Meloni scuppers extension of EU carbon trading system](https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-12 11:14
+
+#### [US consumers stockpile goods and cancel flights in response to tech mayhem](https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1)
+**发布时间**: 2026-12-12 11:00
+
+#### [The booming business of being alone](https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1)
+**发布时间**: 2026-12-12 05:00
+
+#### [How to tell whether AI is safe](https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52)
+**发布时间**: 2026-12-12 05:00
+
+#### [Britain’s fatal laughter](https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-12 05:00
+
+#### [Anthropic’s first major investor says AI labs are ‘walking off the cliff’](https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1)
+**发布时间**: 2026-12-12 05:00
+
+#### [US Senate averts shutdown by passing short-term funding bill](https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-12 02:26
+
+#### [Ryanair, Jet2 and Wizz Air hit by data breaches](https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1)
+**发布时间**: 2026-12-12 00:28
+
+#### [Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’](https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 23:30
+
+#### [Cyber security stocks soar as AI fears mount](https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-11 21:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?](https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 02:01
+
+#### [Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff](https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 01:02
+
+#### [19 stocks that were up at least 5% as the S&P 500 sank this week](https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 22:33
+
+#### [Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.](https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 22:27
+
+#### [Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans](https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 22:23
+
+#### [The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began](https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 22:08
+
+#### [The 10-year Treasury yield is falling fast in December as investors flip between relief and fear](https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories)
+**发布时间**: 2026-12-11 21:41
 
 ---
 

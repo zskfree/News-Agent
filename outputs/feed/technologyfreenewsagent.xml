@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 11 Dec 2026 11:58:00 GMT</pubDate>
-    <lastBuildDate>Fri, 11 Dec 2026 11:59:09 GMT</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 12:13:00 GMT</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:14:05 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起</title>
-      <link>http://www.geekpark.net/news/375238</link>
-      <description>&lt;![CDATA[小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 08:21:00 GMT</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/375238</guid>
+      <title>腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台</title>
+      <link>https://www.tmtpost.com/8237989.html</link>
+      <description>&lt;![CDATA[腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 17:55:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8237989.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>2026 EDGE AWARDS年度十大科技人物重磅揭晓</title>
-      <link>https://www.tmtpost.com/8237518.html</link>
-      <description>&lt;![CDATA[2026 EDGE AWARDS年度十大科技人物重磅揭晓]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 18:21:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8237518.html</guid>
+      <title>LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统</title>
+      <link>https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>我国牵头制定的全球首个法定数字货币ISO国际标准发布</title>
-      <link>https://www.tmtpost.com/8237432.html</link>
-      <description>&lt;![CDATA[我国牵头制定的全球首个法定数字货币ISO国际标准发布]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 17:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8237432.html</guid>
+      <title>GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道</title>
+      <link>http://www.geekpark.net/news/375291</link>
+      <description>&lt;![CDATA[GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 08:44:00 GMT</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375291</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？</title>
-      <link>https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 15:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&amp;utm_medium=article</guid>
+      <title>左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑</title>
+      <link>https://www.tmtpost.com/8238148.html</link>
+      <description>&lt;![CDATA[左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 18:07:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8238148.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验</title>
-      <link>https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 15:37:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&amp;utm_medium=article</guid>
+      <title>固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？</title>
+      <link>https://www.tmtpost.com/8238170.html</link>
+      <description>&lt;![CDATA[固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 18:06:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8238170.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京</title>
-      <link>https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&amp;utm_medium=article</guid>
+      <title>全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁</title>
+      <link>https://www.tmtpost.com/8238236.html</link>
+      <description>&lt;![CDATA[全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 18:06:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8238236.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟</title>
-      <link>https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[15 分钟上限维持八年后，亚马逊云科技将 Lambda 超时时间翻倍至 30 分钟]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 13:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/7mDsOA8sCtsF7eDufzbR?utm_source=rss&amp;utm_medium=article</guid>
+      <title>2026年，打工人给AI烧了多少钱？</title>
+      <link>https://www.tmtpost.com/8238085.html</link>
+      <description>&lt;![CDATA[2026年，打工人给AI烧了多少钱？]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 17:55:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8238085.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>杨慧：AI 的下一次提速，可能来自量子计算</title>
-      <link>http://www.geekpark.net/news/375287</link>
-      <description>&lt;![CDATA[杨慧：AI 的下一次提速，可能来自量子计算]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 19:44:00 GMT</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/375287</guid>
+      <title>想不起扔在哪的机械硬盘，还有大批人在狂买</title>
+      <link>https://www.tmtpost.com/8238141.html</link>
+      <description>&lt;![CDATA[想不起扔在哪的机械硬盘，还有大批人在狂买]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 17:55:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8238141.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>年轻人的闲置经济学：一场2万亿的消费转向</title>
-      <link>https://www.tmtpost.com/8237091.html</link>
-      <description>&lt;![CDATA[年轻人的闲置经济学：一场2万亿的消费转向]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 19:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8237091.html</guid>
+      <title>34万元甩卖55%股权，美锦能源断臂止损，煤焦化持续失血，氢能仍未盈利，第二曲线何时跑通？</title>
+      <link>https://www.tmtpost.com/8238169.html</link>
+      <description>&lt;![CDATA[34万元甩卖55%股权，美锦能源断臂止损，煤焦化持续失血，氢能仍未盈利，第二曲线何时跑通？]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 17:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8238169.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>山姆美团阿里，猛攻前置仓</title>
-      <link>https://www.tmtpost.com/8237375.html</link>
-      <description>&lt;![CDATA[山姆美团阿里，猛攻前置仓]]&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 19:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8237375.html</guid>
+      <title>独家｜轻舟智航两位高管离职，业务量正在调整</title>
+      <link>https://www.tmtpost.com/8237799.html</link>
+      <description>&lt;![CDATA[独家｜轻舟智航两位高管离职，业务量正在调整]]&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 17:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8237799.html</guid>
       <category>Technology</category>
     </item>
   </channel>
