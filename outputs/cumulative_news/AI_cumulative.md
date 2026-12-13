@@ -1,7 +1,57 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-12 12:11
+**最后更新时间**: 2026-12-13 09:55
+
+---
+
+## 🆕 最新更新 (2026-12-13 09:55)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)
+**发布时间**: 2026-12-13 14:22
+
+#### [IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一](https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html)
+**发布时间**: 2026-12-13 14:21
+
+#### [2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)
+**发布时间**: 2026-12-13 14:21
+
+#### [追觅扫地机欧洲市场双第一，筑牢增长基本盘](https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html)
+**发布时间**: 2026-12-13 14:21
+
+#### [AI办公进企业，WPS Comate的To B生意怎么做？](https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html)
+**发布时间**: 2026-12-12 21:49
+
+#### [清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机](https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html)
+**发布时间**: 2026-12-12 18:25
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-13日刊](https://hex2077.dev/docs/2026-12/2026-12-13/)
+**发布时间**: 2026-12-13 03:46
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price](https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/)
+**发布时间**: 2026-12-13 03:17
+
+#### [Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI](https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/)
+**发布时间**: 2026-12-13 02:41
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [Qwen-SVG离大谱，连声音都能Coding了](https://www.qbitai.com/2026/12/516721.html)
+**发布时间**: 2026-12-12 06:51
+
+#### [通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027](https://www.qbitai.com/2026/12/516713.html)
+**发布时间**: 2026-12-12 04:21
+
+#### [听懂，正在成为端侧智能的“第一瓶颈”](https://www.qbitai.com/2026/12/516705.html)
+**发布时间**: 2026-12-12 02:52
+
+#### [京东这个Personal Agent，已经进化到替我尽孝了](https://www.qbitai.com/2026/12/516677.html)
+**发布时间**: 2026-12-12 02:40
 
 ---
 

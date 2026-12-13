@@ -1,7 +1,59 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-12 12:13
+**最后更新时间**: 2026-12-13 09:57
+
+---
+
+## 🆕 最新更新 (2026-12-13 09:57)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Kremlin-backed fintech laundered $10bn using Tether](https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20](https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [The horribly high cost of jerks at work](https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [Is Gen X the forgotten middle child of US politics?](https://www.ft.com/content/c56c6460-17d8-45c9-a390-a3afa9c7a34d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [Defence deals hit a high as race for modern battlefield tech heats up](https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm](https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [Europe vies for space at Davos to counter US dominance](https://www.ft.com/content/ea4c9d48-1f27-4aac-ab09-584ddf9bddfd?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [AI boom drives record rise in computer prices](https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+#### [How AI is helping bosses hack Christmas](https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 05:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?](https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 22:45
+
+#### [I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?](https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 22:30
+
+#### [These investors didn’t blink when their retirement accounts fell 30%](https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 18:41
+
+#### [Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now](https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 18:28
+
+#### [I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?](https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 17:57
+
+#### [Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds](https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories)
+**发布时间**: 2026-12-12 17:27
 
 ---
 

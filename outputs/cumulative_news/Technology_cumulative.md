@@ -1,7 +1,104 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-12 12:13
+**最后更新时间**: 2026-12-13 09:57
+
+---
+
+## 🆕 最新更新 (2026-12-13 09:57)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [B站被约谈：分发出去的东西，谁负责](https://www.tmtpost.com/8238412.html)
+**发布时间**: 2026-12-13 16:30
+
+#### [净利涨 105%，英伟达却撕了普华永道的意见](https://www.tmtpost.com/8238639.html)
+**发布时间**: 2026-12-13 16:30
+
+#### [Meta不再执着造一个“万物原点”？](https://www.tmtpost.com/8238644.html)
+**发布时间**: 2026-12-13 16:30
+
+#### [澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛](https://www.tmtpost.com/8237015.html)
+**发布时间**: 2026-12-13 16:17
+
+#### [实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode](https://www.tmtpost.com/8238444.html)
+**发布时间**: 2026-12-13 15:47
+
+#### [两场负作用代言，波司登营销部年终奖要没了](https://www.tmtpost.com/8238427.html)
+**发布时间**: 2026-12-13 15:47
+
+#### [岚图汽车换帅，卢放留下了怎样的家底？](https://www.tmtpost.com/8238453.html)
+**发布时间**: 2026-12-13 15:47
+
+#### [存算一体，全球芯片厂商的路线分野](https://www.tmtpost.com/8238585.html)
+**发布时间**: 2026-12-13 14:31
+
+#### [张忠谋：在潮汐退去前上岸](https://www.tmtpost.com/8238575.html)
+**发布时间**: 2026-12-13 11:24
+
+#### [时空智能带火了卫星互联网，但安全仍是挑战丨ToB产业观察](https://www.tmtpost.com/8238176.html)
+**发布时间**: 2026-12-13 11:17
+
+#### [【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件](https://www.tmtpost.com/8238548.html)
+**发布时间**: 2026-12-13 11:15
+
+#### [字节收权：App工厂到了交权的时候](https://www.tmtpost.com/8237823.html)
+**发布时间**: 2026-12-13 10:48
+
+#### [被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？](https://www.tmtpost.com/8238373.html)
+**发布时间**: 2026-12-13 10:48
+
+#### [AI没有攻破公钥密码，后量子迁移却提前了](https://www.tmtpost.com/8238095.html)
+**发布时间**: 2026-12-13 10:31
+
+#### [是时候对谷爱凌祛魅了](https://www.tmtpost.com/8238464.html)
+**发布时间**: 2026-12-13 10:25
+
+#### [Edge AI Daily 早报（12月13日）](https://www.tmtpost.com/8238468.html)
+**发布时间**: 2026-12-13 09:12
+
+#### [创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？](https://www.tmtpost.com/8238512.html)
+**发布时间**: 2026-12-13 07:50
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京](https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-13 15:00
+
+#### [openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA](https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-13 13:00
+
+#### [用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京](https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-13 12:00
+
+#### [CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发](https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-13 11:00
+
+#### [机密计算赋能智能体可信的技术探索与实践｜AICon北京](https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-13 10:00
+
+#### [Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库](https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-13 10:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
+**发布时间**: 2026-12-13 10:48
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539154&idx=1&sn=b705e948bbde3a72579878882215d591)
+**发布时间**: 2026-12-13 09:09
+
+#### [9 位 GithHub 万星开源作者同台，AI Agent圈年终聚会要来了。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539093&idx=1&sn=0ab59471a67adf445597eaf4fcf658d3)
+**发布时间**: 2026-12-12 10:53
+
+#### [AI 重做旧软件，GitHub 上这 6 个开源项目可以瞅一瞅。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539084&idx=1&sn=2a11e0e4624e06b8911fc9940cd25bdb)
+**发布时间**: 2026-12-11 13:17
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向](http://www.geekpark.net/news/375295)
+**发布时间**: 2026-12-13 08:21
 
 ---
 
