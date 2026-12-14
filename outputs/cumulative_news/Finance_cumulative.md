@@ -1,7 +1,71 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-13 09:57
+**最后更新时间**: 2026-12-14 10:34
+
+---
+
+## 🆕 最新更新 (2026-12-14 10:34)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?](https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories)
+**发布时间**: 2026-12-14 10:15
+
+#### [A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown](https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-14 10:04
+
+#### [The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.](https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-14 09:49
+
+#### [‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?](https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories)
+**发布时间**: 2026-12-13 16:25
+
+#### [What made the Fed change its tune on inflation — and start talking tough about raising rates](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-13 15:56
+
+#### [Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories)
+**发布时间**: 2026-12-13 15:00
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Chip-backed AI debt deals surpass $200bn](https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 09:24
+
+#### [Stocks rise as traders hold out hope for ‘Santa rally’](https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 09:18
+
+#### [Xi warns EU against ‘de-Sinicising’ trade as G20 opens](https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 09:10
+
+#### [Japan’s Takaichi pushes through controversial food tax cut](https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 08:59
+
+#### [Russian spies attacked UK energy sector this summer, says Burnham](https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 07:00
+
+#### [Hyperscaler valuations are not OK](https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff)
+**发布时间**: 2026-12-14 06:00
+
+#### [The people who really write the rules on AI](https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 05:00
+
+#### [China keeps disappointing even the pessimists](https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 05:00
+
+#### [SoftBank bet the house on AI. Now its gamble is under threat](https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 05:00
+
+#### [US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks](https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 05:00
+
+#### [Japan Inc reports most bullish sentiment in three decades](https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 02:50
+
+#### [Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief](https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635?syn-25a6b1a6=1)
+**发布时间**: 2026-12-14 00:01
+
+#### [US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami](https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1)
+**发布时间**: 2026-12-13 14:00
 
 ---
 

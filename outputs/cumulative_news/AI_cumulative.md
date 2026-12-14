@@ -1,7 +1,84 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-13 09:55
+**最后更新时间**: 2026-12-14 10:31
+
+---
+
+## 🆕 最新更新 (2026-12-14 10:31)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目](https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html)
+**发布时间**: 2026-12-14 16:12
+
+#### [奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌](https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html)
+**发布时间**: 2026-12-14 14:41
+
+#### [从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统](https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html)
+**发布时间**: 2026-12-14 14:41
+
+#### [港中文MMLab群英传之李怡康：技术人做投资，懂技术既是优势，也是盲区](https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html)
+**发布时间**: 2026-12-14 14:23
+
+#### [对话智己徐崟：继800V、激光雷达之后，全线控底盘将成为旗舰车标配](https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html)
+**发布时间**: 2026-12-14 13:21
+
+#### [速卖通在厦门启动“欧美新主场”招商：低成本开辟第二增长曲线](https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html)
+**发布时间**: 2026-12-14 12:41
+
+#### [独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎](https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html)
+**发布时间**: 2026-12-14 12:35
+
+#### [物理AI从加速走向兑现，  德勤的关键词是"可复制性"](https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html)
+**发布时间**: 2026-12-14 12:04
+
+#### [16.98万元起，吉利银河M8正式上市，拿六座SUV的尺寸打大五座市场](https://www.leiphone.com/category/transportation/mWTTX6UXKnM09K8z.html)
+**发布时间**: 2026-12-14 10:40
+
+#### [九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦](https://www.leiphone.com/category/chips/3Bd7lmv9Qjo9VLby.html)
+**发布时间**: 2026-12-14 09:59
+
+#### [为什么这家新成立具身智能公司能连获产业方投资？](https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html)
+**发布时间**: 2026-12-14 09:46
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-14日刊](https://hex2077.dev/docs/2026-12/2026-12-14/)
+**发布时间**: 2026-12-14 04:05
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params](https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/)
+**发布时间**: 2026-12-13 16:54
+
+#### [How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models](https://www.marktechpost.com/2026/12/13/how-llms-are-trained/)
+**发布时间**: 2026-12-13 11:27
+
+#### [Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species](https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/)
+**发布时间**: 2026-12-13 10:25
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [2026年度AI十大趋势发布｜量子位智库](https://www.qbitai.com/2026/12/516918.html)
+**发布时间**: 2026-12-13 14:40
+
+#### [经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027](https://www.qbitai.com/2026/12/516805.html)
+**发布时间**: 2026-12-13 14:35
+
+#### [采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027](https://www.qbitai.com/2026/12/516849.html)
+**发布时间**: 2026-12-13 06:52
+
+#### [OpenAI证明π与e代数独立，只用21页](https://www.qbitai.com/2026/12/516837.html)
+**发布时间**: 2026-12-13 06:30
+
+#### [昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027](https://www.qbitai.com/2026/12/516815.html)
+**发布时间**: 2026-12-13 04:00
+
+#### [仅145页论文！黎曼猜想被OpenAI用全新方法证明](https://www.qbitai.com/2026/12/516751.html)
+**发布时间**: 2026-12-13 03:54
+
+#### [GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2](https://www.qbitai.com/2026/12/516739.html)
+**发布时间**: 2026-12-13 03:52
 
 ---
 

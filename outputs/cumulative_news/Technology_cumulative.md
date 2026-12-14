@@ -1,7 +1,127 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-13 09:57
+**最后更新时间**: 2026-12-14 10:34
+
+---
+
+## 🆕 最新更新 (2026-12-14 10:34)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [智立方“追光”再抛12亿定增，实控人高位减持、低位募资引争议](https://www.tmtpost.com/8239961.html)
+**发布时间**: 2026-12-14 18:26
+
+#### [从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti](https://www.tmtpost.com/8239782.html)
+**发布时间**: 2026-12-14 18:04
+
+#### [Anthropic开始用“纯洁度”给公司、人以及AI打分](https://www.tmtpost.com/8239840.html)
+**发布时间**: 2026-12-14 17:57
+
+#### [证监会最新发声：进一步健全用好稳市机制](https://www.tmtpost.com/8239903.html)
+**发布时间**: 2026-12-14 17:54
+
+#### [跌破1港元沦为仙股，锅圈让“95后闺女”管起了财务](https://www.tmtpost.com/8239285.html)
+**发布时间**: 2026-12-14 17:43
+
+#### [侯晓楠再变阵，阅文不养“闲干部”](https://www.tmtpost.com/8239532.html)
+**发布时间**: 2026-12-14 17:40
+
+#### [视频模型频频上新，形成了三组博弈关系](https://www.tmtpost.com/8239688.html)
+**发布时间**: 2026-12-14 17:10
+
+#### [造车12年，贾跃亭错过了中国汽车工业的黄金十年](https://www.tmtpost.com/8239646.html)
+**发布时间**: 2026-12-14 16:58
+
+#### [AI如此强大，但大众并没有真正拥有它](https://www.tmtpost.com/8239426.html)
+**发布时间**: 2026-12-14 16:46
+
+#### [马斯克转发的AI游戏，28岁辍学小哥7天收入近千万](https://www.tmtpost.com/8239630.html)
+**发布时间**: 2026-12-14 16:44
+
+#### [低空经济的深水区，资本开始押注“卖铲人”](https://www.tmtpost.com/8238945.html)
+**发布时间**: 2026-12-14 16:40
+
+#### [从腾讯到吉利，估值剑指50亿美元，千问前核心人物林俊旸押注AI下一站](https://www.tmtpost.com/8239621.html)
+**发布时间**: 2026-12-14 16:26
+
+#### [上市仅三个月，豆包手机下架智能体](https://www.tmtpost.com/8239906.html)
+**发布时间**: 2026-12-14 16:12
+
+#### [NextFin Founder Jany Zhao Highlights AI's Transformative Power and Significance of Independent Thinking in AI Era](https://www.tmtpost.com/8239649.html)
+**发布时间**: 2026-12-14 16:03
+
+#### [从特色原料产业化，看贝泰妮的全链路源创研发叙事](https://www.tmtpost.com/8239253.html)
+**发布时间**: 2026-12-14 15:59
+
+#### [测完 GPT-6.3 Astra，我连夜加入 OpenAI 粉丝团](https://www.tmtpost.com/8239333.html)
+**发布时间**: 2026-12-14 15:44
+
+#### [京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判](https://www.tmtpost.com/8239448.html)
+**发布时间**: 2026-12-14 15:30
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [不抽帧、不上云，如何让多模态大模型实时看懂视频？](https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 16:31
+
+#### [谷歌开源 ABFS，助力大型 Git 仓库加速开发](https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 16:00
+
+#### [Think Tasks, Not Tokens：重新思考 Agent 时代的云计算](https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 15:58
+
+#### [TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座](https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 15:21
+
+#### [亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证](https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 15:00
+
+#### [从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京](https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 15:00
+
+#### [90+社区、3500万行代码：昇腾开源生态迈入原生共建阶段](https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 14:33
+
+#### [Uber 使用 AutoClean 清理百万行过期代码与 16000 个功能开关](https://www.infoq.cn/article/9Nwh0qZx6xvoM3O5tq1V?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 14:00
+
+#### [GitHub 放弃 CSS-in-JS，转而采用 CSS Modules，经过三年迁移后服务器端渲染（SSR）速度提升了 55%](https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 13:00
+
+#### [DoorDash 将派单规模扩大了 10 倍，同时保持了 99.99% 的峰值可用性](https://www.infoq.cn/article/93P52WdjF6PLmiug7UN7?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 12:00
+
+#### [构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京](https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 12:00
+
+#### [“所有中间件都应该变成Rust”：IBM 技术负责人重排技术栈，Harness 成了新入口](https://www.infoq.cn/article/dLk1Qzx9RHGuRPyEK1Wj?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 11:42
+
+#### [IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路](https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 11:32
+
+#### [机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意](https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 10:34
+
+#### [“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工](https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 10:27
+
+#### [企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京](https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 10:00
+
+#### [2026龙蜥大会亮点速递｜5大分论坛拆解Agent难题，开放麦+冬日限定等你解锁](https://xie.infoq.cn/article/d69d2f3df2f6f5957d897c4f6?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-04 18:49
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验](https://sspai.com/post/120661)
+**发布时间**: 2026-12-14 16:12
+
+#### [不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感](https://sspai.com/post/120610)
+**发布时间**: 2026-12-14 10:00
+
+#### [派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班](https://sspai.com/post/120643)
+**发布时间**: 2026-12-14 07:31
 
 ---
 
