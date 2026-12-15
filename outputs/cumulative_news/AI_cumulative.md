@@ -1,7 +1,163 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-14 10:31
+**最后更新时间**: 2026-12-15 16:25
+
+---
+
+## 🆕 最新更新 (2026-12-15 16:25)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用](https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html)
+**发布时间**: 2026-12-15 20:56
+
+#### [API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1](https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html)
+**发布时间**: 2026-12-15 19:28
+
+#### [景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人](https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html)
+**发布时间**: 2026-12-15 18:53
+
+#### [智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？](https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html)
+**发布时间**: 2026-12-15 18:45
+
+#### [AI跑了200亿英里「假路」，为什么「真路」反而更值钱？](https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html)
+**发布时间**: 2026-12-15 18:40
+
+#### [超60项配置升级，问界新M7正式上市](https://www.leiphone.com/category/industrynews/KxEeMYxeMWwQcFf5.html)
+**发布时间**: 2026-12-15 18:37
+
+#### [碳硅道统｜全维推演（17）·文明认知升维总篇](https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html)
+**发布时间**: 2026-12-15 18:03
+
+#### [碳硅道统｜全维推演（18）‑有生于无：有限智能的显化‑背景元认知与文明‑碳硅共生的全维终极推演](https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html)
+**发布时间**: 2026-12-15 18:02
+
+#### [碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标](https://www.leiphone.com/category/industrynews/qyoNzS2xVKKDCSxz.html)
+**发布时间**: 2026-12-15 17:59
+
+#### [碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？](https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html)
+**发布时间**: 2026-12-15 17:59
+
+#### [碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思](https://www.leiphone.com/category/industrynews/Ff4S3Rr26FP2mfFD.html)
+**发布时间**: 2026-12-15 17:58
+
+#### [对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧](https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html)
+**发布时间**: 2026-12-15 17:32
+
+#### [百川智能联手中再寿险发布个体保险风险预测大模型，推动健康险迈向“前置风险减量”新阶段](https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html)
+**发布时间**: 2026-12-15 17:12
+
+#### [QuestMobile：Personal Agent正成AI应用下一站，灵光2.0入选国内代表案例](https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html)
+**发布时间**: 2026-12-15 16:43
+
+#### [AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？](https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html)
+**发布时间**: 2026-12-15 16:26
+
+#### [HappyWan将于12月16日上线4K与4K HDR模式](https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html)
+**发布时间**: 2026-12-15 16:23
+
+#### [阿里云发布AI视频解决方案，支持完整作品生成及全球发布](https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html)
+**发布时间**: 2026-12-15 15:52
+
+#### [独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？](https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html)
+**发布时间**: 2026-12-15 14:56
+
+#### [贾跃亭放弃造车！12年烧掉近40亿美元：交付不足20辆；豆包手机官宣下线智能体服务，官方回应补偿方案；大众汽车在印度败诉面临80亿追税](https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html)
+**发布时间**: 2026-12-15 14:07
+
+#### [2026 To B观察：AI工作平台会取代企业软件吗？](https://www.leiphone.com/category/industrynews/VKWRpQcTRayyRU2K.html)
+**发布时间**: 2026-12-15 13:24
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+**发布时间**: 2026-12-15 15:47
+
+#### [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+**发布时间**: 2026-12-15 15:13
+
+#### [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small)
+**发布时间**: 2026-12-15 00:00
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Genmo Introduces Mochi 2: A 45B World Model for Robot Control](https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/)
+**发布时间**: 2026-12-15 12:30
+
+#### [OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac](https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/)
+**发布时间**: 2026-12-15 11:01
+
+#### [Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)](https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/)
+**发布时间**: 2026-12-15 00:10
+
+#### [DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls](https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/)
+**发布时间**: 2026-12-14 18:23
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-15日刊](https://hex2077.dev/docs/2026-12/2026-12-15/)
+**发布时间**: 2026-12-15 03:21
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [From pilot to production: What it takes to deploy AWS Quick at enterprise scale](https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/)
+**发布时间**: 2026-12-14 20:02
+
+#### [re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands](https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)
+**发布时间**: 2026-12-14 18:44
+
+### 📰 来源: [NVIDIA AI Blog](https://blogs.nvidia.com/feed/)
+
+#### [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)
+**发布时间**: 2026-12-14 17:00
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing](https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214)
+**发布时间**: 2026-12-14 13:00
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [2万+大学生涌入CANN开源社区搞开发](https://www.qbitai.com/2026/12/517230.html)
+**发布时间**: 2026-12-14 08:29
+
+#### [00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力](https://www.qbitai.com/2026/12/517224.html)
+**发布时间**: 2026-12-14 07:38
+
+#### [蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027](https://www.qbitai.com/2026/12/517194.html)
+**发布时间**: 2026-12-14 07:28
+
+#### [百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山](https://www.qbitai.com/2026/12/517193.html)
+**发布时间**: 2026-12-14 07:27
+
+#### [全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统](https://www.qbitai.com/2026/12/517161.html)
+**发布时间**: 2026-12-14 07:20
+
+#### [RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027](https://www.qbitai.com/2026/12/517135.html)
+**发布时间**: 2026-12-14 07:10
+
+#### [刚刚，TRAE上线Agent Team：打工人的三省六部](https://www.qbitai.com/2026/12/517110.html)
+**发布时间**: 2026-12-14 06:40
+
+#### [华为托举，玛莎拉蒂借“尊界”重新豪华](https://www.qbitai.com/2026/12/517059.html)
+**发布时间**: 2026-12-14 06:10
+
+#### [网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027](https://www.qbitai.com/2026/12/517036.html)
+**发布时间**: 2026-12-14 04:51
+
+#### [即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待](https://www.qbitai.com/2026/12/517024.html)
+**发布时间**: 2026-12-14 04:36
+
+### 📰 来源: [BAIR Blog](https://bair.berkeley.edu/blog/feed.xml)
+
+#### [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)
+**发布时间**: 2026-12-14 01:00
+
+#### [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
+**发布时间**: 2026-12-14 00:00
+
+#### [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)
+**发布时间**: 2026-12-13 01:00
 
 ---
 

@@ -1,7 +1,71 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-14 10:34
+**最后更新时间**: 2026-12-15 16:28
+
+---
+
+## 🆕 最新更新 (2026-12-15 16:28)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.](https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 16:25
+
+#### [Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 16:16
+
+#### [Principal Financial’s 401(k) plans are back online following cybersecurity outage](https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 15:47
+
+#### [Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts](https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 15:28
+
+#### [Why Oracle’s earnings beat could bring good news for the AI trade](https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 15:23
+
+#### [Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom](https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 15:22
+
+#### [A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’](https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 15:14
+
+#### [How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise](https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 15:10
+
+#### [They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.](https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 14:54
+
+#### [AI boom adds to stubborn U.S. inflation, wholesale-price report shows](https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 14:48
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump-Xi bonhomie conceals deep US-China tensions](https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 16:04
+
+#### [BP shrinks oil output in CEO’s strategy overhaul](https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 13:38
+
+#### [Trump to meet Xi at G20 in Miami](https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 13:19
+
+#### [Whoever masters AI phobia will succeed Trump](https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 12:03
+
+#### [Winning streak for US banks fades as threats to lenders’ profits mount](https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 11:00
+
+#### [The case of the time-travelling CVs](https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 05:00
+
+#### [Dubai investment group failures leave thousands chasing their savings](https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 05:00
+
+#### [Nvidia gives Amazon ‘buy now, pay later’ deal on chips](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 05:00
+
+#### [State Street explores deals for UBS businesses](https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 05:00
 
 ---
 

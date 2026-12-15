@@ -1,7 +1,147 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-14 10:34
+**最后更新时间**: 2026-12-15 16:28
+
+---
+
+## 🆕 最新更新 (2026-12-15 16:28)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [把 AI 塞进原有的研发流程，就能提效吗？](https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 23:15
+
+#### [AI 开始挑战密码学，互联网迎来一场大规模加密迁移](https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 20:30
+
+#### [OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式](https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 20:24
+
+#### [Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录](https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 19:54
+
+#### [从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京](https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 19:30
+
+#### [淘天 SRE Agent：长程任务后训练实践｜AICon北京](https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 19:20
+
+#### [成为 Snowflake Data Superhero 的三年，我收获了什么](https://www.infoq.cn/article/vJ1acY2yMZXMZTCwHRwG?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 19:10
+
+#### [ToolCall 不是授权：工具型 Agent 执行边界的工程化落地｜AICon北京](https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 18:58
+
+#### [美团企业级 Agent 平台实践：从手脑分离到人机协作](https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 18:14
+
+#### [从一次越界实验，看亚马逊云科技如何重做 AI 安全](https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 15:48
+
+#### [AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论](https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 15:34
+
+#### [谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用](https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 15:00
+
+#### [“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎](https://www.infoq.cn/article/RPMz84PtrU38XctDIx0E?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 14:46
+
+#### [50多年编程神作遭 AI 疯狂纠错，88岁图灵奖得主被迫“闭门谢客”：“我永远也追不上了”](https://www.infoq.cn/article/NhOYAe5cBsvFk6Sq3pX1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 14:43
+
+#### [OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元](https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 14:00
+
+#### [AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台](https://www.infoq.cn/article/SwNNoNWJYP9vhbD8xSyW?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 13:00
+
+#### [亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点](https://www.infoq.cn/article/bIikPAJSot8dNbNGew9h?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 12:00
+
+#### [PgBouncer、HAProxy、Envoy 各管一段，Datadog 决定自己造一个 PostgreSQL 代理](https://www.infoq.cn/article/02XW3tgmkgrTXFYEdIsL?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-15 11:00
+
+#### [AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk](https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-14 18:38
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [幕墙主业失速下的突围，恒尚节能5.5亿押注存储标的|并购一线](https://www.tmtpost.com/8242003.html)
+**发布时间**: 2026-12-15 22:59
+
+#### [DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent](https://www.tmtpost.com/8241990.html)
+**发布时间**: 2026-12-15 22:00
+
+#### [从制造到调用，187页报告，拆解中美算力布局](https://www.tmtpost.com/8239519.html)
+**发布时间**: 2026-12-15 21:51
+
+#### [溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线](https://www.tmtpost.com/8241782.html)
+**发布时间**: 2026-12-15 20:22
+
+#### [The Intrinsic Value of Corporate Venture Capital and Its Practical Dilemma](https://www.tmtpost.com/8241726.html)
+**发布时间**: 2026-12-15 19:15
+
+#### [低位套现8.28亿，王兴连续减持理想汽车](https://www.tmtpost.com/8240083.html)
+**发布时间**: 2026-12-15 18:16
+
+#### [豆包手机智能体今晚下线，先行者的试错换来了什么？](https://www.tmtpost.com/8239965.html)
+**发布时间**: 2026-12-15 18:16
+
+#### [从B站到无限谷，蔡懋想把AI男友做成Personal Agent](https://www.tmtpost.com/8239983.html)
+**发布时间**: 2026-12-15 18:16
+
+#### [闪存现货已跌两成，这波存储涨价还有多久？](https://www.tmtpost.com/8241123.html)
+**发布时间**: 2026-12-15 18:16
+
+#### [拍立得相机纸崩盘，没加价囤货的年轻人赚大了](https://www.tmtpost.com/8241615.html)
+**发布时间**: 2026-12-15 18:06
+
+#### [最热门的AI超创赛道，劝你先别碰](https://www.tmtpost.com/8241614.html)
+**发布时间**: 2026-12-15 18:06
+
+#### [2026医疗器械年度成绩单：增长逻辑重写，六成融资额只进了四个赛道](https://www.tmtpost.com/8241348.html)
+**发布时间**: 2026-12-15 18:06
+
+#### [票价卷到19块8，滑雪终于不只是中产运动了](https://www.tmtpost.com/8241561.html)
+**发布时间**: 2026-12-15 17:58
+
+#### [历时一年半的跨界重组终止，华升股份放弃6.6亿元算力并购](https://www.tmtpost.com/8241541.html)
+**发布时间**: 2026-12-15 17:58
+
+#### [密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来](https://www.tmtpost.com/8241411.html)
+**发布时间**: 2026-12-15 17:58
+
+#### [GPT6.3之后，机器人大脑公司还值那么多钱吗？](https://www.tmtpost.com/8241462.html)
+**发布时间**: 2026-12-15 17:46
+
+#### [一群外国退休老人，正在中国 “反向过冬”](https://www.tmtpost.com/8241461.html)
+**发布时间**: 2026-12-15 17:46
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物](https://sspai.com/post/120727)
+**发布时间**: 2026-12-15 17:03
+
+#### [具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性](https://sspai.com/post/120587)
+**发布时间**: 2026-12-15 15:37
+
+#### [这个跨年夜，来贵阳和科技一起过节](https://sspai.com/post/120730)
+**发布时间**: 2026-12-15 11:57
+
+#### [国行 Apple 智能正式发布：这些功能已经准备好](https://sspai.com/post/118404)
+**发布时间**: 2026-12-15 10:45
+
+#### [派早报：vivo 发布 vivo S70 系列新机等](https://sspai.com/post/120722)
+**发布时间**: 2026-12-15 08:20
+
+#### [派评 | 近期值得关注的 App](https://sspai.com/post/120675)
+**发布时间**: 2026-12-14 17:40
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [我在一台 16GB 的 Mac 上，跑了个数学奥赛双金牌水平的开源模型。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539173&idx=1&sn=56774b0616bbc1089ebdeef5b4501f0a)
+**发布时间**: 2026-12-14 11:02
 
 ---
 
