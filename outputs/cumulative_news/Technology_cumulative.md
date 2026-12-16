@@ -1,7 +1,138 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-15 16:28
+**最后更新时间**: 2026-12-16 10:08
+
+---
+
+## 🆕 最新更新 (2026-12-16 10:08)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [地摊版的优衣库，也得小心被沃尔玛偷家](https://www.tmtpost.com/8243317.html)
+**发布时间**: 2026-12-16 17:55
+
+#### [现串现烤、明档切肉，越开越密的鲜货烧烤接下来拼什么？](https://www.tmtpost.com/8239402.html)
+**发布时间**: 2026-12-16 17:55
+
+#### [梁文锋憋了两个月，用1214重新划定DeepSeek关键点](https://www.tmtpost.com/8241887.html)
+**发布时间**: 2026-12-16 17:55
+
+#### [韩国中产“暴富”后，TikTok能赚到他们的钱吗？](https://www.tmtpost.com/8241883.html)
+**发布时间**: 2026-12-16 17:55
+
+#### [阿里AI“新贵”陈宇森，担负什么重任？](https://www.tmtpost.com/8243085.html)
+**发布时间**: 2026-12-16 17:54
+
+#### [充电宝还没用旧，换新需求先来了](https://www.tmtpost.com/8243298.html)
+**发布时间**: 2026-12-16 17:54
+
+#### [当思考从必需品变成消费品，人类社会将如何演化？](https://www.tmtpost.com/8242333.html)
+**发布时间**: 2026-12-16 17:47
+
+#### [“海鲜火锅第一股”，主动摘牌](https://www.tmtpost.com/8243320.html)
+**发布时间**: 2026-12-16 17:43
+
+#### [2.25亿元转让新兴资产，上海电气为何让机器人业务出表？](https://www.tmtpost.com/8243015.html)
+**发布时间**: 2026-12-16 17:43
+
+#### [豆包手机“撤退”，华为星芒降价：AI手机正在打一场反向战争？](https://www.tmtpost.com/8242037.html)
+**发布时间**: 2026-12-16 17:38
+
+#### [实测美团Tabbit：AI浏览器是不是伪命题？](https://www.tmtpost.com/8243047.html)
+**发布时间**: 2026-12-16 17:38
+
+#### [“滴血验癌”首次获批，但还是不得行](https://www.tmtpost.com/8243207.html)
+**发布时间**: 2026-12-16 17:38
+
+#### [6万家门店之后，蜜雪冰城5亿元押注AI](https://www.tmtpost.com/8243256.html)
+**发布时间**: 2026-12-16 17:32
+
+#### [浙大博士生宣称攻克JEPA，杨立昆押注多年的AI路线迎来突破？](https://www.tmtpost.com/8243079.html)
+**发布时间**: 2026-12-16 17:32
+
+#### [把康美药业造成下一个白云山？广药这盘棋真不简单](https://www.tmtpost.com/8243139.html)
+**发布时间**: 2026-12-16 17:32
+
+#### [小鹏的估值，卡在了汽车旧时代与机器人新时代之间](https://www.tmtpost.com/8242735.html)
+**发布时间**: 2026-12-16 17:26
+
+#### [硬科技投资热潮暴露四大问题](https://www.tmtpost.com/8242758.html)
+**发布时间**: 2026-12-16 17:26
+
+#### [《影之刃零》拿下TGA最佳动作：相信故事的人，讲出了最出圈的中国故事](https://www.tmtpost.com/8243050.html)
+**发布时间**: 2026-12-16 17:26
+
+#### [拿了3金3银的谷爱凌，到底输在哪儿了](https://www.tmtpost.com/8241884.html)
+**发布时间**: 2026-12-16 17:06
+
+#### [穿越周期，问界新M7全维度进阶，打开增长新局面](https://www.tmtpost.com/8243106.html)
+**发布时间**: 2026-12-16 16:04
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [有关后量子加密，你值得了解的这些事](https://sspai.com/prime/story/post-quantum-migration-under-the-hood)
+**发布时间**: 2026-12-16 15:23
+
+#### [在寒冷的冬天，来一碗热乎乎的汤面吧](https://sspai.com/post/94969)
+**发布时间**: 2026-12-16 14:47
+
+#### [用好 AI 的第一步：折腾提示词之前，先搞懂数据安全](https://sspai.com/post/118379)
+**发布时间**: 2026-12-16 11:08
+
+#### [派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等](https://sspai.com/post/120800)
+**发布时间**: 2026-12-16 09:30
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？](https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 14:17
+
+#### [亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型](https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 14:00
+
+#### [System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京](https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 14:00
+
+#### [OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行](https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 13:00
+
+#### [Chrome 154 原生支持响应式 iframe，但开发者还不能删掉旧代码](https://www.infoq.cn/article/TmI1FHLEsoTdqBrGLrJN?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 12:00
+
+#### [构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京](https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 11:30
+
+#### [JDK 28 让 ZGC 自己调堆大小，但得手动开启](https://www.infoq.cn/article/0iHS9q9vAdFteeeEvsN9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 11:00
+
+#### [阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京](https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 10:42
+
+#### [千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场](https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 10:27
+
+#### [对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？](https://www.infoq.cn/article/pG6UL6wEqzoM5h2E3yy5?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 10:18
+
+#### [具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？](https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 10:16
+
+#### [Java 近期资讯：JDK 28 进入稳定阶段，JDK 29 专家组成立，MicroProfile、JobRunr 和 JHipster 更新](https://www.infoq.cn/article/O0Yd1Dw1RZ6Ak4M9NIfC?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 10:00
+
+#### [预约开启｜华为审核专家 1v1 深度交流，12月23-24日不见不散](https://www.infoq.cn/article/Z88gIMTaqL8N0EA6z5ec?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 09:30
+
+#### [不只是Memory：Ontology如何让Coding Agent越用越懂项目？](https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 09:00
+
+#### [血糖 App 换了单位却没显示，后来用户进了医院：测试人员如何发现被漏掉的缺陷](https://www.infoq.cn/article/zjB4KO6aHiiIaDxpy66w?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-16 08:00
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [本周 GitHub 上贼火的 6 个开源项目，有几个还挺硬核的。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539178&idx=1&sn=2ea348a54185bf7f6e1a289dc07709a5)
+**发布时间**: 2026-12-15 12:06
 
 ---
 

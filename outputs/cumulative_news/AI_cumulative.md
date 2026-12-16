@@ -1,7 +1,108 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-15 16:25
+**最后更新时间**: 2026-12-16 10:06
+
+---
+
+## 🆕 最新更新 (2026-12-16 10:06)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [冰雪大世界开园！海尔大暖通第4年提供AI采暖方案](https://www.leiphone.com/category/industrynews/g1T1u6Bapu5sA6Dc.html)
+**发布时间**: 2026-12-16 15:00
+
+#### [支付宝就业服务覆盖1.8亿用户，AI助力就业近1500万人次](https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html)
+**发布时间**: 2026-12-16 14:57
+
+#### [碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建](https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html)
+**发布时间**: 2026-12-16 14:03
+
+#### [太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机](https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html)
+**发布时间**: 2026-12-16 13:57
+
+#### [某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14](https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html)
+**发布时间**: 2026-12-16 11:58
+
+#### [瞄准韩国市场，晶泰科技与韩国头部制药企业JW达成五年战略合作](https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html)
+**发布时间**: 2026-12-16 11:36
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-16日刊](https://hex2077.dev/docs/2026-12/2026-12-16/)
+**发布时间**: 2026-12-16 03:54
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens](https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/)
+**发布时间**: 2026-12-16 02:12
+
+#### [Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents](https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/)
+**发布时间**: 2026-12-16 01:13
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Google Research 2026: Asking bold questions, accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/)
+**发布时间**: 2026-12-15 20:59
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/)
+**发布时间**: 2026-12-15 20:43
+
+#### [Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring](https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/)
+**发布时间**: 2026-12-15 19:38
+
+#### [Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/)
+**发布时间**: 2026-12-15 19:22
+
+#### [When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick](https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/)
+**发布时间**: 2026-12-15 16:39
+
+#### [Harness engineering in practice: moving Deep Insight from development to production](https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/)
+**发布时间**: 2026-12-15 16:34
+
+#### [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-15 16:32
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
+**发布时间**: 2026-12-15 18:00
+
+#### [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs)
+**发布时间**: 2026-12-15 00:00
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！](https://www.qbitai.com/2026/12/517454.html)
+**发布时间**: 2026-12-15 13:06
+
+#### [物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车](https://www.qbitai.com/2026/12/517395.html)
+**发布时间**: 2026-12-15 11:05
+
+#### [国产超节点，“旗舰”来了！](https://www.qbitai.com/2026/12/517388.html)
+**发布时间**: 2026-12-15 10:59
+
+#### [阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应](https://www.qbitai.com/2026/12/517377.html)
+**发布时间**: 2026-12-15 09:41
+
+#### [倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了](https://www.qbitai.com/2026/12/517350.html)
+**发布时间**: 2026-12-15 08:49
+
+#### [正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍](https://www.qbitai.com/2026/12/517336.html)
+**发布时间**: 2026-12-15 08:30
+
+#### [成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」](https://www.qbitai.com/2026/12/517316.html)
+**发布时间**: 2026-12-15 07:36
+
+#### [从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案](https://www.qbitai.com/2026/12/517305.html)
+**发布时间**: 2026-12-15 05:58
+
+#### [AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单](https://www.qbitai.com/2026/12/517293.html)
+**发布时间**: 2026-12-15 04:17
+
+#### [AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏](https://www.qbitai.com/2026/12/517263.html)
+**发布时间**: 2026-12-15 01:58
 
 ---
 

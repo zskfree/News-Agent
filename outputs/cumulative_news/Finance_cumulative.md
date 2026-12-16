@@ -1,7 +1,65 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-15 16:28
+**最后更新时间**: 2026-12-16 10:08
+
+---
+
+## 🆕 最新更新 (2026-12-16 10:08)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.](https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 09:23
+
+#### [My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 02:30
+
+#### [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 02:15
+
+#### [Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 01:35
+
+#### [Warren Buffett’s will: Radical transparency or TMI?](https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 22:48
+
+#### [Rand Paul’s new proposal: No Social Security for the children of rich people](https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 21:44
+
+#### [Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger](https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories)
+**发布时间**: 2026-12-15 21:24
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Nvidia stock halves from October’s record high](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 09:16
+
+#### [China says Trump and Xi agreed to ‘co-operate’ on chips](https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 07:12
+
+#### [The battle to end Eurostar’s monopoly](https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 05:00
+
+#### [What should Europe do about China?](https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 05:00
+
+#### [Bootleggers sell access to Anthropic’s Claude in China](https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 05:00
+
+#### [Investors hunt for bonds poised to benefit from 2027 rate cuts](https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 05:00
+
+#### [Far-right German regional premier moves to dismantle public broadcasters](https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 05:00
+
+#### [Xi and Takaichi’s 90-second chat is longest encounter in a year](https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 04:21
+
+#### [‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit](https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 03:31
+
+#### [UN readies caretaker secretary-general after election deadlock](https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1)
+**发布时间**: 2026-12-15 21:00
 
 ---
 
