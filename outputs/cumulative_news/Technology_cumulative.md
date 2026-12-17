@@ -1,7 +1,115 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-17 03:04
+**最后更新时间**: 2026-12-17 11:29
+
+---
+
+## 🆕 最新更新 (2026-12-17 11:29)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试](https://www.tmtpost.com/8244707.html)
+**发布时间**: 2026-12-17 17:42
+
+#### [月薪13.5万！AI科学家微信被抢疯了](https://www.tmtpost.com/8244507.html)
+**发布时间**: 2026-12-17 17:40
+
+#### [强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年](https://www.tmtpost.com/8244531.html)
+**发布时间**: 2026-12-17 17:34
+
+#### [华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元](https://www.tmtpost.com/8244626.html)
+**发布时间**: 2026-12-17 17:22
+
+#### [天然气重卡，只是中国卡车电动化的过渡品？](https://www.tmtpost.com/8243739.html)
+**发布时间**: 2026-12-17 16:09
+
+#### [二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱](https://www.tmtpost.com/8244422.html)
+**发布时间**: 2026-12-17 15:30
+
+#### [从Token消耗到算力回报，全球金融业的平安样本](https://www.tmtpost.com/8242567.html)
+**发布时间**: 2026-12-17 15:04
+
+#### [金粒门平替的不是山姆，而是年轻人的“小确幸”](https://www.tmtpost.com/8243549.html)
+**发布时间**: 2026-12-17 14:54
+
+#### [AI黑客不怕防火墙，但是怕俄罗斯方块](https://www.tmtpost.com/8243660.html)
+**发布时间**: 2026-12-17 14:54
+
+#### [从可选到必选，液冷正在改写数据中心建设逻辑丨ToB产业观察](https://www.tmtpost.com/8244443.html)
+**发布时间**: 2026-12-17 14:28
+
+#### [“奶龙”要告“奶蛙”商业化侵权，律师称得先解决商标权](https://www.tmtpost.com/8244761.html)
+**发布时间**: 2026-12-17 13:19
+
+#### [谁说传统男装没有春天？比音勒芬都悄悄翻倍了](https://www.tmtpost.com/8244070.html)
+**发布时间**: 2026-12-17 13:05
+
+#### [海康机器人五年IPO折戟，胡扬忠的“合伙人故事”如何圆场？](https://www.tmtpost.com/8243744.html)
+**发布时间**: 2026-12-17 12:56
+
+#### [爱奇艺拟20合1反向拆股，争取满足纳斯达克1美元合规门槛](https://www.tmtpost.com/8243751.html)
+**发布时间**: 2026-12-17 12:53
+
+#### [辞职后去摆摊，我在市集谋“出路”](https://www.tmtpost.com/8244212.html)
+**发布时间**: 2026-12-17 12:40
+
+#### [儿童面膜要“黄”了？](https://www.tmtpost.com/8244134.html)
+**发布时间**: 2026-12-17 12:38
+
+#### [我们教会了AI说话，但AI正在抛弃人类语言](https://www.tmtpost.com/8244291.html)
+**发布时间**: 2026-12-17 12:12
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解](https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 17:33
+
+#### [从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase](https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 17:23
+
+#### [Agent 落地企业，火山引擎给出一揽子开箱即用方案](https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 17:08
+
+#### [从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势](https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 16:15
+
+#### [像调试代码一样调试发音：用讯飞语音评测构建英语录音质检工具](https://www.infoq.cn/article/7LA9cHsz897mvKacY8Jx?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 15:36
+
+#### [谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用](https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 14:00
+
+#### [继 OpenAI 之后，Google 也押注决策型 AI 模型](https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 13:00
+
+#### [re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅](https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 12:39
+
+#### [从 2.74 万亿参数到 4 KiB，MiniMax 为什么要重做 Attention？](https://www.infoq.cn/article/NTxq8Uv8WvrSYGxUdrCH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 12:31
+
+#### [训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决](https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 12:00
+
+#### [腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作](https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 11:56
+
+#### [亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API](https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 11:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
+**发布时间**: 2026-12-17 17:18
+
+#### [淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
+**发布时间**: 2026-12-17 14:16
+
+#### [趁着年底，我们把几款复古周边做成了盲盒](https://sspai.com/post/120850)
+**发布时间**: 2026-12-17 12:24
+
+#### [日记 App 的文艺复兴：一本有触感、可以翻动的数字手账](https://sspai.com/post/120537)
+**发布时间**: 2026-12-17 11:30
 
 ---
 

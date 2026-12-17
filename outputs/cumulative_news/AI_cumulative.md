@@ -1,7 +1,70 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-17 03:03
+**最后更新时间**: 2026-12-17 11:29
+
+---
+
+## 🆕 最新更新 (2026-12-17 11:29)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [“芝麻找客”首批接入千问办公，为中小企业增加获客途径](https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html)
+**发布时间**: 2026-12-17 17:11
+
+#### [如果AI能看懂你的身体，会发生什么？](https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html)
+**发布时间**: 2026-12-17 16:47
+
+#### [碳硅道统 AI事故案例库1｜证据标尺的实勘之地](https://www.leiphone.com/category/industrynews/QS2mhAvT8ha2qZmU.html)
+**发布时间**: 2026-12-17 16:16
+
+#### [碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式](https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html)
+**发布时间**: 2026-12-17 16:16
+
+#### [观众报名开启｜第八届 AI Demo Day，这次换你来试](https://www.leiphone.com/category/industrynews/Hib3ZBoiaV24PCoB.html)
+**发布时间**: 2026-12-17 15:55
+
+#### [京东方的下一块“好屏”：从面板供应走向场景共创](https://www.leiphone.com/category/weiwu/059h1fTLIadVB1GO.html)
+**发布时间**: 2026-12-17 15:45
+
+#### [单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？](https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html)
+**发布时间**: 2026-12-17 15:19
+
+#### [HappyWan上线一周，阿里MaaS ARR突破300亿元](https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html)
+**发布时间**: 2026-12-17 14:18
+
+#### [阿里速卖通Brand+入选联合国报告](https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html)
+**发布时间**: 2026-12-17 11:39
+
+#### [碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵](https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html)
+**发布时间**: 2026-12-17 11:36
+
+#### [碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论](https://www.leiphone.com/category/industrynews/mngD82KVxiRsDUix.html)
+**发布时间**: 2026-12-17 11:35
+
+#### [投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026](https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html)
+**发布时间**: 2026-12-17 11:30
+
+#### [SuperMimic作者廖洽源开源roto，让动作重定向不再穿模](https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html)
+**发布时间**: 2026-12-17 11:25
+
+#### [OpenAI Skydive 引爆具身圈，VLA、WAM 要完？](https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html)
+**发布时间**: 2026-12-17 11:14
+
+#### [比亚迪就钛7外观争议在英国起诉捷豹路虎](https://www.leiphone.com/category/industrynews/bFWzVPf9lmTztVFQ.html)
+**发布时间**: 2026-12-17 10:21
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support](https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/)
+**发布时间**: 2026-12-17 09:25
+
+#### [Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection](https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/)
+**发布时间**: 2026-12-17 05:25
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-17日刊](https://hex2077.dev/docs/2026-12/2026-12-17/)
+**发布时间**: 2026-12-17 03:30
 
 ---
 

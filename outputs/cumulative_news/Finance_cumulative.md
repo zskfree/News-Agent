@@ -1,7 +1,53 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-17 03:04
+**最后更新时间**: 2026-12-17 11:29
+
+---
+
+## 🆕 最新更新 (2026-12-17 11:29)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first](https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 11:26
+
+#### [Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund](https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 11:26
+
+#### [‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?](https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 10:15
+
+#### [The stock market is pricing in almost double the recession risk that Wall Street economists see](https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 09:51
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [EU fines TikTok almost €2bn for being too addictive](https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 11:00
+
+#### [Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case](https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 09:45
+
+#### [Philippines’ Sara Duterte removed from vice-presidency after Senate trial](https://www.ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 09:32
+
+#### [Trump vetoes bill to release more Epstein files](https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 06:41
+
+#### [Sergey Brin’s remaking of Google](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 05:00
+
+#### [The ghosts of corrections past](https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 05:00
+
+#### [Think the unthinkable and nationalise AI](https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25)
+**发布时间**: 2026-12-17 05:00
+
+#### [US and UK banks enjoy $2.2tn boost from watered-down capital rules](https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 05:00
+
+#### [Gulf states seek their own paths out of Iran crosshairs](https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 05:00
 
 ---
 

@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 17 Dec 2026 03:04:00 GMT</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 03:05:07 GMT</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 11:29:00 GMT</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:30:08 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</title>
-      <link>https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article</guid>
+      <title>多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解</title>
+      <link>https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 17:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>TGR：腾讯新一代生成式推荐系统探索｜AICon北京</title>
-      <link>https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[TGR：腾讯新一代生成式推荐系统探索｜AICon北京]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&amp;utm_medium=article</guid>
+      <title>从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势</title>
+      <link>https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 16:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE</title>
-      <link>https://www.tmtpost.com/8235977.html</link>
-      <description>&lt;![CDATA[三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8235977.html</guid>
+      <title>re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅</title>
+      <link>https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 12:39:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>百度将于年底关停文心智能体平台，并入“百度一镜”</title>
-      <link>https://www.tmtpost.com/8243750.html</link>
-      <description>&lt;![CDATA[百度将于年底关停文心智能体平台，并入“百度一镜”]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:12:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8243750.html</guid>
+      <title>腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作</title>
+      <link>https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 11:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进</title>
-      <link>https://www.tmtpost.com/8243787.html</link>
-      <description>&lt;![CDATA[【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 07:20:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8243787.html</guid>
+      <title>亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API</title>
+      <link>https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
-      <link>https://sspai.com/post/120876</link>
-      <description>&lt;![CDATA[派早报：Google 发布决策模型 Gemini Decision 2 等]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 08:40:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/120876</guid>
+      <title>独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试</title>
+      <link>https://www.tmtpost.com/8244707.html</link>
+      <description>&lt;![CDATA[独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 17:42:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8244707.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次</title>
-      <link>https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:36:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article</guid>
+      <title>月薪13.5万！AI科学家微信被抢疯了</title>
+      <link>https://www.tmtpost.com/8244507.html</link>
+      <description>&lt;![CDATA[月薪13.5万！AI科学家微信被抢疯了]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 17:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8244507.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</title>
-      <link>https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:10:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article</guid>
+      <title>强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年</title>
+      <link>https://www.tmtpost.com/8244531.html</link>
+      <description>&lt;![CDATA[强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 17:34:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8244531.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则</title>
-      <link>https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&amp;utm_medium=article</guid>
+      <title>华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元</title>
+      <link>https://www.tmtpost.com/8244626.html</link>
+      <description>&lt;![CDATA[华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 17:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8244626.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>智识神工楚庆：当AI成为“新劳动者”，人类该当领导了</title>
-      <link>https://www.tmtpost.com/8237098.html</link>
-      <description>&lt;![CDATA[智识神工楚庆：当AI成为“新劳动者”，人类该当领导了]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 10:19:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8237098.html</guid>
+      <title>天然气重卡，只是中国卡车电动化的过渡品？</title>
+      <link>https://www.tmtpost.com/8243739.html</link>
+      <description>&lt;![CDATA[天然气重卡，只是中国卡车电动化的过渡品？]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 16:09:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8243739.html</guid>
       <category>Technology</category>
     </item>
   </channel>
