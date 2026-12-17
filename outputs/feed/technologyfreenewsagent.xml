@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 16 Dec 2026 10:08:00 GMT</pubDate>
-    <lastBuildDate>Wed, 16 Dec 2026 10:08:22 GMT</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 03:04:00 GMT</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:05:07 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>浙大博士生宣称攻克JEPA，杨立昆押注多年的AI路线迎来突破？</title>
-      <link>https://www.tmtpost.com/8243079.html</link>
-      <description>&lt;![CDATA[浙大博士生宣称攻克JEPA，杨立昆押注多年的AI路线迎来突破？]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 17:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8243079.html</guid>
+      <title>OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度</title>
+      <link>https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>硬科技投资热潮暴露四大问题</title>
-      <link>https://www.tmtpost.com/8242758.html</link>
-      <description>&lt;![CDATA[硬科技投资热潮暴露四大问题]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 17:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8242758.html</guid>
+      <title>TGR：腾讯新一代生成式推荐系统探索｜AICon北京</title>
+      <link>https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[TGR：腾讯新一代生成式推荐系统探索｜AICon北京]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等</title>
-      <link>https://sspai.com/post/120800</link>
-      <description>&lt;![CDATA[派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 09:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/120800</guid>
+      <title>三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE</title>
+      <link>https://www.tmtpost.com/8235977.html</link>
+      <description>&lt;![CDATA[三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8235977.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？</title>
-      <link>https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 14:17:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&amp;utm_medium=article</guid>
+      <title>百度将于年底关停文心智能体平台，并入“百度一镜”</title>
+      <link>https://www.tmtpost.com/8243750.html</link>
+      <description>&lt;![CDATA[百度将于年底关停文心智能体平台，并入“百度一镜”]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8243750.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场</title>
-      <link>https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 10:27:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&amp;utm_medium=article</guid>
+      <title>【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进</title>
+      <link>https://www.tmtpost.com/8243787.html</link>
+      <description>&lt;![CDATA[【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 07:20:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8243787.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？</title>
-      <link>https://www.infoq.cn/article/pG6UL6wEqzoM5h2E3yy5?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[对端交付周期缩短 41%，快手如何用 AI 实现研发「日不落」？]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 10:18:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/pG6UL6wEqzoM5h2E3yy5?utm_source=rss&amp;utm_medium=article</guid>
+      <title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
+      <link>https://sspai.com/post/120876</link>
+      <description>&lt;![CDATA[派早报：Google 发布决策模型 Gemini Decision 2 等]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120876</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>地摊版的优衣库，也得小心被沃尔玛偷家</title>
-      <link>https://www.tmtpost.com/8243317.html</link>
-      <description>&lt;![CDATA[地摊版的优衣库，也得小心被沃尔玛偷家]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 17:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8243317.html</guid>
+      <title>24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次</title>
+      <link>https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:36:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>现串现烤、明档切肉，越开越密的鲜货烧烤接下来拼什么？</title>
-      <link>https://www.tmtpost.com/8239402.html</link>
-      <description>&lt;![CDATA[现串现烤、明档切肉，越开越密的鲜货烧烤接下来拼什么？]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 17:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8239402.html</guid>
+      <title>4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案</title>
+      <link>https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>梁文锋憋了两个月，用1214重新划定DeepSeek关键点</title>
-      <link>https://www.tmtpost.com/8241887.html</link>
-      <description>&lt;![CDATA[梁文锋憋了两个月，用1214重新划定DeepSeek关键点]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 17:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8241887.html</guid>
+      <title>AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则</title>
+      <link>https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>韩国中产“暴富”后，TikTok能赚到他们的钱吗？</title>
-      <link>https://www.tmtpost.com/8241883.html</link>
-      <description>&lt;![CDATA[韩国中产“暴富”后，TikTok能赚到他们的钱吗？]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 17:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8241883.html</guid>
+      <title>智识神工楚庆：当AI成为“新劳动者”，人类该当领导了</title>
+      <link>https://www.tmtpost.com/8237098.html</link>
+      <description>&lt;![CDATA[智识神工楚庆：当AI成为“新劳动者”，人类该当领导了]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:19:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8237098.html</guid>
       <category>Technology</category>
     </item>
   </channel>

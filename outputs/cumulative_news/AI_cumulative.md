@@ -1,7 +1,109 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-16 10:06
+**最后更新时间**: 2026-12-17 03:03
+
+---
+
+## 🆕 最新更新 (2026-12-17 03:03)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Best AI Decision Models in 2026: 10 Models Ranked and Compared](https://www.marktechpost.com/2026/12/16/best-ai-decision-models/)
+**发布时间**: 2026-12-17 02:26
+
+#### [Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA](https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/)
+**发布时间**: 2026-12-17 01:08
+
+#### [Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs](https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/)
+**发布时间**: 2026-12-16 15:27
+
+#### [NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents](https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/)
+**发布时间**: 2026-12-16 11:04
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/)
+**发布时间**: 2026-12-16 21:50
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [Ray7 702EMB宁德版上市售13.47万元，13万级华系超级纯电轿车再进阶](https://www.leiphone.com/category/industrynews/FsI7MgeziPP39xPv.html)
+**发布时间**: 2026-12-16 20:52
+
+#### [碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？](https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html)
+**发布时间**: 2026-12-16 19:39
+
+#### [AI正在重塑软件行业，深圳这场论坛讨论了什么？](https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html)
+**发布时间**: 2026-12-16 18:58
+
+#### [递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险](https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html)
+**发布时间**: 2026-12-16 17:56
+
+#### [交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？](https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html)
+**发布时间**: 2026-12-16 17:54
+
+#### [不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道](https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html)
+**发布时间**: 2026-12-16 17:53
+
+#### [美团医药健康服务超8000万家庭，同比增长20%](https://www.leiphone.com/category/industrynews/lORzNdBAX1hY3RSX.html)
+**发布时间**: 2026-12-16 17:52
+
+#### [具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能](https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html)
+**发布时间**: 2026-12-16 17:52
+
+#### [「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？](https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html)
+**发布时间**: 2026-12-16 17:49
+
+#### [24小时抢建东南亚智算中心的人，开始盘算如何停工止损](https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html)
+**发布时间**: 2026-12-16 17:48
+
+#### [量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗 ？](https://www.leiphone.com/category/ai/XcwVD4Vee2P2OPYh.html)
+**发布时间**: 2026-12-16 17:47
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
+**发布时间**: 2026-12-16 20:36
+
+#### [How Sevii builds autonomous cyber defense agents with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/)
+**发布时间**: 2026-12-16 19:53
+
+#### [Trust in Depth at work: Let agents do more, on your terms](https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/)
+**发布时间**: 2026-12-16 16:43
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)
+**发布时间**: 2026-12-16 12:20
+
+#### [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release)
+**发布时间**: 2026-12-16 00:00
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [李连杰，已经在用Seedance 2.6了！](https://www.qbitai.com/2026/12/517567.html)
+**发布时间**: 2026-12-16 10:43
+
+#### [花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打](https://www.qbitai.com/2026/12/517585.html)
+**发布时间**: 2026-12-16 10:42
+
+#### [百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA](https://www.qbitai.com/2026/12/517538.html)
+**发布时间**: 2026-12-16 09:43
+
+#### [AI迈向持续在线，模思智能发布MOSS-Live 1.1](https://www.qbitai.com/2026/12/517531.html)
+**发布时间**: 2026-12-16 07:33
+
+#### [华为云携手任意门、元汐发布多场景交互AI硬件解决方案](https://www.qbitai.com/2026/12/517527.html)
+**发布时间**: 2026-12-16 07:17
+
+#### [OpenAI Skydive刚发就被逆向！GitHub光速6.3k星](https://www.qbitai.com/2026/12/517519.html)
+**发布时间**: 2026-12-16 01:45
+
+#### [刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发](https://www.qbitai.com/2026/12/517511.html)
+**发布时间**: 2026-12-16 01:18
+
+#### [别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027](https://www.qbitai.com/2026/12/517503.html)
+**发布时间**: 2026-12-16 00:30
 
 ---
 

@@ -1,7 +1,68 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-16 10:08
+**最后更新时间**: 2026-12-17 03:04
+
+---
+
+## 🆕 最新更新 (2026-12-17 03:04)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?](https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 01:30
+
+#### [My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?](https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 01:15
+
+#### [‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage](https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 23:27
+
+#### [Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns](https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 22:48
+
+#### [Nvidia’s stock edges higher, but the company’s challenges are mounting](https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 22:46
+
+#### [Micron’s earnings report is expected to show major growth — but Wall Street is jittery](https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 21:54
+
+#### [For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year](https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 21:41
+
+#### [These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says](https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-16 21:13
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Engineering nature China-style](https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 00:30
+
+#### [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 00:14
+
+#### [UN Security Council deadlocked over choice of next secretary-general](https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 22:27
+
+#### [Argentina cancels 2027 primary elections in boost to Milei](https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 21:55
+
+#### [Top Fed official warns of threat to financial stability from AI boom](https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 21:01
+
+#### [Alleged conman inserted himself into US-Iran talks](https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 20:30
+
+#### [Chinese researcher uses OpenAI’s new model to find cracks in encryption](https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 20:25
+
+#### [Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal](https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 19:06
+
+#### [Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade](https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 16:36
+
+#### [Why strongmen are so weak abroad](https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1)
+**发布时间**: 2026-12-16 13:24
 
 ---
 

@@ -1,7 +1,88 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-16 10:08
+**最后更新时间**: 2026-12-17 03:04
+
+---
+
+## 🆕 最新更新 (2026-12-17 03:04)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次](https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 10:36
+
+#### [OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度](https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 10:26
+
+#### [4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案](https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 10:10
+
+#### [AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则](https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 10:00
+
+#### [TGR：腾讯新一代生成式推荐系统探索｜AICon北京](https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 10:00
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [智识神工楚庆：当AI成为“新劳动者”，人类该当领导了](https://www.tmtpost.com/8237098.html)
+**发布时间**: 2026-12-17 10:19
+
+#### [三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE](https://www.tmtpost.com/8235977.html)
+**发布时间**: 2026-12-17 10:16
+
+#### [狂奔的折叠屏，改不了手机厂商下跌的命](https://www.tmtpost.com/8233616.html)
+**发布时间**: 2026-12-17 10:14
+
+#### [百度将于年底关停文心智能体平台，并入“百度一镜”](https://www.tmtpost.com/8243750.html)
+**发布时间**: 2026-12-17 10:12
+
+#### [柳鑫股份将上会迎考：依赖沪电股份，IPO前夕亏损子公司被剥离报表](https://www.tmtpost.com/8243935.html)
+**发布时间**: 2026-12-17 10:02
+
+#### [谁在重新定义中国小车？](https://www.tmtpost.com/8244057.html)
+**发布时间**: 2026-12-17 09:52
+
+#### [高盛为何押注不受青睐的钢铁股克利夫兰-克利夫斯](https://www.tmtpost.com/8244035.html)
+**发布时间**: 2026-12-17 09:24
+
+#### [双榜登顶之后，我们把Kling 4.5 Preview扔进了六个压力测试](https://www.tmtpost.com/8243617.html)
+**发布时间**: 2026-12-17 09:22
+
+#### [Edge AI Daily 早报（12月17日）](https://www.tmtpost.com/8243938.html)
+**发布时间**: 2026-12-17 08:12
+
+#### [【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进](https://www.tmtpost.com/8243787.html)
+**发布时间**: 2026-12-17 07:20
+
+#### [DoorDash因其拟与Instacart合并再次成为舆论焦点](https://www.tmtpost.com/8243842.html)
+**发布时间**: 2026-12-16 22:13
+
+#### [张忠谋谈 AI：不是泡沫，但要控制](https://www.tmtpost.com/8242853.html)
+**发布时间**: 2026-12-16 22:07
+
+#### [My Pay Package Shrinks From RMB 2 million to RMB 600,000 in a Year](https://www.tmtpost.com/8243822.html)
+**发布时间**: 2026-12-16 21:58
+
+#### [四个月干到行业第一，豆包工作没有什么魔法](https://www.tmtpost.com/8243539.html)
+**发布时间**: 2026-12-16 20:25
+
+#### [主业见顶、盈利三连降，“榨菜茅”瞄上魔芋赛道](https://www.tmtpost.com/8243681.html)
+**发布时间**: 2026-12-16 20:17
+
+#### [倍轻松一年内再曝实控人占款，3618万未清偿或被ST](https://www.tmtpost.com/8243649.html)
+**发布时间**: 2026-12-16 20:10
+
+#### [大模型ARR破500亿，字节AI摊牌了](https://www.tmtpost.com/8243543.html)
+**发布时间**: 2026-12-16 19:02
+
+#### [共振成势：TikTok for Business 年度出海营销峰会揭示 2027 年新方向](https://www.tmtpost.com/8243605.html)
+**发布时间**: 2026-12-16 19:01
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派早报：Google 发布决策模型 Gemini Decision 2 等](https://sspai.com/post/120876)
+**发布时间**: 2026-12-17 08:40
 
 ---
 
