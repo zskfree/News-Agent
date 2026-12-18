@@ -1,7 +1,100 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-18 02:01
+**最后更新时间**: 2026-12-18 10:58
+
+---
+
+## 🆕 最新更新 (2026-12-18 10:58)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报](https://www.tmtpost.com/8245914.html)
+**发布时间**: 2026-12-18 18:27
+
+#### [短剧狂奔三年，活成了自己最想干掉的长视频](https://www.tmtpost.com/8243638.html)
+**发布时间**: 2026-12-18 18:24
+
+#### [表演有效、组团出海，韩国美妆如何抢占美国市场？](https://www.tmtpost.com/8245745.html)
+**发布时间**: 2026-12-18 18:24
+
+#### [“正常履职”四天后，AI算力新贵董事长全面辞任](https://www.tmtpost.com/8244990.html)
+**发布时间**: 2026-12-18 18:24
+
+#### [小米、美团、滴滴，为什么都盯上了同一种芯片？](https://www.tmtpost.com/8245327.html)
+**发布时间**: 2026-12-18 18:24
+
+#### [问诊格力：市值怎么只有美的1/3了？](https://www.tmtpost.com/8245314.html)
+**发布时间**: 2026-12-18 18:24
+
+#### [用 AI 不丢人，把 AI 藏起来才蠢](https://www.tmtpost.com/8245740.html)
+**发布时间**: 2026-12-18 17:22
+
+#### [Claude坐不住了，GPT-6.3 Astra火不过下周？](https://www.tmtpost.com/8245040.html)
+**发布时间**: 2026-12-18 17:20
+
+#### [支付宝加码短剧，想做第二个红果？](https://www.tmtpost.com/8245074.html)
+**发布时间**: 2026-12-18 17:20
+
+#### [今年国内游戏用户规模6.87亿人，创历史新高](https://www.tmtpost.com/8245926.html)
+**发布时间**: 2026-12-18 17:15
+
+#### [翰擘科技入主逾一年转型加速，世纪鼎利拟斥1.275亿跨界OLED检测](https://www.tmtpost.com/8245712.html)
+**发布时间**: 2026-12-18 17:14
+
+#### [涪陵榨菜不想只卖“咸菜”](https://www.tmtpost.com/8244964.html)
+**发布时间**: 2026-12-18 17:03
+
+#### [35天举牌6家上市公司，科创半导体ETF华夏“被动狂飙”](https://www.tmtpost.com/8245031.html)
+**发布时间**: 2026-12-18 17:03
+
+#### [“果汁大王”朱新礼，是怎么丢了“汇源”的？](https://www.tmtpost.com/8244989.html)
+**发布时间**: 2026-12-18 16:41
+
+#### [对簿公堂12年后，张亮和张亮麻辣烫真成“一家人”了](https://www.tmtpost.com/8244982.html)
+**发布时间**: 2026-12-18 16:41
+
+#### [“世界硅王”遭立案调查，2000亿“协鑫系”面临大考](https://www.tmtpost.com/8244937.html)
+**发布时间**: 2026-12-18 16:41
+
+#### [千亿抗凝药的较量，口服小分子FXIa大变局](https://www.tmtpost.com/8245284.html)
+**发布时间**: 2026-12-18 16:20
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
+**发布时间**: 2026-12-18 17:41
+
+#### [具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
+**发布时间**: 2026-12-18 16:08
+
+#### [受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
+**发布时间**: 2026-12-18 14:53
+
+#### [11月音乐精选：听这6张专辑，开启新的缘分](https://sspai.com/post/120946)
+**发布时间**: 2026-12-18 10:48
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜](https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-18 15:22
+
+#### [49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？](https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-18 14:31
+
+#### [Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能](https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-18 14:00
+
+#### [软件开发人员如何通过夯实基础来提升自我并保持高效](https://www.infoq.cn/article/TMfgGYwhhaUDdyxeTmW7?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-18 13:00
+
+#### [Cloudflare 允许网站为 AI 代理提供搜索端点](https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-18 12:00
+
+#### [Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型](https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-18 11:00
+
+#### [Laravel for Rust 开放公测：引入异步运行时与编译期安全保障](https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-18 10:00
 
 ---
 

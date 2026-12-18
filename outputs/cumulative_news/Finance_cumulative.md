@@ -1,7 +1,47 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-18 02:01
+**最后更新时间**: 2026-12-18 10:58
+
+---
+
+## 🆕 最新更新 (2026-12-18 10:58)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year](https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 10:16
+
+#### [Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest](https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 10:14
+
+#### [Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade](https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 09:07
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Burnham defends plan to scrap House of Lords](https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 09:59
+
+#### [US tech stocks set to slide after one-day surge](https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 08:27
+
+#### [Momentum vs volatility vs fundamentals](https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 06:30
+
+#### [FTAV’s big Xmas charts quiz](https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1)
+**发布时间**: 2026-12-18 05:00
+
+#### [Why the world should hope for a ‘Goldilocks’ AI scare](https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 05:00
+
+#### [Young people’s mental health is improving — why?](https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 05:00
+
+#### [Anthropic debates whether AI chatbot might deserve rights](https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 05:00
+
+#### [France set to adopt budget after Lecornu proposes more generous pensions](https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 05:00
 
 ---
 

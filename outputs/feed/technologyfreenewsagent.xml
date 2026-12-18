@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 18 Dec 2026 02:01:00 GMT</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 02:01:15 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 10:58:00 GMT</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:58:34 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南</title>
-      <link>https://www.tmtpost.com/8245032.html</link>
-      <description>&lt;![CDATA[【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 07:20:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8245032.html</guid>
+      <title>小米、美团、滴滴，为什么都盯上了同一种芯片？</title>
+      <link>https://www.tmtpost.com/8245327.html</link>
+      <description>&lt;![CDATA[小米、美团、滴滴，为什么都盯上了同一种芯片？]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:24:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245327.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海</title>
-      <link>https://www.tmtpost.com/8244613.html</link>
-      <description>&lt;![CDATA[创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 08:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8244613.html</guid>
+      <title>翰擘科技入主逾一年转型加速，世纪鼎利拟斥1.275亿跨界OLED检测</title>
+      <link>https://www.tmtpost.com/8245712.html</link>
+      <description>&lt;![CDATA[翰擘科技入主逾一年转型加速，世纪鼎利拟斥1.275亿跨界OLED检测]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245712.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等</title>
-      <link>https://sspai.com/post/120954</link>
-      <description>&lt;![CDATA[派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 08:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/120954</guid>
+      <title>InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜</title>
+      <link>https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 15:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说</title>
-      <link>https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 23:39:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article</guid>
+      <title>Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能</title>
+      <link>https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载</title>
-      <link>https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 20:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article</guid>
+      <title>安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报</title>
+      <link>https://www.tmtpost.com/8245914.html</link>
+      <description>&lt;![CDATA[安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:27:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245914.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>泡泡玛特押注的“下一个Labubu”，是一只社恐</title>
-      <link>https://www.tmtpost.com/8245041.html</link>
-      <description>&lt;![CDATA[泡泡玛特押注的“下一个Labubu”，是一只社恐]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 09:53:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8245041.html</guid>
+      <title>短剧狂奔三年，活成了自己最想干掉的长视频</title>
+      <link>https://www.tmtpost.com/8243638.html</link>
+      <description>&lt;![CDATA[短剧狂奔三年，活成了自己最想干掉的长视频]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:24:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8243638.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>AI巨头买空旧书：一道正在消失的护城河</title>
-      <link>https://www.tmtpost.com/8245169.html</link>
-      <description>&lt;![CDATA[AI巨头买空旧书：一道正在消失的护城河]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 08:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8245169.html</guid>
+      <title>表演有效、组团出海，韩国美妆如何抢占美国市场？</title>
+      <link>https://www.tmtpost.com/8245745.html</link>
+      <description>&lt;![CDATA[表演有效、组团出海，韩国美妆如何抢占美国市场？]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:24:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245745.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Edge AI Daily 早报（12月18日）</title>
-      <link>https://www.tmtpost.com/8245130.html</link>
-      <description>&lt;![CDATA[Edge AI Daily 早报（12月18日）]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 08:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8245130.html</guid>
+      <title>“正常履职”四天后，AI算力新贵董事长全面辞任</title>
+      <link>https://www.tmtpost.com/8244990.html</link>
+      <description>&lt;![CDATA[“正常履职”四天后，AI算力新贵董事长全面辞任]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:24:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8244990.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain</title>
-      <link>https://www.tmtpost.com/8245002.html</link>
-      <description>&lt;![CDATA[Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 20:49:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8245002.html</guid>
+      <title>问诊格力：市值怎么只有美的1/3了？</title>
+      <link>https://www.tmtpost.com/8245314.html</link>
+      <description>&lt;![CDATA[问诊格力：市值怎么只有美的1/3了？]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:24:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245314.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse</title>
-      <link>https://www.tmtpost.com/8244961.html</link>
-      <description>&lt;![CDATA[China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 19:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8244961.html</guid>
+      <title>用 AI 不丢人，把 AI 藏起来才蠢</title>
+      <link>https://www.tmtpost.com/8245740.html</link>
+      <description>&lt;![CDATA[用 AI 不丢人，把 AI 藏起来才蠢]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:22:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245740.html</guid>
       <category>Technology</category>
     </item>
   </channel>

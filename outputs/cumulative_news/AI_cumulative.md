@@ -1,7 +1,56 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-18 01:58
+**最后更新时间**: 2026-12-18 10:58
+
+---
+
+## 🆕 最新更新 (2026-12-18 10:58)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [金山世游《鹅鸭杀》入选2026年度精选移动游戏案例](https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html)
+**发布时间**: 2026-12-18 16:28
+
+#### [食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖](https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html)
+**发布时间**: 2026-12-18 15:34
+
+#### [GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程](https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html)
+**发布时间**: 2026-12-18 14:12
+
+#### [独家丨AWS 大中华区多位 L8 高管分工大调整](https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html)
+**发布时间**: 2026-12-18 14:10
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞](https://www.qbitai.com/2026/12/517873.html)
+**发布时间**: 2026-12-18 09:38
+
+#### [对话陈安妮：搞破产了都要做仿生Agent](https://www.qbitai.com/2026/12/517876.html)
+**发布时间**: 2026-12-18 09:38
+
+#### [谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权](https://www.qbitai.com/2026/12/517864.html)
+**发布时间**: 2026-12-18 09:32
+
+#### [L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费](https://www.qbitai.com/2026/12/517852.html)
+**发布时间**: 2026-12-18 00:55
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models](https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/)
+**发布时间**: 2026-12-18 08:24
+
+#### [CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises](https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/)
+**发布时间**: 2026-12-18 02:26
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-18日刊](https://hex2077.dev/docs/2026-12/2026-12-18/)
+**发布时间**: 2026-12-18 05:04
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+**发布时间**: 2026-12-18 05:00
 
 ---
 
