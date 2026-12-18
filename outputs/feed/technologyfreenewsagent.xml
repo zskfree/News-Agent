@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 17 Dec 2026 11:29:00 GMT</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 11:30:08 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 02:01:00 GMT</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:01:15 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解</title>
-      <link>https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 17:33:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&amp;utm_medium=article</guid>
+      <title>【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南</title>
+      <link>https://www.tmtpost.com/8245032.html</link>
+      <description>&lt;![CDATA[【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 07:20:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245032.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势</title>
-      <link>https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 16:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M?utm_source=rss&amp;utm_medium=article</guid>
+      <title>创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海</title>
+      <link>https://www.tmtpost.com/8244613.html</link>
+      <description>&lt;![CDATA[创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 08:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8244613.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅</title>
-      <link>https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 12:39:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&amp;utm_medium=article</guid>
+      <title>派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等</title>
+      <link>https://sspai.com/post/120954</link>
+      <description>&lt;![CDATA[派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 08:47:00 GMT</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120954</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作</title>
-      <link>https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 11:56:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&amp;utm_medium=article</guid>
+      <title>谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说</title>
+      <link>https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 23:39:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API</title>
-      <link>https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&amp;utm_medium=article</guid>
+      <title>豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载</title>
+      <link>https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 20:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试</title>
-      <link>https://www.tmtpost.com/8244707.html</link>
-      <description>&lt;![CDATA[独家｜顺丰在具身智能圈当“捕手”  正让墨奇的机器人在华南仓测试]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 17:42:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8244707.html</guid>
+      <title>泡泡玛特押注的“下一个Labubu”，是一只社恐</title>
+      <link>https://www.tmtpost.com/8245041.html</link>
+      <description>&lt;![CDATA[泡泡玛特押注的“下一个Labubu”，是一只社恐]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 09:53:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245041.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>月薪13.5万！AI科学家微信被抢疯了</title>
-      <link>https://www.tmtpost.com/8244507.html</link>
-      <description>&lt;![CDATA[月薪13.5万！AI科学家微信被抢疯了]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 17:40:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8244507.html</guid>
+      <title>AI巨头买空旧书：一道正在消失的护城河</title>
+      <link>https://www.tmtpost.com/8245169.html</link>
+      <description>&lt;![CDATA[AI巨头买空旧书：一道正在消失的护城河]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 08:59:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245169.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年</title>
-      <link>https://www.tmtpost.com/8244531.html</link>
-      <description>&lt;![CDATA[强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 17:34:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8244531.html</guid>
+      <title>Edge AI Daily 早报（12月18日）</title>
+      <link>https://www.tmtpost.com/8245130.html</link>
+      <description>&lt;![CDATA[Edge AI Daily 早报（12月18日）]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 08:38:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245130.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元</title>
-      <link>https://www.tmtpost.com/8244626.html</link>
-      <description>&lt;![CDATA[华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 17:22:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8244626.html</guid>
+      <title>Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain</title>
+      <link>https://www.tmtpost.com/8245002.html</link>
+      <description>&lt;![CDATA[Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 20:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8245002.html</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>天然气重卡，只是中国卡车电动化的过渡品？</title>
-      <link>https://www.tmtpost.com/8243739.html</link>
-      <description>&lt;![CDATA[天然气重卡，只是中国卡车电动化的过渡品？]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 16:09:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8243739.html</guid>
+      <title>China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse</title>
+      <link>https://www.tmtpost.com/8244961.html</link>
+      <description>&lt;![CDATA[China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 19:55:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.tmtpost.com/8244961.html</guid>
       <category>Technology</category>
     </item>
   </channel>

@@ -1,7 +1,63 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-17 11:29
+**最后更新时间**: 2026-12-18 02:01
+
+---
+
+## 🆕 最新更新 (2026-12-18 02:01)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [泡泡玛特押注的“下一个Labubu”，是一只社恐](https://www.tmtpost.com/8245041.html)
+**发布时间**: 2026-12-18 09:53
+
+#### [AI巨头买空旧书：一道正在消失的护城河](https://www.tmtpost.com/8245169.html)
+**发布时间**: 2026-12-18 08:59
+
+#### [Edge AI Daily 早报（12月18日）](https://www.tmtpost.com/8245130.html)
+**发布时间**: 2026-12-18 08:38
+
+#### [创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海](https://www.tmtpost.com/8244613.html)
+**发布时间**: 2026-12-18 08:15
+
+#### [【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南](https://www.tmtpost.com/8245032.html)
+**发布时间**: 2026-12-18 07:20
+
+#### [Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain](https://www.tmtpost.com/8245002.html)
+**发布时间**: 2026-12-17 20:49
+
+#### [China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse](https://www.tmtpost.com/8244961.html)
+**发布时间**: 2026-12-17 19:55
+
+#### [主业双降豪掷9094万参股英思嘉，佳发教育溢价“追光”大跌](https://www.tmtpost.com/8244595.html)
+**发布时间**: 2026-12-17 19:52
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等](https://sspai.com/post/120954)
+**发布时间**: 2026-12-18 08:47
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一](https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 23:48
+
+#### [谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说](https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 23:39
+
+#### [1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？](https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 20:51
+
+#### [从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法](https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 20:23
+
+#### [豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载](https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-17 20:16
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [GitHub 上 2.3 万人 Star，这个开源的 AI 智能体更新了。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539179&idx=1&sn=6a7aa86f92a93e6dee4b5e53bdc3fb14)
+**发布时间**: 2026-12-16 13:19
 
 ---
 

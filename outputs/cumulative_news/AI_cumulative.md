@@ -1,7 +1,109 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-17 11:29
+**最后更新时间**: 2026-12-18 01:58
+
+---
+
+## 🆕 最新更新 (2026-12-18 01:58)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明](https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html)
+**发布时间**: 2026-12-17 23:57
+
+#### [多拿 1530 万不要，Character.AI 为什么不卖给孙割？](https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html)
+**发布时间**: 2026-12-17 19:38
+
+#### [美团2026酒吧指南发布：中国酒吧融入本土特色，长出自己的性格](https://www.leiphone.com/category/industrynews/CX9X4fQRC0qj2s3u.html)
+**发布时间**: 2026-12-17 19:35
+
+#### [深圳让全球先见未来：一场 AI 硬件的 “提前上映”](https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html)
+**发布时间**: 2026-12-17 19:23
+
+#### [独家丨梁锋华职位调整：从长线智能总经理到阿维塔智驾总监](https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html)
+**发布时间**: 2026-12-17 18:33
+
+#### [智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环](https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html)
+**发布时间**: 2026-12-17 17:57
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff)
+**发布时间**: 2026-12-17 22:51
+
+#### [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
+**发布时间**: 2026-12-17 19:24
+
+#### [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
+**发布时间**: 2026-12-17 17:52
+
+#### [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
+**发布时间**: 2026-12-17 00:00
+
+#### [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
+**发布时间**: 2026-12-17 00:00
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Build and refine dashboards through conversation in AWS Quick](https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/)
+**发布时间**: 2026-12-17 21:02
+
+#### [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/)
+**发布时间**: 2026-12-17 18:31
+
+#### [How operations teams use AWS Quick to achieve operational excellence](https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/)
+**发布时间**: 2026-12-17 18:12
+
+#### [Where to split large models across GPU nodes, Part 1: Training](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/)
+**发布时间**: 2026-12-17 16:07
+
+#### [Where to split large models across GPU nodes, Part 2: Inference](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/)
+**发布时间**: 2026-12-17 16:07
+
+#### [From baseline to best model: Customizing and hosting models with SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/)
+**发布时间**: 2026-12-17 16:02
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [To adapt an AI model to a small device, keep its training notes concise](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217)
+**发布时间**: 2026-12-17 16:00
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model](https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/)
+**发布时间**: 2026-12-17 14:14
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API](https://www.qbitai.com/2026/12/517829.html)
+**发布时间**: 2026-12-17 11:50
+
+#### [还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理](https://www.qbitai.com/2026/12/517821.html)
+**发布时间**: 2026-12-17 11:48
+
+#### [DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片](https://www.qbitai.com/2026/12/517805.html)
+**发布时间**: 2026-12-17 10:54
+
+#### [迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径](https://www.qbitai.com/2026/12/517786.html)
+**发布时间**: 2026-12-17 10:00
+
+#### [AIROB消费级四足机器人Brio首次公开亮相](https://www.qbitai.com/2026/12/517780.html)
+**发布时间**: 2026-12-17 09:49
+
+#### [OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人](https://www.qbitai.com/2026/12/517765.html)
+**发布时间**: 2026-12-17 09:34
+
+#### [762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？](https://www.qbitai.com/2026/12/517698.html)
+**发布时间**: 2026-12-17 07:50
+
+#### [OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！](https://www.qbitai.com/2026/12/517693.html)
+**发布时间**: 2026-12-17 06:04
+
+#### [覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力](https://www.qbitai.com/2026/12/517687.html)
+**发布时间**: 2026-12-17 05:39
+
+#### [腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流](https://www.qbitai.com/2026/12/517675.html)
+**发布时间**: 2026-12-17 03:24
 
 ---
 

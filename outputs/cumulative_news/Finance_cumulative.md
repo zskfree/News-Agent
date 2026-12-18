@@ -1,7 +1,62 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-17 11:29
+**最后更新时间**: 2026-12-18 02:01
+
+---
+
+## 🆕 最新更新 (2026-12-18 02:01)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump’s allies turn on each other as president’s grip on Washington slips](https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 01:30
+
+#### [Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly](https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 23:19
+
+#### [New York passes bill targeting Amazon delivery model](https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 21:25
+
+#### [Lutnick blames Bessent and other Trump officials over Nvidia scandal](https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 20:59
+
+#### [Two top Perella Weinberg rainmakers set to depart for rival Evercore](https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 20:39
+
+#### [Congress overrides Trump’s Epstein bill veto](https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 19:30
+
+#### [AI’s next frontier is the factory floor](https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 17:00
+
+#### [AI’s new model: Breaking windows and then getting paid to fix them](https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1)
+**发布时间**: 2026-12-17 13:49
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest](https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 01:08
+
+#### [Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 01:07
+
+#### [‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?](https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 23:18
+
+#### [Chip stocks just entered a new bull market. Here’s what history says could happen next.](https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 23:11
+
+#### [Move over, Wegovy. Americans will have a new weight-loss shot to choose from.](https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 23:07
+
+#### [For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.](https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 22:51
+
+#### [Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 21:44
+
+#### [Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer](https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-17 21:28
 
 ---
 
