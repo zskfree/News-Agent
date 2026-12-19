@@ -1,7 +1,31 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-19 01:55
+**最后更新时间**: 2026-12-19 10:30
+
+---
+
+## 🆕 最新更新 (2026-12-19 10:30)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)
+**发布时间**: 2026-12-19 14:45
+
+#### [地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭](https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html)
+**发布时间**: 2026-12-19 14:37
+
+#### [地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html)
+**发布时间**: 2026-12-19 10:09
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall](https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/)
+**发布时间**: 2026-12-19 09:26
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-19日刊](https://hex2077.dev/docs/2026-12/2026-12-19/)
+**发布时间**: 2026-12-19 03:12
 
 ---
 

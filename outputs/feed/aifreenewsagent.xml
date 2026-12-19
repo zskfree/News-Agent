@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 19 Dec 2026 01:55:00 GMT</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 01:58:35 GMT</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 10:30:00 GMT</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:32:24 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,83 +14,35 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute</title>
-      <link>https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</link>
-      <description>&lt;![CDATA[Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute]]&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 01:33:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</guid>
+      <title>地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程</title>
+      <link>https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</link>
+      <description>&lt;![CDATA[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 14:45:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model</title>
-      <link>https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</link>
-      <description>&lt;![CDATA[Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 14:43:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</guid>
+      <title>地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭</title>
+      <link>https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</link>
+      <description>&lt;![CDATA[地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 14:37:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To</title>
-      <link>https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/</link>
-      <description>&lt;![CDATA[Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 11:58:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/</guid>
+      <title>Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall</title>
+      <link>https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</link>
+      <description>&lt;![CDATA[Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 09:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
-      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
-      <description>&lt;![CDATA[Why Europe’s search data sharing mandate puts users’ privacy at risk]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 22:05:00 GMT</pubDate>
-      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Mathematical proof discovery with Gemini</title>
-      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
-      <description>&lt;![CDATA[Mathematical proof discovery with Gemini]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 19:40:00 GMT</pubDate>
-      <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
-      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
-      <description>&lt;![CDATA[Beyond the bottleneck: Rapid AI prototyping with Model Specializer]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 16:53:00 GMT</pubDate>
-      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Introducing GLM 5.4 on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</link>
-      <description>&lt;![CDATA[Introducing GLM 5.4 on Amazon Bedrock]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 19:10:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link>
-      <description>&lt;![CDATA[Set numeric targets in Amazon SageMaker AI inference recommendations]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 18:44:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</link>
-      <description>&lt;![CDATA[Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 18:17:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
-      <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
-      <description>&lt;![CDATA[特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 18:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</guid>
+      <title>2026-12-19日刊</title>
+      <link>https://hex2077.dev/docs/2026-12/2026-12-19/</link>
+      <description>&lt;![CDATA[2026-12-19日刊]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 03:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-19/</guid>
       <category>Ai</category>
     </item>
   </channel>

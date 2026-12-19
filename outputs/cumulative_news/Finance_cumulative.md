@@ -1,7 +1,36 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-19 01:58
+**最后更新时间**: 2026-12-19 10:32
+
+---
+
+## 🆕 最新更新 (2026-12-19 10:32)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Germany’s Diehl family enters race for TK Elevator business](https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 09:35
+
+#### [Gabriel Attal takes aim at French pensioners in bid for presidency](https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 05:00
+
+#### [The big cultural quiz of 2026](https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 05:00
+
+#### [Santa Claude is coming to town. No more checking it twice](https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 05:00
+
+#### [Be a Buffett of ideas](https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 05:00
+
+#### [Macquarie hands KCom to lenders after £500mn writedown](https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd)
+**发布时间**: 2026-12-19 05:00
+
+#### [How cyber hackers stole Australia’s Christmas](https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535)
+**发布时间**: 2026-12-18 21:00
+
+#### [It is back to basics for investors](https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 18:00
 
 ---
 

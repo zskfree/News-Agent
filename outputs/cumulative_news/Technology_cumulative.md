@@ -1,7 +1,82 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-19 01:58
+**最后更新时间**: 2026-12-19 10:32
+
+---
+
+## 🆕 最新更新 (2026-12-19 10:32)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [1年14万亿Token，TCL把AI落地的焦虑搞没了](https://www.tmtpost.com/8246373.html)
+**发布时间**: 2026-12-19 18:09
+
+#### [消费税改革背后，一套延续数十年的发展逻辑正在改变](https://www.tmtpost.com/8246462.html)
+**发布时间**: 2026-12-19 17:51
+
+#### [在欧洲，亚马逊开始学习拼多多](https://www.tmtpost.com/8246313.html)
+**发布时间**: 2026-12-19 17:45
+
+#### [AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价](https://www.tmtpost.com/8245322.html)
+**发布时间**: 2026-12-19 17:23
+
+#### [社保基金明年可投，REITs接得住多少长钱？](https://www.tmtpost.com/8246457.html)
+**发布时间**: 2026-12-19 17:20
+
+#### [程序员连代码都不用看了？Anthropic开源新语言Rattle](https://www.tmtpost.com/8246526.html)
+**发布时间**: 2026-12-19 17:20
+
+#### [具身公司的城墙会被大模型“冲垮”吗？](https://www.tmtpost.com/8246190.html)
+**发布时间**: 2026-12-19 17:20
+
+#### [CPB代言人风波背后的增长焦虑](https://www.tmtpost.com/8246236.html)
+**发布时间**: 2026-12-19 16:12
+
+#### [一座“藏在背面”的县城，撑起国内1/3的零食产能](https://www.tmtpost.com/8246306.html)
+**发布时间**: 2026-12-19 16:12
+
+#### [人形机器人跑一场马拉松，能改进技术上千项](https://www.tmtpost.com/8246636.html)
+**发布时间**: 2026-12-19 15:55
+
+#### [霍家是懂传播学的](https://www.tmtpost.com/8246423.html)
+**发布时间**: 2026-12-19 15:44
+
+#### [没有验证，AI 的猜想永远只是猜想](https://www.tmtpost.com/8246464.html)
+**发布时间**: 2026-12-19 15:44
+
+#### [【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；](https://www.tmtpost.com/8246516.html)
+**发布时间**: 2026-12-19 15:25
+
+#### [领克十周年，192万用户之后的增长命题](https://www.tmtpost.com/8246252.html)
+**发布时间**: 2026-12-19 15:24
+
+#### [江淮汽车公告：召回车辆对公司当期经营业绩不产生重大影响](https://www.tmtpost.com/8246639.html)
+**发布时间**: 2026-12-19 12:34
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219)
+**发布时间**: 2026-12-19 15:59
+
+#### [中国古代寺庙认神指南](https://sspai.com/post/119975)
+**发布时间**: 2026-12-19 15:45
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势](https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-19 15:54
+
+#### [从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势](https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-19 15:25
+
+#### [打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行](https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-19 13:28
+
+#### [移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用](https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-19 11:00
+
+#### [利用智能手机传感器构建可靠的远程信息处理管道](https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-19 10:00
 
 ---
 
