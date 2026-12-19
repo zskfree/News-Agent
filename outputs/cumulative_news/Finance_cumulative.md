@@ -1,7 +1,65 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-18 10:58
+**最后更新时间**: 2026-12-19 01:58
+
+---
+
+## 🆕 最新更新 (2026-12-19 01:58)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump holds meeting with feuding cabinet members Lutnick and Bessent](https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 23:46
+
+#### [US soldier who bet on Maduro capture convicted in Polymarket trading case](https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 23:30
+
+#### [Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief](https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 22:58
+
+#### [Cambridge university chancellor investigated over sexual misconduct allegations](https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 22:25
+
+#### [Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street](https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 20:44
+
+#### [Robinhood users trading with Grok AI can opt out of human controls](https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 18:34
+
+#### [The twisted victory of globalisation](https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630)
+**发布时间**: 2026-12-18 16:00
+
+#### [FT People of the Year: Dario and Daniela Amodei](https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-18 13:00
+
+#### [Scott Bessent’s ‘stealth QE’ is going into overdrive](https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7)
+**发布时间**: 2026-12-18 12:30
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 23:32
+
+#### [Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion](https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 23:12
+
+#### [Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA](https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 22:01
+
+#### [How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards](https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 21:47
+
+#### [Marijuana stocks slide after judge recommends against rescheduling for recreational weed](https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 21:37
+
+#### [Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk](https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 20:47
+
+#### [Warren Buffett’s will is full of information — but is it too much information?](https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 18:37
+
+#### [This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.](https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories)
+**发布时间**: 2026-12-18 18:25
 
 ---
 

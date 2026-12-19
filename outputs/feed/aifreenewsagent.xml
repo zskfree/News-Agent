@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 18 Dec 2026 10:58:00 GMT</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 10:58:53 GMT</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 01:55:00 GMT</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:58:35 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>金山世游《鹅鸭杀》入选2026年度精选移动游戏案例</title>
-      <link>https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html</link>
-      <description>&lt;![CDATA[金山世游《鹅鸭杀》入选2026年度精选移动游戏案例]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 16:28:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html</guid>
+      <title>Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute</title>
+      <link>https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</link>
+      <description>&lt;![CDATA[Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 01:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖</title>
-      <link>https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html</link>
-      <description>&lt;![CDATA[食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 15:34:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html</guid>
+      <title>Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model</title>
+      <link>https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</link>
+      <description>&lt;![CDATA[Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 14:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程</title>
-      <link>https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html</link>
-      <description>&lt;![CDATA[GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 14:12:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html</guid>
+      <title>Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To</title>
+      <link>https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/</link>
+      <description>&lt;![CDATA[Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 11:58:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>独家丨AWS 大中华区多位 L8 高管分工大调整</title>
-      <link>https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html</link>
-      <description>&lt;![CDATA[独家丨AWS 大中华区多位 L8 高管分工大调整]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 14:10:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html</guid>
+      <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+      <description>&lt;![CDATA[Why Europe’s search data sharing mandate puts users’ privacy at risk]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 22:05:00 GMT</pubDate>
+      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
-      <link>https://www.qbitai.com/2026/12/517873.html</link>
-      <description>&lt;![CDATA[两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 09:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/517873.html</guid>
+      <title>Mathematical proof discovery with Gemini</title>
+      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
+      <description>&lt;![CDATA[Mathematical proof discovery with Gemini]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 19:40:00 GMT</pubDate>
+      <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>对话陈安妮：搞破产了都要做仿生Agent</title>
-      <link>https://www.qbitai.com/2026/12/517876.html</link>
-      <description>&lt;![CDATA[对话陈安妮：搞破产了都要做仿生Agent]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 09:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/517876.html</guid>
+      <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
+      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
+      <description>&lt;![CDATA[Beyond the bottleneck: Rapid AI prototyping with Model Specializer]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 16:53:00 GMT</pubDate>
+      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权</title>
-      <link>https://www.qbitai.com/2026/12/517864.html</link>
-      <description>&lt;![CDATA[谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 09:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/517864.html</guid>
+      <title>Introducing GLM 5.4 on Amazon Bedrock</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</link>
+      <description>&lt;![CDATA[Introducing GLM 5.4 on Amazon Bedrock]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 19:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</title>
-      <link>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</link>
-      <description>&lt;![CDATA[Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 08:24:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</guid>
+      <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link>
+      <description>&lt;![CDATA[Set numeric targets in Amazon SageMaker AI inference recommendations]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</title>
-      <link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
-      <description>&lt;![CDATA[CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 02:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</guid>
+      <title>Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</link>
+      <description>&lt;![CDATA[Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>2026-12-18日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-18/</link>
-      <description>&lt;![CDATA[2026-12-18日刊]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 05:04:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-18/</guid>
+      <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
+      <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
+      <description>&lt;![CDATA[特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 18:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</guid>
       <category>Ai</category>
     </item>
   </channel>

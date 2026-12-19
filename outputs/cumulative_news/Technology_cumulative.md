@@ -1,7 +1,59 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-18 10:58
+**最后更新时间**: 2026-12-19 01:58
+
+---
+
+## 🆕 最新更新 (2026-12-19 01:58)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [机器人数据的下一道关：标准与流动](https://www.tmtpost.com/8238446.html)
+**发布时间**: 2026-12-19 09:20
+
+#### [Edge AI Daily 早报（12月19日）](https://www.tmtpost.com/8246327.html)
+**发布时间**: 2026-12-19 08:46
+
+#### [从黑色素瘤到膀胱癌，“一人一药”癌症疫苗试探跨瘤种复制潜力丨行业风向标](https://www.tmtpost.com/8246087.html)
+**发布时间**: 2026-12-18 20:07
+
+#### [债务压顶、造血枯竭下陷资不抵债，珠海中富上演极限财务腾挪](https://www.tmtpost.com/8246108.html)
+**发布时间**: 2026-12-18 20:03
+
+#### [China’s ‘Silicon King’ Zhu Gongshan Under Investigation as GCL Empi Comes Under Scrutiny](https://www.tmtpost.com/8246168.html)
+**发布时间**: 2026-12-18 20:02
+
+#### [China's Gaming User Base Hits Record 687 Million in 2026](https://www.tmtpost.com/8246148.html)
+**发布时间**: 2026-12-18 19:39
+
+#### [Seedance2.6上线在即，可视频赛道已经“变天”了](https://www.tmtpost.com/8245807.html)
+**发布时间**: 2026-12-18 19:31
+
+#### [星星人上春晚，泡泡玛特能反弹了吗？](https://www.tmtpost.com/8245774.html)
+**发布时间**: 2026-12-18 19:31
+
+#### [视频大模型，一年跑进决赛圈](https://www.tmtpost.com/8245860.html)
+**发布时间**: 2026-12-18 19:31
+
+#### [人工智能基础设施的另一面：从能力建设到价值体系构建](https://www.tmtpost.com/8246124.html)
+**发布时间**: 2026-12-18 19:14
+
+#### [机器人也有补贴了，中国会迎来下一个家电时代吗？](https://www.tmtpost.com/8245518.html)
+**发布时间**: 2026-12-18 19:00
+
+#### [内存涨价把电视尺寸也逼大了](https://www.tmtpost.com/8245540.html)
+**发布时间**: 2026-12-18 19:00
+
+#### [大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑](https://www.tmtpost.com/8245726.html)
+**发布时间**: 2026-12-18 19:00
+
+#### [护工月薪过万的背后，“一头在医院，一头在法院”](https://www.tmtpost.com/8245716.html)
+**发布时间**: 2026-12-18 19:00
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [看完 Skydive 这 10 个玩法，第一次见到 ChatGPT 的感觉又回来了。。。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539225&idx=1&sn=dd72083544240d199eded1b9016aa063)
+**发布时间**: 2026-12-18 11:09
 
 ---
 

@@ -1,7 +1,75 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-18 10:58
+**最后更新时间**: 2026-12-19 01:55
+
+---
+
+## 🆕 最新更新 (2026-12-19 01:55)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute](https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/)
+**发布时间**: 2026-12-19 01:33
+
+#### [Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model](https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/)
+**发布时间**: 2026-12-18 14:43
+
+#### [Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To](https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/)
+**发布时间**: 2026-12-18 11:58
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/)
+**发布时间**: 2026-12-18 22:05
+
+#### [Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini/)
+**发布时间**: 2026-12-18 19:40
+
+#### [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)
+**发布时间**: 2026-12-18 16:53
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
+**发布时间**: 2026-12-18 19:10
+
+#### [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)
+**发布时间**: 2026-12-18 18:44
+
+#### [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-18 18:17
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报](https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html)
+**发布时间**: 2026-12-18 18:48
+
+#### [60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系](https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html)
+**发布时间**: 2026-12-18 18:42
+
+#### [云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人](https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html)
+**发布时间**: 2026-12-18 17:38
+
+#### [从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会](https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html)
+**发布时间**: 2026-12-18 17:23
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [创造奇迹！腾势Z量产电车纽北圈速第一](https://www.qbitai.com/2026/12/517984.html)
+**发布时间**: 2026-12-18 14:40
+
+#### [刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创](https://www.qbitai.com/2026/12/517972.html)
+**发布时间**: 2026-12-18 13:33
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Concerto Biosciences is tapping into the power of microbial communities](https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218)
+**发布时间**: 2026-12-18 11:00
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
+**发布时间**: 2026-12-18 00:00
 
 ---
 
