@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 19 Dec 2026 10:30:00 GMT</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 10:32:24 GMT</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 01:43:00 GMT</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:45:54 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,35 +14,43 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程</title>
-      <link>https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</link>
-      <description>&lt;![CDATA[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程]]&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 14:45:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html</guid>
+      <title>基座模型时代，地平线筑起技术底座</title>
+      <link>https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html</link>
+      <description>&lt;![CDATA[基座模型时代，地平线筑起技术底座]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 21:33:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭</title>
-      <link>https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</link>
-      <description>&lt;![CDATA[地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭]]&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 14:37:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html</guid>
+      <title>Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</title>
+      <link>https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/</link>
+      <description>&lt;![CDATA[Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 19:11:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall</title>
-      <link>https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</link>
-      <description>&lt;![CDATA[Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall]]&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 09:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</guid>
+      <title>Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
+      <link>https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/</link>
+      <description>&lt;![CDATA[Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 18:34:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>2026-12-19日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-19/</link>
-      <description>&lt;![CDATA[2026-12-19日刊]]&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 03:12:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-19/</guid>
+      <title>清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</title>
+      <link>https://www.qbitai.com/2026/12/518011.html</link>
+      <description>&lt;![CDATA[清华数学系退学转码做3A，他带着1个亿逐梦游戏圈]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 15:59:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518011.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>绷，GPT-6.3 Astra学会汽修了，听声就能修。。。</title>
+      <link>https://www.qbitai.com/2026/12/518009.html</link>
+      <description>&lt;![CDATA[绷，GPT-6.3 Astra学会汽修了，听声就能修。。。]]&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 15:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518009.html</guid>
       <category>Ai</category>
     </item>
   </channel>

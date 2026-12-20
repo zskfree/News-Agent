@@ -1,7 +1,35 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-19 10:32
+**最后更新时间**: 2026-12-20 01:45
+
+---
+
+## 🆕 最新更新 (2026-12-20 01:45)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Vance booed by Republican activists as 2028 shadow campaign heats up](https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 22:08
+
+#### [China pulls first screenings of ‘Dune: Part Three’](https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 11:39
+
+#### [Iran stand-off threatens to derail US defence bill for first time in 65 years](https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-19 11:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?](https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories)
+**发布时间**: 2026-12-19 22:00
+
+#### [My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
+**发布时间**: 2026-12-19 20:00
+
+#### [Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.](https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories)
+**发布时间**: 2026-12-19 15:13
+
+#### [Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money](https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories)
+**发布时间**: 2026-12-19 15:00
 
 ---
 

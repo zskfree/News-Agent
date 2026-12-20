@@ -1,7 +1,43 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-19 10:30
+**最后更新时间**: 2026-12-20 01:43
+
+---
+
+## 🆕 最新更新 (2026-12-20 01:43)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)
+**发布时间**: 2026-12-19 21:33
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters](https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/)
+**发布时间**: 2026-12-19 19:11
+
+#### [Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour](https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/)
+**发布时间**: 2026-12-19 18:34
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [清华数学系退学转码做3A，他带着1个亿逐梦游戏圈](https://www.qbitai.com/2026/12/518011.html)
+**发布时间**: 2026-12-19 15:59
+
+#### [绷，GPT-6.3 Astra学会汽修了，听声就能修。。。](https://www.qbitai.com/2026/12/518009.html)
+**发布时间**: 2026-12-19 15:56
+
+#### [A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元](https://www.qbitai.com/2026/12/517999.html)
+**发布时间**: 2026-12-19 07:39
+
+#### [AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027](https://www.qbitai.com/2026/12/517993.html)
+**发布时间**: 2026-12-19 00:48
+
+#### [菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明](https://www.qbitai.com/2026/12/517995.html)
+**发布时间**: 2026-12-19 00:44
+
+#### [刚刚，谷歌发布新一代Gemini：为并行开发而生](https://www.qbitai.com/2026/12/517989.html)
+**发布时间**: 2026-12-19 00:38
 
 ---
 
