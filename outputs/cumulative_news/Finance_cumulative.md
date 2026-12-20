@@ -1,7 +1,33 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-20 01:45
+**最后更新时间**: 2026-12-20 10:39
+
+---
+
+## 🆕 最新更新 (2026-12-20 10:39)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Dozens injured in Israel as anti-government protests turn violent](https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 08:41
+
+#### [How Iran fought back](https://ig.ft.com/iran-fightback?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 05:00
+
+#### [Year in a word: P(doom)](https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 05:00
+
+#### [Gratitude doesn’t have to be a platitude](https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 05:00
+
+#### [Foie gras, turkey and politics: France gears up for divisive Christmas](https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 05:00
+
+#### [Europe warned of threat to tax revenues from AI revolution](https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 05:00
+
+#### [Sovereign wealth funds review UK property investments ahead of new tax](https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 05:00
 
 ---
 

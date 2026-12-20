@@ -1,7 +1,67 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-20 01:43
+**最后更新时间**: 2026-12-20 10:37
+
+---
+
+## 🆕 最新更新 (2026-12-20 10:37)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [博世陈大宇：全球视眼，将中国智驾带向更广阔的市场](https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html)
+**发布时间**: 2026-12-20 15:30
+
+#### [地平线余凯：闭幕致辞](https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html)
+**发布时间**: 2026-12-20 14:56
+
+#### [共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办](https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html)
+**发布时间**: 2026-12-20 14:53
+
+#### [圆桌论坛：链接全球生态，激活智能驾驶出海新动能](https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html)
+**发布时间**: 2026-12-20 14:46
+
+#### [台积电罗镇球：先进工艺助力AI时代智能汽车新征程](https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html)
+**发布时间**: 2026-12-20 14:38
+
+#### [大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」](https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html)
+**发布时间**: 2026-12-20 13:01
+
+#### [长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分工](https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html)
+**发布时间**: 2026-12-20 12:11
+
+#### [neueHCT厉飚：以通用智能移动底座，连接全球每一程美好出行](https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html)
+**发布时间**: 2026-12-20 11:54
+
+#### [地平线黄畅：In China for China——酷睿程的智驾交付之路](https://www.leiphone.com/category/transportation/gLHJenBtja5VEKog.html)
+**发布时间**: 2026-12-20 11:52
+
+#### [奇瑞汽车胡伟龙：技术向新，聚力致远](https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html)
+**发布时间**: 2026-12-20 11:50
+
+#### [上汽大众傅强：站在科技与品质的交汇口](https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html)
+**发布时间**: 2026-12-20 11:48
+
+#### [地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就](https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html)
+**发布时间**: 2026-12-20 11:42
+
+#### [地平线余凯：智能驾驶与具身智能的回顾与思考](https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html)
+**发布时间**: 2026-12-20 11:26
+
+#### [莎莎同款后，海尔洗衣机再发定制款小白鲨轻松洗衣房](https://www.leiphone.com/category/industrynews/IY3ANXJWFhCjYs3o.html)
+**发布时间**: 2026-12-20 11:23
+
+#### [比亚迪杨冬生：全民智驾普及与具身智能汽车的未来](https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html)
+**发布时间**: 2026-12-20 11:18
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning](https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/)
+**发布时间**: 2026-12-20 06:17
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-20日刊](https://hex2077.dev/docs/2026-12/2026-12-20/)
+**发布时间**: 2026-12-20 03:52
 
 ---
 

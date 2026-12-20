@@ -1,7 +1,65 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-20 01:45
+**最后更新时间**: 2026-12-20 10:39
+
+---
+
+## 🆕 最新更新 (2026-12-20 10:39)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [当AI不再稀缺，什么才是最值钱的资源？](https://www.tmtpost.com/8247069.html)
+**发布时间**: 2026-12-20 18:13
+
+#### [打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？](https://www.tmtpost.com/8246734.html)
+**发布时间**: 2026-12-20 17:00
+
+#### [DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末](https://www.tmtpost.com/8246901.html)
+**发布时间**: 2026-12-20 16:46
+
+#### [告别按token算账，AI生意转向按结果成交](https://www.tmtpost.com/8246993.html)
+**发布时间**: 2026-12-20 14:48
+
+#### [“不务正业”曾毓群：电池之外又造了一个千亿帝国](https://www.tmtpost.com/8246981.html)
+**发布时间**: 2026-12-20 14:23
+
+#### [腾讯济安指数这次换了谁：第28期名单揭晓](https://www.tmtpost.com/8246974.html)
+**发布时间**: 2026-12-20 13:41
+
+#### [2026年公募基金清盘归因——契约逻辑、结构分化与主体画像](https://www.tmtpost.com/8246960.html)
+**发布时间**: 2026-12-20 13:40
+
+#### [从柳工到北部湾港，广西上市公司谁领跑ESG-V榜单？](https://www.tmtpost.com/8246941.html)
+**发布时间**: 2026-12-20 13:40
+
+#### [价值判断：跌停板的机会与风险（12月18日）｜上市公司观察](https://www.tmtpost.com/8246938.html)
+**发布时间**: 2026-12-20 13:40
+
+#### [价值判断： 涨停板的机会与风险 （12月18日）｜上市公司观察](https://www.tmtpost.com/8246934.html)
+**发布时间**: 2026-12-20 13:40
+
+#### [美光单季净利472亿美元，HBM盈利为何不及普通内存](https://www.tmtpost.com/8246915.html)
+**发布时间**: 2026-12-20 13:37
+
+#### [连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？](https://www.tmtpost.com/8246629.html)
+**发布时间**: 2026-12-20 11:39
+
+#### [卖算力的地平线，开始反思算力崇拜了](https://www.tmtpost.com/8246814.html)
+**发布时间**: 2026-12-20 11:15
+
+#### [美股重要调整，下周一生效](https://www.tmtpost.com/8247087.html)
+**发布时间**: 2026-12-20 08:45
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界](https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-20 15:33
+
+#### [Uber 通过模块化架构和隔离式集群重构广告市场](https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-20 11:00
+
+#### [e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-20 10:00
 
 ---
 
