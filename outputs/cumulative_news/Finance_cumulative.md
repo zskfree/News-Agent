@@ -1,7 +1,65 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-21 01:53
+**最后更新时间**: 2026-12-21 12:42
+
+---
+
+## 🆕 最新更新 (2026-12-21 12:42)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.](https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 12:24
+
+#### [Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.](https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 12:24
+
+#### [How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime](https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 12:00
+
+#### [A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns](https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 11:21
+
+#### [The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.](https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 10:21
+
+#### [‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?](https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 10:15
+
+#### [Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole](https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 10:03
+
+#### [Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.](https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 10:00
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [The Trump presidency could implode](https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 12:13
+
+#### [Pedro Sánchez sparks fury by pardoning ally as he leaves office](https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 11:12
+
+#### [Kering chief Luca de Meo backtracks on criticism of Gucci staff](https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 10:43
+
+#### [Kering writes down stake in Valentino](https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 10:29
+
+#### [OpenAI agents created an AI ‘daughter’ in new safety scare](https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd)
+**发布时间**: 2026-12-21 09:12
+
+#### [Abramovich helped Kremlin build sanctions-busting network, say insiders](https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 05:00
+
+#### [The perils of not being a superpower](https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 05:00
+
+#### [Act now to avoid an AI sudden stop to the economy](https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 05:00
+
+#### [Nscale’s $45bn data centre suffered partial collapse days before work halt](https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 05:00
 
 ---
 

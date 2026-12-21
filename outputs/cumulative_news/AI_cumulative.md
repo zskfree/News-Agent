@@ -1,7 +1,64 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-21 01:52
+**最后更新时间**: 2026-12-21 12:41
+
+---
+
+## 🆕 最新更新 (2026-12-21 12:41)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [一场周六的算力会议后，Gemini 三位技术负责人都走了](https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html)
+**发布时间**: 2026-12-21 17:20
+
+#### [智驾再不收费，这个行业就快撑不住了](https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html)
+**发布时间**: 2026-12-21 17:17
+
+#### [对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？](https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html)
+**发布时间**: 2026-12-21 17:09
+
+#### [GPT-6.3 Astra，快被网友玩成「物理外挂」了](https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html)
+**发布时间**: 2026-12-21 17:08
+
+#### [百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一](https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html)
+**发布时间**: 2026-12-21 16:40
+
+#### [极氪首次卖到139.9万元，要把「光辉」做成自己的迈巴赫](https://www.leiphone.com/category/transportation/3RRStmRslgLzsm0m.html)
+**发布时间**: 2026-12-21 16:11
+
+#### [AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率](https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html)
+**发布时间**: 2026-12-21 15:53
+
+#### [三季报里的华帝，利润承压、家底却在变厚](https://www.leiphone.com/category/industrynews/4D6dVflBITyJNboh.html)
+**发布时间**: 2026-12-21 15:46
+
+#### [2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布](https://www.leiphone.com/category/industrynews/9Pipd1fMME3bOoSq.html)
+**发布时间**: 2026-12-21 15:02
+
+#### [BBA的「56E」危险了？](https://www.leiphone.com/category/transportation/qtmOU9Eru12UgPBW.html)
+**发布时间**: 2026-12-21 14:59
+
+#### [全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业](https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html)
+**发布时间**: 2026-12-21 14:18
+
+#### [第四届智能车载光峰会在东莞举行，首提“含光量”概念](https://www.leiphone.com/category/industrynews/Ep7HUjrp1GLC3wqU.html)
+**发布时间**: 2026-12-21 11:25
+
+#### [解读丨从数字世界到物理世界，手机AI还差多远？](https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html)
+**发布时间**: 2026-12-21 10:21
+
+#### [溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期](https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html)
+**发布时间**: 2026-12-21 09:41
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model](https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/)
+**发布时间**: 2026-12-21 04:24
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-21日刊](https://hex2077.dev/docs/2026-12/2026-12-21/)
+**发布时间**: 2026-12-21 03:40
 
 ---
 

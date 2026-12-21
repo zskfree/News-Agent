@@ -1,7 +1,127 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-21 01:53
+**最后更新时间**: 2026-12-21 12:42
+
+---
+
+## 🆕 最新更新 (2026-12-21 12:42)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [只会生成逼真画面不算世界模型，智象提出Agentic World Model](https://www.tmtpost.com/8248224.html)
+**发布时间**: 2026-12-21 18:49
+
+#### [3130万亿Token之后，失衡的账本与换轨的底座](https://www.tmtpost.com/8239087.html)
+**发布时间**: 2026-12-21 18:49
+
+#### [Kimi K3退场、Flash接棒，月之暗面的新取舍？](https://www.tmtpost.com/8247588.html)
+**发布时间**: 2026-12-21 18:27
+
+#### [中国品牌正在改写商场的鄙视链](https://www.tmtpost.com/8248030.html)
+**发布时间**: 2026-12-21 18:27
+
+#### [低价大模型，正在吃掉批量任务市场](https://www.tmtpost.com/8247605.html)
+**发布时间**: 2026-12-21 18:27
+
+#### [当初爱奇艺如果选择猥琐发育会怎样](https://www.tmtpost.com/8247822.html)
+**发布时间**: 2026-12-21 18:27
+
+#### [烧钱百亿元折戟中国，OYO靠新故事上市了](https://www.tmtpost.com/8248109.html)
+**发布时间**: 2026-12-21 18:26
+
+#### [AI让大学文凭变废纸？马克思100年前就说透了真相](https://www.tmtpost.com/8247167.html)
+**发布时间**: 2026-12-21 18:18
+
+#### [2027，中国互联网巨头集体二次创业](https://www.tmtpost.com/8247882.html)
+**发布时间**: 2026-12-21 18:18
+
+#### [携程、字节等巨头相继布局，跨境医疗赛道为何爆火？](https://www.tmtpost.com/8247954.html)
+**发布时间**: 2026-12-21 18:18
+
+#### [黑五分化：TikTok Shop狂欢，Temu和SHEIN换挡](https://www.tmtpost.com/8248194.html)
+**发布时间**: 2026-12-21 18:18
+
+#### [天普股份收购案余波：两家上市公司踩雷，艾布鲁押上一半身家](https://www.tmtpost.com/8248176.html)
+**发布时间**: 2026-12-21 18:02
+
+#### [考研之外，他们选择了“本升专”](https://www.tmtpost.com/8248043.html)
+**发布时间**: 2026-12-21 17:49
+
+#### [一克黄金卖1600块，但之禾这次跟风也太晚了点](https://www.tmtpost.com/8248133.html)
+**发布时间**: 2026-12-21 17:49
+
+#### [Agent驶入生产深水区，火山引擎建成“新码头”](https://www.tmtpost.com/8247591.html)
+**发布时间**: 2026-12-21 17:04
+
+#### [模型是概率性、工厂要确定性，工业AI不能只靠“会说话”的模型](https://www.tmtpost.com/8247725.html)
+**发布时间**: 2026-12-21 16:26
+
+#### [“狂吃”背后有条诱人的变现链条，“吴半饱”一条视频报价14万元](https://www.tmtpost.com/8248254.html)
+**发布时间**: 2026-12-21 16:02
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍](https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 17:50
+
+#### [Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险](https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 17:42
+
+#### [买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时](https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 17:31
+
+#### [Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?](https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 17:25
+
+#### [继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库](https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 17:19
+
+#### [当 Agent 成为研发主体，淘宝如何重构企业级生产体系？](https://www.infoq.cn/article/Ayev066zCxWVVyIE3NI7?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 17:06
+
+#### [零下20℃的机器人如何稳定运行？京东物流冷链仓的自动化实践](https://www.infoq.cn/article/ZYjFopITPu60oBYIZXKI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 16:49
+
+#### [Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态](https://www.infoq.cn/article/cXyFbd5xZdo8QQX9ex86?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 16:47
+
+#### [11 个 Teams 会话、1.1 万条消息！微软全球云故障暴露工程协作危机，紧急启动 Code Red](https://www.infoq.cn/article/pXFL55BWgN5GlGkTxCt1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 15:00
+
+#### [智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势](https://www.infoq.cn/article/awKoOkaWGVcITkXvIsuP?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 14:22
+
+#### [DuckDB 走出单机舒适区，Trino 和 Spark 迎来新对手？](https://www.infoq.cn/article/vuXAQD2kVbgQBeslStwR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 14:00
+
+#### [谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下](https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 13:37
+
+#### [GTA VI 下载峰值达 122 Tbps，按云厂商标价算一小时要 270 万美元？](https://www.infoq.cn/article/mptPZe75ceWq5JbrKjp6?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 13:00
+
+#### [让应用离数据更近：Snowflake App Runtime 开发指南 ｜ 技术趋势](https://www.infoq.cn/article/KeHcskhk0cjhYBCSwTyz?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 12:09
+
+#### [C++26 因 Contracts 争议重新进入审查，现已再次完成定稿](https://www.infoq.cn/article/Rh0f3Uc9EbKEKb00YcU4?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 12:00
+
+#### [Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载](https://www.infoq.cn/article/rvcsF39DazicvjCEJEGD?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 11:00
+
+#### [前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码](https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-21 09:55
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派评 | 近期值得关注的 App](https://sspai.com/post/121178)
+**发布时间**: 2026-12-21 17:29
+
+#### [尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家](https://sspai.com/post/120733)
+**发布时间**: 2026-12-21 14:57
+
+#### [一起盘算盘算，2026 到底哪家盘划算？](https://sspai.com/post/121117)
+**发布时间**: 2026-12-21 11:30
 
 ---
 
