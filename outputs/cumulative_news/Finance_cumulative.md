@@ -1,7 +1,50 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-20 10:39
+**最后更新时间**: 2026-12-21 01:53
+
+---
+
+## 🆕 最新更新 (2026-12-21 01:53)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Has Australia’s economic luck finally run out?](https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 00:40
+
+#### [Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?](https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 20:30
+
+#### [Hizbollah supporters mobilise in central Beirut, deepening government stand-off](https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 19:36
+
+#### [US intelligence points to Russia in deadly Serbian blast](https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 18:28
+
+#### [China’s AI industry is in a dark mood](https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 18:00
+
+#### [Record numbers of people fly home for Christmas](https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 18:00
+
+#### [The economics of Manchester United’s decline](https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 12:00
+
+#### [OpenAI faces harsher demands from lenders as doubts about its future grow](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 11:00
+
+#### [No one wants to be Ukraine’s ambassador to Washington](https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1)
+**发布时间**: 2026-12-20 05:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [How Micron morphed into one of America’s biggest moneymakers — in three charts](https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories)
+**发布时间**: 2026-12-20 15:01
+
+#### [Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?](https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories)
+**发布时间**: 2026-12-20 14:59
+
+#### [Stocks just surged out of correction territory — why that’s actually bad news for the bulls](https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-20 13:00
 
 ---
 

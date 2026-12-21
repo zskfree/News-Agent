@@ -1,7 +1,52 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-20 10:37
+**最后更新时间**: 2026-12-21 01:52
+
+---
+
+## 🆕 最新更新 (2026-12-21 01:52)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人](https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html)
+**发布时间**: 2026-12-20 19:38
+
+#### [北京市首个人工智能安全产业园在朝阳开园](https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html)
+**发布时间**: 2026-12-20 19:12
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra](https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/)
+**发布时间**: 2026-12-20 15:20
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027](https://www.qbitai.com/2026/12/518200.html)
+**发布时间**: 2026-12-20 13:21
+
+#### [华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！](https://www.qbitai.com/2026/12/518186.html)
+**发布时间**: 2026-12-20 13:10
+
+#### [乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车](https://www.qbitai.com/2026/12/518072.html)
+**发布时间**: 2026-12-20 12:53
+
+#### [马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速](https://www.qbitai.com/2026/12/518024.html)
+**发布时间**: 2026-12-20 12:47
+
+#### [多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027](https://www.qbitai.com/2026/12/518027.html)
+**发布时间**: 2026-12-20 09:23
+
+#### [4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手](https://www.qbitai.com/2026/12/518025.html)
+**发布时间**: 2026-12-20 09:19
+
+#### [论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得](https://www.qbitai.com/2026/12/518022.html)
+**发布时间**: 2026-12-20 07:11
+
+#### [从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)
+**发布时间**: 2026-12-20 07:04
+
+#### [A社对外限速对内放行，下一代Opus不许外人用于大模型预训练](https://www.qbitai.com/2026/12/518018.html)
+**发布时间**: 2026-12-20 07:02
 
 ---
 
