@@ -1,7 +1,78 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-21 12:42
+**最后更新时间**: 2026-12-22 03:59
+
+---
+
+## 🆕 最新更新 (2026-12-22 03:59)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察](https://www.tmtpost.com/8248997.html)
+**发布时间**: 2026-12-22 11:58
+
+#### [AI短剧横扫海外，为什么还是不赚钱？](https://www.tmtpost.com/8248926.html)
+**发布时间**: 2026-12-22 11:33
+
+#### [三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流](https://www.tmtpost.com/8248671.html)
+**发布时间**: 2026-12-22 11:28
+
+#### [LibTV的“危险游戏”](https://www.tmtpost.com/8248835.html)
+**发布时间**: 2026-12-22 10:19
+
+#### [AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%](https://www.tmtpost.com/8244191.html)
+**发布时间**: 2026-12-22 10:13
+
+#### [全新ET5T背后，蔚来正在放下过去的执念](https://www.tmtpost.com/8248734.html)
+**发布时间**: 2026-12-22 10:12
+
+#### [全世界反Anthropic者联合起来](https://www.tmtpost.com/8248746.html)
+**发布时间**: 2026-12-22 09:47
+
+#### [70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么](https://www.tmtpost.com/8248787.html)
+**发布时间**: 2026-12-22 09:31
+
+#### [48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？](https://www.tmtpost.com/8248430.html)
+**发布时间**: 2026-12-22 09:04
+
+#### [Edge AI Daily 早报（12月22日）](https://www.tmtpost.com/8248688.html)
+**发布时间**: 2026-12-22 08:02
+
+#### [【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉](https://www.tmtpost.com/8248578.html)
+**发布时间**: 2026-12-22 07:20
+
+#### [China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets](https://www.tmtpost.com/8248645.html)
+**发布时间**: 2026-12-21 23:43
+
+#### [金杯电工3.15亿控股佳腾电业，补微细扁电磁线短板｜并购一线](https://www.tmtpost.com/8248565.html)
+**发布时间**: 2026-12-21 22:03
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Anthropic 敦促开发者从智能体治理框架中移除过时的结构](https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 11:00
+
+#### [被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬](https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 10:02
+
+#### [LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes](https://www.infoq.cn/article/H21wO3GraCPdQU783uOc?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 10:00
+
+#### [Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势](https://www.infoq.cn/article/4Toyc7gcjI58igsbJ2j9?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 10:00
+
+#### [Anthropic，吃完了开源的饭，开始掀桌子](https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 07:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等](https://sspai.com/post/121210)
+**发布时间**: 2026-12-22 08:17
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [一周涨了 1.2 万 Star，这 7 个项目里，最火的竟然是个开源任务管理器。。。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539294&idx=1&sn=ba44b92ebf166aaf515618e74205b72b)
+**发布时间**: 2026-12-21 09:49
 
 ---
 

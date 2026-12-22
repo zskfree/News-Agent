@@ -1,7 +1,60 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-21 12:41
+**最后更新时间**: 2026-12-22 03:55
+
+---
+
+## 🆕 最新更新 (2026-12-22 03:55)
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/)
+**发布时间**: 2026-12-21 21:20
+
+#### [Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/)
+**发布时间**: 2026-12-21 19:58
+
+#### [Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-21 19:48
+
+#### [Introducing EFAv5: Nearly a decade of engineering on AWS Nitro](https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/)
+**发布时间**: 2026-12-21 19:01
+
+#### [Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift](https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/)
+**发布时间**: 2026-12-21 19:00
+
+#### [Cyber security LLM training and long-context inference at TrendAI](https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/)
+**发布时间**: 2026-12-21 18:57
+
+#### [Open source local AI for text, speech, and LLMs with memory on macOS](https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/)
+**发布时间**: 2026-12-21 18:55
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体](https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html)
+**发布时间**: 2026-12-21 19:15
+
+#### [九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”](https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html)
+**发布时间**: 2026-12-21 19:11
+
+#### [零下40℃见真章，启境双智能旗舰驰骋漠河](https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html)
+**发布时间**: 2026-12-21 18:51
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+**发布时间**: 2026-12-21 18:12
+
+#### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+**发布时间**: 2026-12-21 17:08
+
+### 📰 来源: [BAIR Blog](https://bair.berkeley.edu/blog/feed.xml)
+
+#### [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+**发布时间**: 2026-12-21 13:30
+
+#### [Learning Continually from Inference Compute](https://bair.berkeley.edu/blog/2026/12/21/population-serving/)
+**发布时间**: 2026-12-21 12:54
 
 ---
 

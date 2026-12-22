@@ -1,7 +1,56 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-21 12:42
+**最后更新时间**: 2026-12-22 03:59
+
+---
+
+## 🆕 最新更新 (2026-12-22 03:59)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Bank of Korea fights plan to move it out of Seoul](https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744)
+**发布时间**: 2026-12-22 01:52
+
+#### [Indian stocks reverse all of year’s losses on ‘anti-AI trade’](https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 01:40
+
+#### [India looks to increase foreign ownership in public sector banks](https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 01:30
+
+#### [US lawmakers vote for sweeping controls on AI chip exports to China](https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 00:55
+
+#### [Musk and SpaceX donation to Trump Accounts could top $20bn](https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 21:59
+
+#### [Year in a word: Cockroaches](https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-21 11:23
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Is it fair to ask a family member for a loan right before Christmas?](https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 01:35
+
+#### [I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?](https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 23:45
+
+#### [SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.](https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 23:25
+
+#### [Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.](https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 22:47
+
+#### [Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 22:07
+
+#### [Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone](https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 21:47
+
+#### [AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers](https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 21:32
+
+#### [Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches](https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-21 21:30
 
 ---
 
