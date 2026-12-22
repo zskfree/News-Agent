@@ -1,7 +1,77 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-22 03:59
+**最后更新时间**: 2026-12-22 12:42
+
+---
+
+## 🆕 最新更新 (2026-12-22 12:42)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Why four trading days could put 8,500 in play for the S&P 500 by mid-2027](https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 12:37
+
+#### [Medicare Advantage’s biggest winner in 2026? Humana’s stock.](https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 12:31
+
+#### [Investors are bullish on AI returns — even as 73% think spending peaks in two years](https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 12:10
+
+#### [Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee](https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 11:57
+
+#### [Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 10:57
+
+#### [Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet](https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 10:18
+
+#### [My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 10:15
+
+#### [Why Citi says stocks have room to breathe right now, yet are missing a crucial spark](https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 10:13
+
+#### [The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan](https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 10:05
+
+#### [‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase](https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 09:58
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [The genius of being human](https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 12:13
+
+#### [Gucci staff vent anger over Demna’s Los Angeles move](https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 11:44
+
+#### [European bank stocks set for worst year since 2022](https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 11:00
+
+#### [Chip stocks fall on US export curbs](https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 10:43
+
+#### [Anthropic expects self-improving AI to arrive by next summer](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 10:29
+
+#### [China summons its chipmakers over threat from new US controls](https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 08:56
+
+#### [What US chip export controls will mean for Nvidia and the world](https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 08:14
+
+#### [The age of the luxury superfake](https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 05:00
+
+#### [Carl Icahn’s empire brought low by billions in bad market bets](https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 05:00
+
+#### [Why we need more negative space in our lives](https://www.ft.com/content/e2937bb8-d420-4d01-9fd6-b000006926cc?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 05:00
+
+#### [Euro set for biggest yearly drop in more than a decade](https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 05:00
 
 ---
 

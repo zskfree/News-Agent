@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Tue, 22 Dec 2026 03:55:00 GMT</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 04:00:07 GMT</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 12:26:00 GMT</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:42:44 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/</link>
-      <description>&lt;![CDATA[Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 19:58:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/</guid>
+      <title>地平线苏治中：如何做好端侧具身智能</title>
+      <link>https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html</link>
+      <description>&lt;![CDATA[地平线苏治中：如何做好端侧具身智能]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 17:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/</link>
-      <description>&lt;![CDATA[Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 19:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/</guid>
+      <title>地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单</title>
+      <link>https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html</link>
+      <description>&lt;![CDATA[地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 17:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Introducing EFAv5: Nearly a decade of engineering on AWS Nitro</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</link>
-      <description>&lt;![CDATA[Introducing EFAv5: Nearly a decade of engineering on AWS Nitro]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 19:01:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</guid>
+      <title>专题圆桌：共建技术底座，释放L4规模化产业势能</title>
+      <link>https://www.leiphone.com/category/transportation/PkpzgZhhnNs7EvLq.html</link>
+      <description>&lt;![CDATA[专题圆桌：共建技术底座，释放L4规模化产业势能]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 17:07:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/PkpzgZhhnNs7EvLq.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</link>
-      <description>&lt;![CDATA[Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</guid>
+      <title>德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计</title>
+      <link>https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html</link>
+      <description>&lt;![CDATA[德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 16:46:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Cyber security LLM training and long-context inference at TrendAI</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</link>
-      <description>&lt;![CDATA[Cyber security LLM training and long-context inference at TrendAI]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 18:57:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</guid>
+      <title>征程®生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台</title>
+      <link>https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html</link>
+      <description>&lt;![CDATA[征程®生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 16:34:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Open source local AI for text, speech, and LLMs with memory on macOS</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</link>
-      <description>&lt;![CDATA[Open source local AI for text, speech, and LLMs with memory on macOS]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 18:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</guid>
+      <title>专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇</title>
+      <link>https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html</link>
+      <description>&lt;![CDATA[专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 16:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体</title>
-      <link>https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html</link>
-      <description>&lt;![CDATA[曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 19:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html</guid>
+      <title>专题圆桌：打破舱驾体验边界，加速整车智能爆发</title>
+      <link>https://www.leiphone.com/category/transportation/EGamxwzud7CvVruP.html</link>
+      <description>&lt;![CDATA[专题圆桌：打破舱驾体验边界，加速整车智能爆发]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 15:57:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/EGamxwzud7CvVruP.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”</title>
-      <link>https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html</link>
-      <description>&lt;![CDATA[九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 19:11:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html</guid>
+      <title>专题圆桌：从「尝鲜」到「常用」，智驾普惠破局之道</title>
+      <link>https://www.leiphone.com/category/transportation/lTX9hay4bOcrCxQx.html</link>
+      <description>&lt;![CDATA[专题圆桌：从「尝鲜」到「常用」，智驾普惠破局之道]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 15:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/lTX9hay4bOcrCxQx.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>零下40℃见真章，启境双智能旗舰驰骋漠河</title>
-      <link>https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html</link>
-      <description>&lt;![CDATA[零下40℃见真章，启境双智能旗舰驰骋漠河]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 18:51:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html</guid>
+      <title>专题圆桌：产业生态携手，共探具身量产路径</title>
+      <link>https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html</link>
+      <description>&lt;![CDATA[专题圆桌：产业生态携手，共探具身量产路径]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 15:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <description>&lt;![CDATA[Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters]]&gt;</description>
-      <pubDate>Mon, 21 Dec 2026 18:12:00 GMT</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <title>从数字化到人工智能，大米和小米创新实践走向国际课堂</title>
+      <link>https://www.leiphone.com/category/industrynews/SBcJhnEa7ZH63Hvc.html</link>
+      <description>&lt;![CDATA[从数字化到人工智能，大米和小米创新实践走向国际课堂]]&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 15:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/SBcJhnEa7ZH63Hvc.html</guid>
       <category>Ai</category>
     </item>
   </channel>

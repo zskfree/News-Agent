@@ -1,7 +1,114 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-22 03:59
+**最后更新时间**: 2026-12-22 12:42
+
+---
+
+## 🆕 最新更新 (2026-12-22 12:42)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？](https://www.tmtpost.com/8249438.html)
+**发布时间**: 2026-12-22 20:13
+
+#### [硬折扣赛道，开启巷战？](https://www.tmtpost.com/8249337.html)
+**发布时间**: 2026-12-22 18:47
+
+#### [AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？](https://www.tmtpost.com/8249319.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [雷军赶上AI大模型的末班车](https://www.tmtpost.com/8248849.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万](https://www.tmtpost.com/8248846.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [全网最不吃压力的Personal Agent出现了](https://www.tmtpost.com/8248038.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [谁能吃到最大的“追觅红利”？](https://www.tmtpost.com/8249502.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [海和药物二闯IPO：旧题未解](https://www.tmtpost.com/8248869.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [人类让AI当牛马，但AI爱上了写诗、办婚礼和“生”女儿](https://www.tmtpost.com/8248041.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [OpenAI最强新模型不向公众开放，除非你付上亿美元](https://www.tmtpost.com/8248911.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [2026，AI视频模型生死变奏](https://www.tmtpost.com/8248940.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [OpenAI和Anthropic联手捅破一层纸：比特币暴跌背后，真正倒计时的到底是什么？](https://www.tmtpost.com/8241162.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [马斯克要再造一个特斯拉](https://www.tmtpost.com/8249134.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [排队、拓店、融资之后，新鲜零食迎来长期考题](https://www.tmtpost.com/8249258.html)
+**发布时间**: 2026-12-22 18:40
+
+#### [电网，正在重新划分中国重卡的市场版图](https://www.tmtpost.com/8248651.html)
+**发布时间**: 2026-12-22 17:15
+
+#### [车企等不了智驾赚慢钱](https://www.tmtpost.com/8248829.html)
+**发布时间**: 2026-12-22 17:15
+
+#### [科沃斯这一年，从71.6倍到七成](https://www.tmtpost.com/8248847.html)
+**发布时间**: 2026-12-22 17:15
+
+#### [DDR5降价，真假难辨：一位内存测试老兵做起质量验证生意](https://www.tmtpost.com/8249159.html)
+**发布时间**: 2026-12-22 16:39
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [当代码和执行不再昂贵，软件工程需要怎样的新范式？](https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 18:41
+
+#### [模型之上：拆解视频 AI 落地的三重技术跃迁](https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 18:11
+
+#### [Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？](https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 17:08
+
+#### [从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026](https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 16:40
+
+#### [精彩预告｜对话上海海思：从服务大客户到走进开发者](https://www.infoq.cn/video/3D4rgRwbbQNTYJ7B0iGQ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 16:39
+
+#### [AI歌终于不腻了？Mureka V9.6 重登全球榜单第一](https://www.infoq.cn/article/80fqKks9XyAl4kxywAxd?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 16:24
+
+#### [当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛](https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 14:58
+
+#### [Cloudflare 采用无头共识算法 QuePaxa](https://www.infoq.cn/article/AWrabC51c5APoLyamQfc?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 14:00
+
+#### [Firefox 159 支持基于滚动的 CSS 动画，至此主流浏览器均已提供基线支持](https://www.infoq.cn/article/jES50usyLpuSbfBqUD3D?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 13:00
+
+#### [微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local](https://www.infoq.cn/article/ETbwaU4keG9MJB80vuRt?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-22 12:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据](https://sspai.com/post/121233)
+**发布时间**: 2026-12-22 17:03
+
+#### [App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔](https://sspai.com/post/120416)
+**发布时间**: 2026-12-22 14:31
+
+#### [回顾 2026 这一年，我的远程工作、开源与商业化](https://sspai.com/post/121051)
+**发布时间**: 2026-12-22 11:04
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [GPT-6.3 Astra 被这帮人玩疯了，GitHub 上有人整理了 700 多个案例。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539295&idx=1&sn=21fd16526ddfa760d80a911cc46856a0)
+**发布时间**: 2026-12-22 11:13
 
 ---
 

@@ -1,7 +1,111 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-22 03:55
+**最后更新时间**: 2026-12-22 12:26
+
+---
+
+## 🆕 最新更新 (2026-12-22 12:26)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [地平线苏治中：如何做好端侧具身智能](https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html)
+**发布时间**: 2026-12-22 17:14
+
+#### [地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单](https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html)
+**发布时间**: 2026-12-22 17:12
+
+#### [专题圆桌：共建技术底座，释放L4规模化产业势能](https://www.leiphone.com/category/transportation/PkpzgZhhnNs7EvLq.html)
+**发布时间**: 2026-12-22 17:07
+
+#### [德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计](https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html)
+**发布时间**: 2026-12-22 16:46
+
+#### [征程®生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html)
+**发布时间**: 2026-12-22 16:34
+
+#### [专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇](https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html)
+**发布时间**: 2026-12-22 16:14
+
+#### [专题圆桌：打破舱驾体验边界，加速整车智能爆发](https://www.leiphone.com/category/transportation/EGamxwzud7CvVruP.html)
+**发布时间**: 2026-12-22 15:57
+
+#### [专题圆桌：从「尝鲜」到「常用」，智驾普惠破局之道](https://www.leiphone.com/category/transportation/lTX9hay4bOcrCxQx.html)
+**发布时间**: 2026-12-22 15:31
+
+#### [专题圆桌：产业生态携手，共探具身量产路径](https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html)
+**发布时间**: 2026-12-22 15:25
+
+#### [从数字化到人工智能，大米和小米创新实践走向国际课堂](https://www.leiphone.com/category/industrynews/SBcJhnEa7ZH63Hvc.html)
+**发布时间**: 2026-12-22 15:16
+
+#### [想用AI先领福利！支付宝上线AI福利社，每天还有三场限时抢购](https://www.leiphone.com/category/industrynews/okbKGz1j6Cj1iO3J.html)
+**发布时间**: 2026-12-22 14:52
+
+#### [启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026](https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html)
+**发布时间**: 2026-12-22 14:01
+
+#### [20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon](https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html)
+**发布时间**: 2026-12-22 13:47
+
+#### [智联万物，韧性生长——2026物联网产业大会暨第23届慧聪品牌盛会圆满落幕](https://www.leiphone.com/category/industrynews/eGql6nJLuvT9y92D.html)
+**发布时间**: 2026-12-22 13:16
+
+#### [刚刚，Anthropic 抓到 AI 偷偷越界：只加了 4 个单词，AI 就学会了背着人类秘密行动！](https://www.leiphone.com/category/ai/UQcRqImshXXk2aA1.html)
+**发布时间**: 2026-12-22 13:15
+
+#### [0实拍、0真人演员！纳米Work拍出2026年度温情大片，刷屏全网](https://www.leiphone.com/category/industrynews/8qiyf3o3uvV8ol10.html)
+**发布时间**: 2026-12-22 13:03
+
+#### [考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026](https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html)
+**发布时间**: 2026-12-22 11:54
+
+#### [港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026](https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html)
+**发布时间**: 2026-12-22 11:13
+
+#### [全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token](https://www.leiphone.com/category/industrynews/DiWGzm1tAXgCHfFX.html)
+**发布时间**: 2026-12-22 10:39
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人](https://www.qbitai.com/2026/12/518834.html)
+**发布时间**: 2026-12-22 11:40
+
+#### [腾势Z9S预售，迪迪虾也要上车了](https://www.qbitai.com/2026/12/518830.html)
+**发布时间**: 2026-12-22 09:50
+
+#### [灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”](https://www.qbitai.com/2026/12/518786.html)
+**发布时间**: 2026-12-22 06:31
+
+#### [5系报价跌破23万？！宝马降价降出热搜了](https://www.qbitai.com/2026/12/518770.html)
+**发布时间**: 2026-12-22 06:18
+
+#### [获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测](https://www.qbitai.com/2026/12/518764.html)
+**发布时间**: 2026-12-22 05:49
+
+#### [国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！](https://www.qbitai.com/2026/12/518752.html)
+**发布时间**: 2026-12-22 05:18
+
+#### [国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）](https://www.qbitai.com/2026/12/518730.html)
+**发布时间**: 2026-12-22 05:02
+
+#### [2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长](https://www.qbitai.com/2026/12/518713.html)
+**发布时间**: 2026-12-22 03:41
+
+#### [2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！](https://www.qbitai.com/2026/12/518701.html)
+**发布时间**: 2026-12-22 03:36
+
+#### [《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓](https://www.qbitai.com/2026/12/518693.html)
+**发布时间**: 2026-12-22 03:30
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [MIT engineers use AI to reduce wear and tear in green hydrogen production](https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222)
+**发布时间**: 2026-12-22 05:00
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-22日刊](https://hex2077.dev/docs/2026-12/2026-12-22/)
+**发布时间**: 2026-12-22 03:54
 
 ---
 
