@@ -1,7 +1,76 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-23 03:08
+**最后更新时间**: 2026-12-23 12:01
+
+---
+
+## 🆕 最新更新 (2026-12-23 12:01)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账](https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html)
+**发布时间**: 2026-12-23 17:56
+
+#### [雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报](https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html)
+**发布时间**: 2026-12-23 17:37
+
+#### [盘点2026年国产大模型十大进展：月更迭代 加速创新](https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html)
+**发布时间**: 2026-12-23 17:26
+
+#### [独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮](https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html)
+**发布时间**: 2026-12-23 17:19
+
+#### [物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代](https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html)
+**发布时间**: 2026-12-23 15:49
+
+#### [迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026](https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html)
+**发布时间**: 2026-12-23 15:48
+
+#### [凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体](https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html)
+**发布时间**: 2026-12-23 14:37
+
+#### [中金研报：白牌转品牌带动即时零售货盘升级，品牌商加强合作谋求开拓增量](https://www.leiphone.com/category/industrynews/rhHhFpnuIdYUPEpU.html)
+**发布时间**: 2026-12-23 13:00
+
+#### [从拆掉减速器到争夺大模型供应链，本末科技在押注什么？](https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html)
+**发布时间**: 2026-12-23 12:23
+
+#### [断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单](https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html)
+**发布时间**: 2026-12-23 12:23
+
+#### [360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布](https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html)
+**发布时间**: 2026-12-23 11:49
+
+#### [盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？](https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html)
+**发布时间**: 2026-12-23 11:27
+
+#### [古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%](https://www.leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html)
+**发布时间**: 2026-12-23 11:08
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点](https://www.qbitai.com/2026/12/519046.html)
+**发布时间**: 2026-12-23 06:35
+
+#### [李开复被问到「大睡理论」：有些公司睡一觉确实没了](https://www.qbitai.com/2026/12/519021.html)
+**发布时间**: 2026-12-23 05:52
+
+#### [英伟达物理仿真引擎底层，塞进了一位中国「冠军」](https://www.qbitai.com/2026/12/518985.html)
+**发布时间**: 2026-12-23 05:39
+
+#### [AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra](https://www.qbitai.com/2026/12/518952.html)
+**发布时间**: 2026-12-23 05:21
+
+#### [西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可](https://www.qbitai.com/2026/12/518946.html)
+**发布时间**: 2026-12-23 04:53
+
+#### [摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存](https://www.qbitai.com/2026/12/518942.html)
+**发布时间**: 2026-12-23 04:46
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-23日刊](https://hex2077.dev/docs/2026-12/2026-12-23/)
+**发布时间**: 2026-12-23 03:24
 
 ---
 

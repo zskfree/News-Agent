@@ -1,7 +1,44 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-23 03:10
+**最后更新时间**: 2026-12-23 12:02
+
+---
+
+## 🆕 最新更新 (2026-12-23 12:02)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1](https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 11:52
+
+#### [Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.](https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 11:19
+
+#### [Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats](https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 11:16
+
+#### [SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat](https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 10:58
+
+#### [‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?](https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 10:15
+
+#### [Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million](https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 09:59
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [PwC boss sparked concern by downing whiskey on stage with Jensen Huang](https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 11:00
+
+#### [The stock market winners and losers of 2026](https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 05:00
+
+#### [McKinsey curbs ‘mindless’ AI spending by consultants as costs soar](https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 05:00
+
+#### [Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 05:00
 
 ---
 

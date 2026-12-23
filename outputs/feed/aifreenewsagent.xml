@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 23 Dec 2026 03:08:00 GMT</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 03:10:56 GMT</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 12:01:00 GMT</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:02:34 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力</title>
-      <link>https://www.qbitai.com/2026/12/518900.html</link>
-      <description>&lt;![CDATA[奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 00:07:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518900.html</guid>
+      <title>火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账</title>
+      <link>https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html</link>
+      <description>&lt;![CDATA[火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞</title>
-      <link>https://www.qbitai.com/2026/12/518892.html</link>
-      <description>&lt;![CDATA[马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 23:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518892.html</guid>
+      <title>盘点2026年国产大模型十大进展：月更迭代 加速创新</title>
+      <link>https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html</link>
+      <description>&lt;![CDATA[盘点2026年国产大模型十大进展：月更迭代 加速创新]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”</title>
-      <link>https://www.qbitai.com/2026/12/518871.html</link>
-      <description>&lt;![CDATA[教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 14:06:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518871.html</guid>
+      <title>独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮</title>
+      <link>https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html</link>
+      <description>&lt;![CDATA[独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 17:19:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>厘清智能发布Litchi World，推动机器人训练环境随任务扩展</title>
-      <link>https://www.qbitai.com/2026/12/518852.html</link>
-      <description>&lt;![CDATA[厘清智能发布Litchi World，推动机器人训练环境随任务扩展]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 12:54:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518852.html</guid>
+      <title>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代</title>
+      <link>https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html</link>
+      <description>&lt;![CDATA[物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/</link>
-      <description>&lt;![CDATA[From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 23:03:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/</guid>
+      <title>迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026</title>
+      <link>https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html</link>
+      <description>&lt;![CDATA[迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/</link>
-      <description>&lt;![CDATA[Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 22:45:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/</guid>
+      <title>凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体</title>
+      <link>https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html</link>
+      <description>&lt;![CDATA[凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:37:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/</link>
-      <description>&lt;![CDATA[Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 21:40:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/</guid>
+      <title>中金研报：白牌转品牌带动即时零售货盘升级，品牌商加强合作谋求开拓增量</title>
+      <link>https://www.leiphone.com/category/industrynews/rhHhFpnuIdYUPEpU.html</link>
+      <description>&lt;![CDATA[中金研报：白牌转品牌带动即时零售货盘升级，品牌商加强合作谋求开拓增量]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/rhHhFpnuIdYUPEpU.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/</link>
-      <description>&lt;![CDATA[How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 19:42:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/</guid>
+      <title>从拆掉减速器到争夺大模型供应链，本末科技在押注什么？</title>
+      <link>https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html</link>
+      <description>&lt;![CDATA[从拆掉减速器到争夺大模型供应链，本末科技在押注什么？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Build agentic workflows for in-house legal teams with AWS Quick and Harvey</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/</link>
-      <description>&lt;![CDATA[Build agentic workflows for in-house legal teams with AWS Quick and Harvey]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 19:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/</guid>
+      <title>断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单</title>
+      <link>https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html</link>
+      <description>&lt;![CDATA[断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:23:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台</title>
-      <link>https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html</link>
-      <description>&lt;![CDATA[征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 21:35:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html</guid>
+      <title>360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布</title>
+      <link>https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html</link>
+      <description>&lt;![CDATA[360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 11:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html</guid>
       <category>Ai</category>
     </item>
   </channel>

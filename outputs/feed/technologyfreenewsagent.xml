@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml</link>
     <description>Technology 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Wed, 23 Dec 2026 03:10:00 GMT</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 03:10:37 GMT</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 12:02:00 GMT</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:02:25 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217164540264016896</feedId>
@@ -14,83 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/technologyfreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Uber 如何验证智能体技能能否提升效果</title>
-      <link>https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[Uber 如何验证智能体技能能否提升效果]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&amp;utm_medium=article</guid>
+      <title>讯飞开放平台语音测评产品白皮书</title>
+      <link>https://www.infoq.cn/minibook/aTkbgptuHtNGT4ubyTte?utm_source=rss&amp;utm_medium=article</link>
+      <description>&lt;![CDATA[讯飞开放平台语音测评产品白皮书]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:49:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.infoq.cn/minibook/aTkbgptuHtNGT4ubyTte?utm_source=rss&amp;utm_medium=article</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>.NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件</title>
-      <link>https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&amp;utm_medium=article</link>
-      <description>&lt;![CDATA[.NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&amp;utm_medium=article</guid>
+      <title>动物毒理一票否决，一款中国BD出海新药全球停止研发</title>
+      <link>https://www.huxiu.com/article/4916293.html?f=rss</link>
+      <description>&lt;![CDATA[动物毒理一票否决，一款中国BD出海新药全球停止研发]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916293.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>DeepSeek即将收费，小白一个月顶多花几块钱</title>
-      <link>https://www.tmtpost.com/8249035.html</link>
-      <description>&lt;![CDATA[DeepSeek即将收费，小白一个月顶多花几块钱]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 10:34:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249035.html</guid>
+      <title>2600万美元融资，日活突破3000万：千万下载的“抖音版Roblox”玩转各大IP？</title>
+      <link>https://www.huxiu.com/article/4916292.html?f=rss</link>
+      <description>&lt;![CDATA[2600万美元融资，日活突破3000万：千万下载的“抖音版Roblox”玩转各大IP？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 19:46:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916292.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>2027年，世界经济的下一笔生意在哪里？</title>
-      <link>https://www.tmtpost.com/8249869.html</link>
-      <description>&lt;![CDATA[2027年，世界经济的下一笔生意在哪里？]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 10:26:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249869.html</guid>
+      <title>GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了</title>
+      <link>https://www.huxiu.com/article/4916170.html?f=rss</link>
+      <description>&lt;![CDATA[GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916170.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>FDA抛出安全顾虑拖累SharkNinja，或是买入窗口</title>
-      <link>https://www.tmtpost.com/8250069.html</link>
-      <description>&lt;![CDATA[FDA抛出安全顾虑拖累SharkNinja，或是买入窗口]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 09:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8250069.html</guid>
+      <title>当科技巨头重新给教育软件定价</title>
+      <link>https://www.huxiu.com/article/4916162.html?f=rss</link>
+      <description>&lt;![CDATA[当科技巨头重新给教育软件定价]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 15:10:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916162.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>花旗2027股票名单：Meta、亚马逊，还有意料之外的标的</title>
-      <link>https://www.tmtpost.com/8250067.html</link>
-      <description>&lt;![CDATA[花旗2027股票名单：Meta、亚马逊，还有意料之外的标的]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 09:16:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8250067.html</guid>
+      <title>AI抹平了信息差，科技投资到底靠什么获得超额利润？</title>
+      <link>https://www.huxiu.com/article/4916154.html?f=rss</link>
+      <description>&lt;![CDATA[AI抹平了信息差，科技投资到底靠什么获得超额利润？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 14:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916154.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底</title>
-      <link>https://www.tmtpost.com/8246333.html</link>
-      <description>&lt;![CDATA[2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 09:10:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8246333.html</guid>
+      <title>中半协就美国《出口管制现代化法案》发布声明，呼吁业界同仁“不要再抱有任何幻想”</title>
+      <link>https://www.huxiu.com/article/4916123.html?f=rss</link>
+      <description>&lt;![CDATA[中半协就美国《出口管制现代化法案》发布声明，呼吁业界同仁“不要再抱有任何幻想”]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:17:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916123.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>Edge AI Daily 早报（12月23日）</title>
-      <link>https://www.tmtpost.com/8249992.html</link>
-      <description>&lt;![CDATA[Edge AI Daily 早报（12月23日）]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 08:21:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249992.html</guid>
+      <title>特朗普：已收到芯片管制法案，将谨慎审阅</title>
+      <link>https://www.huxiu.com/article/4916113.html?f=rss</link>
+      <description>&lt;![CDATA[特朗普：已收到芯片管制法案，将谨慎审阅]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:27:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916113.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛</title>
-      <link>https://www.tmtpost.com/8249856.html</link>
-      <description>&lt;![CDATA[【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 07:20:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249856.html</guid>
+      <title>医保改革如何兼顾群众用药保障与医药创新？</title>
+      <link>https://www.huxiu.com/article/4916110.html?f=rss</link>
+      <description>&lt;![CDATA[医保改革如何兼顾群众用药保障与医药创新？]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916110.html?f=rss</guid>
       <category>Technology</category>
     </item>
     <item>
-      <title>心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事</title>
-      <link>https://www.tmtpost.com/8249666.html</link>
-      <description>&lt;![CDATA[心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事]]&gt;</description>
-      <pubDate>Tue, 22 Dec 2026 21:24:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.tmtpost.com/8249666.html</guid>
+      <title>智己汽车，困在上汽的技术理想里</title>
+      <link>https://www.huxiu.com/article/4916045.html?f=rss</link>
+      <description>&lt;![CDATA[智己汽车，困在上汽的技术理想里]]&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 10:35:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916045.html?f=rss</guid>
       <category>Technology</category>
     </item>
   </channel>
