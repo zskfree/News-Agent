@@ -1,7 +1,68 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-22 12:26
+**最后更新时间**: 2026-12-23 03:08
+
+---
+
+## 🆕 最新更新 (2026-12-23 03:08)
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力](https://www.qbitai.com/2026/12/518900.html)
+**发布时间**: 2026-12-23 00:07
+
+#### [马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞](https://www.qbitai.com/2026/12/518892.html)
+**发布时间**: 2026-12-22 23:38
+
+#### [教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”](https://www.qbitai.com/2026/12/518871.html)
+**发布时间**: 2026-12-22 14:06
+
+#### [厘清智能发布Litchi World，推动机器人训练环境随任务扩展](https://www.qbitai.com/2026/12/518852.html)
+**发布时间**: 2026-12-22 12:54
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)
+**发布时间**: 2026-12-22 23:26
+
+#### [From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/)
+**发布时间**: 2026-12-22 23:03
+
+#### [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/)
+**发布时间**: 2026-12-22 22:45
+
+#### [Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-22 21:40
+
+#### [How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge](https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/)
+**发布时间**: 2026-12-22 19:42
+
+#### [Build agentic workflows for in-house legal teams with AWS Quick and Harvey](https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/)
+**发布时间**: 2026-12-22 19:38
+
+#### [Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-22 16:48
+
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html)
+**发布时间**: 2026-12-22 21:35
+
+#### [离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉](https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html)
+**发布时间**: 2026-12-22 19:20
+
+#### [元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html)
+**发布时间**: 2026-12-22 18:55
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/)
+**发布时间**: 2026-12-22 15:57
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [MIT community members elected to the National Academy of Inventors for 2026](https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222)
+**发布时间**: 2026-12-22 15:15
 
 ---
 

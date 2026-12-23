@@ -1,7 +1,52 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-22 12:42
+**最后更新时间**: 2026-12-23 03:10
+
+---
+
+## 🆕 最新更新 (2026-12-23 03:10)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Uber 如何验证智能体技能能否提升效果](https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-23 11:00
+
+#### [.NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件](https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-23 10:00
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [DeepSeek即将收费，小白一个月顶多花几块钱](https://www.tmtpost.com/8249035.html)
+**发布时间**: 2026-12-23 10:34
+
+#### [2027年，世界经济的下一笔生意在哪里？](https://www.tmtpost.com/8249869.html)
+**发布时间**: 2026-12-23 10:26
+
+#### [FDA抛出安全顾虑拖累SharkNinja，或是买入窗口](https://www.tmtpost.com/8250069.html)
+**发布时间**: 2026-12-23 09:16
+
+#### [花旗2027股票名单：Meta、亚马逊，还有意料之外的标的](https://www.tmtpost.com/8250067.html)
+**发布时间**: 2026-12-23 09:16
+
+#### [2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底](https://www.tmtpost.com/8246333.html)
+**发布时间**: 2026-12-23 09:10
+
+#### [Edge AI Daily 早报（12月23日）](https://www.tmtpost.com/8249992.html)
+**发布时间**: 2026-12-23 08:21
+
+#### [【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛](https://www.tmtpost.com/8249856.html)
+**发布时间**: 2026-12-23 07:20
+
+#### [心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事](https://www.tmtpost.com/8249666.html)
+**发布时间**: 2026-12-22 21:24
+
+#### [中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知](https://www.tmtpost.com/8249679.html)
+**发布时间**: 2026-12-22 20:32
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派早报：《塞尔达传说》真人电影预告公布等](https://sspai.com/post/121293)
+**发布时间**: 2026-12-23 08:18
 
 ---
 

@@ -1,7 +1,53 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-22 12:42
+**最后更新时间**: 2026-12-23 03:10
+
+---
+
+## 🆕 最新更新 (2026-12-23 03:10)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Clint Eastwood, actor and director, 1930-2026](https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 02:33
+
+#### [PwC international executives rush to limit damage from Japan accounting fraud](https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 01:07
+
+#### [Trump says ‘no immediate plan’ to take new military action in Iran with Israel](https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 00:45
+
+#### [Hong Kong’s Jimmy Lai hospitalised](https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 20:27
+
+#### [Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds](https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 19:00
+
+#### [Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ](https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 18:17
+
+#### [2026 was a year of extremes](https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 18:04
+
+#### [Three Iranians killed in drone strike in Iraq](https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-22 13:18
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 00:16
+
+#### [My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?](https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 00:01
+
+#### [Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 22:45
+
+#### [What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.](https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 21:18
+
+#### [SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention](https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-22 21:00
 
 ---
 
