@@ -1,7 +1,42 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-23 12:01
+**最后更新时间**: 2026-12-24 03:02
+
+---
+
+## 🆕 最新更新 (2026-12-24 03:02)
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-24 01:38
+
+#### [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
+**发布时间**: 2026-12-23 23:54
+
+#### [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
+**发布时间**: 2026-12-23 21:52
+
+#### [Centralize your dashboards in AWS Quick with agentic BI migration](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
+**发布时间**: 2026-12-23 16:21
+
+### 📰 来源: [Google Research Blog](https://research.google/blog/rss/)
+
+#### [Transforming raw NMR spectra into precise molecular structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/)
+**发布时间**: 2026-12-23 15:21
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来](https://www.qbitai.com/2026/12/519073.html)
+**发布时间**: 2026-12-23 14:10
+
+#### [物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代](https://www.qbitai.com/2026/12/519067.html)
+**发布时间**: 2026-12-23 10:32
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [Samuel Madden named head of the Department of Electrical Engineering and Computer Science](https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223)
+**发布时间**: 2026-12-23 09:40
 
 ---
 

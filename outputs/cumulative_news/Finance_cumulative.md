@@ -1,7 +1,53 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-23 12:02
+**最后更新时间**: 2026-12-24 03:02
+
+---
+
+## 🆕 最新更新 (2026-12-24 03:02)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails](https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 02:52
+
+#### [As Trump signs farm bill into law, there’s a boost in it for grocery stocks](https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 22:13
+
+#### [U.S. and China extend trade truce by six months as tensions mount over chip-export bill](https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 22:03
+
+#### [Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027](https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 21:44
+
+#### [Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 21:22
+
+#### [I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?](https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-23 21:04
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [China’s robot takeover](https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 01:00
+
+#### [Tokyo’s dying nightlife](https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 01:00
+
+#### [SpaceX confirms it slowed satellite communication system in Ukraine](https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 23:40
+
+#### [US and China agree 6-month extension to trade truce](https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 23:07
+
+#### [Investors backed by powerful UAE royal divest from Trump crypto firm](https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 19:28
+
+#### [Russian strikes pummel Ukraine ahead of Trump’s Christmas truce](https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 14:37
+
+#### [Why it takes 36 months to build a Patriot interceptor](https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-23 05:00
 
 ---
 
