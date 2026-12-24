@@ -1,7 +1,99 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-24 03:02
+**最后更新时间**: 2026-12-24 12:09
+
+---
+
+## 🆕 最新更新 (2026-12-24 12:09)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三](https://www.leiphone.com/category/industrynews/ntFPW5pQgXryJR5Z.html)
+**发布时间**: 2026-12-24 18:07
+
+#### [对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？](https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html)
+**发布时间**: 2026-12-24 17:38
+
+#### [谭蔚泓院士：医学已进入分子时代，AI 要读懂人体自身实现主动健康丨GAIR 2026](https://www.leiphone.com/category/aihealth/BRWMbq8hiyniQtke.html)
+**发布时间**: 2026-12-24 16:34
+
+#### [复盘600篇HF热榜论文：Agent是2026唯一真神？](https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html)
+**发布时间**: 2026-12-24 16:29
+
+#### [独家丨智加科技研发L2级智驾轻卡，可应用城区道路](https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html)
+**发布时间**: 2026-12-24 14:43
+
+#### [AI跑了200亿英里「假路」，为什么「真路」反而更值钱？](https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html)
+**发布时间**: 2026-12-24 14:34
+
+#### [世界模型走进具身：训模型、造数据，还是省 Token？ | GAIR 2026](https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html)
+**发布时间**: 2026-12-24 14:15
+
+#### [南京大学易子立：从编辑像素到推演世界，给陪伴几十年的 AI 装上记忆 | GAIR 2026](https://www.leiphone.com/category/ai/ZlG7YmumP5KYO0zx.html)
+**发布时间**: 2026-12-24 14:11
+
+#### [灵光PayTI消费人格测试走红社交平台 网友：还是我花掉的钱最懂我](https://www.leiphone.com/category/industrynews/l2KvqGTUbAJs729K.html)
+**发布时间**: 2026-12-24 12:37
+
+#### [荣誉背后：2026福布斯中国教育评选与天立长期实践](https://www.leiphone.com/category/industrynews/mxftdkpvlkMRxVFn.html)
+**发布时间**: 2026-12-24 12:28
+
+#### [专利维权还是流量生意？雷鸟CEO质疑同行恶劣营销](https://www.leiphone.com/category/industrynews/L3DnJeN8q0KbjPhJ.html)
+**发布时间**: 2026-12-24 12:14
+
+#### [苏昊亮相 GAIR 2026：在具身智能的征途上，以长期主义上下求索](https://www.leiphone.com/category/robot/5N373uzack6mXuLN.html)
+**发布时间**: 2026-12-24 11:11
+
+#### [童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权](https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html)
+**发布时间**: 2026-12-24 10:12
+
+#### [从0.1TOPS到500TOPS，星宸科技的AI野心有多大？](https://www.leiphone.com/category/chips/ZHRxHSkJLQj4VlP8.html)
+**发布时间**: 2026-12-24 09:37
+
+#### [某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20-30亿元注资追觅](https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html)
+**发布时间**: 2026-12-24 09:17
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场](https://www.qbitai.com/2026/12/519330.html)
+**发布时间**: 2026-12-24 10:35
+
+#### [全球第一！国产AI打破新药结构预测天花板，首选成功率达82%](https://www.qbitai.com/2026/12/519324.html)
+**发布时间**: 2026-12-24 09:46
+
+#### [AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台](https://www.qbitai.com/2026/12/519301.html)
+**发布时间**: 2026-12-24 09:07
+
+#### [马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付](https://www.qbitai.com/2026/12/519293.html)
+**发布时间**: 2026-12-24 08:09
+
+#### [Claude Code之父自曝已告别命令行](https://www.qbitai.com/2026/12/519147.html)
+**发布时间**: 2026-12-24 07:39
+
+#### [OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化](https://www.qbitai.com/2026/12/519232.html)
+**发布时间**: 2026-12-24 06:59
+
+#### [谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？](https://www.qbitai.com/2026/12/519214.html)
+**发布时间**: 2026-12-24 06:45
+
+#### [接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有](https://www.qbitai.com/2026/12/519165.html)
+**发布时间**: 2026-12-24 04:46
+
+#### [告别文档苦力！智能体接手用例编写，工程师回归实车测试](https://www.qbitai.com/2026/12/519077.html)
+**发布时间**: 2026-12-24 04:05
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Google Releases Gemini Helium: 1M Context at $1.50/$7.50](https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/)
+**发布时间**: 2026-12-24 06:45
+
+#### [OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus](https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/)
+**发布时间**: 2026-12-24 06:13
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-24日刊](https://hex2077.dev/docs/2026-12/2026-12-24/)
+**发布时间**: 2026-12-24 03:58
 
 ---
 

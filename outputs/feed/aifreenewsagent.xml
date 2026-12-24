@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Thu, 24 Dec 2026 03:02:00 GMT</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 03:03:02 GMT</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 12:09:00 GMT</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:10:39 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,59 +14,83 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</link>
-      <description>&lt;![CDATA[Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore]]&gt;</description>
-      <pubDate>Thu, 24 Dec 2026 01:38:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/</guid>
+      <title>全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三</title>
+      <link>https://www.leiphone.com/category/industrynews/ntFPW5pQgXryJR5Z.html</link>
+      <description>&lt;![CDATA[全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 18:07:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/ntFPW5pQgXryJR5Z.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/</link>
-      <description>&lt;![CDATA[How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 23:54:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/</guid>
+      <title>对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？</title>
+      <link>https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html</link>
+      <description>&lt;![CDATA[对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 17:38:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/</link>
-      <description>&lt;![CDATA[Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 21:52:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/</guid>
+      <title>谭蔚泓院士：医学已进入分子时代，AI 要读懂人体自身实现主动健康丨GAIR 2026</title>
+      <link>https://www.leiphone.com/category/aihealth/BRWMbq8hiyniQtke.html</link>
+      <description>&lt;![CDATA[谭蔚泓院士：医学已进入分子时代，AI 要读懂人体自身实现主动健康丨GAIR 2026]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 16:34:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/aihealth/BRWMbq8hiyniQtke.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Centralize your dashboards in AWS Quick with agentic BI migration</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</link>
-      <description>&lt;![CDATA[Centralize your dashboards in AWS Quick with agentic BI migration]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 16:21:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</guid>
+      <title>复盘600篇HF热榜论文：Agent是2026唯一真神？</title>
+      <link>https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html</link>
+      <description>&lt;![CDATA[复盘600篇HF热榜论文：Agent是2026唯一真神？]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 16:29:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Transforming raw NMR spectra into precise molecular structures</title>
-      <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
-      <description>&lt;![CDATA[Transforming raw NMR spectra into precise molecular structures]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 15:21:00 GMT</pubDate>
-      <guid isPermaLink="true">https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</guid>
+      <title>独家丨智加科技研发L2级智驾轻卡，可应用城区道路</title>
+      <link>https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html</link>
+      <description>&lt;![CDATA[独家丨智加科技研发L2级智驾轻卡，可应用城区道路]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 14:43:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</title>
-      <link>https://www.qbitai.com/2026/12/519073.html</link>
-      <description>&lt;![CDATA[面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 14:10:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519073.html</guid>
+      <title>AI跑了200亿英里「假路」，为什么「真路」反而更值钱？</title>
+      <link>https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html</link>
+      <description>&lt;![CDATA[AI跑了200亿英里「假路」，为什么「真路」反而更值钱？]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 14:34:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报</title>
-      <link>https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</link>
-      <description>&lt;![CDATA[雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报]]&gt;</description>
-      <pubDate>Wed, 23 Dec 2026 17:37:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html</guid>
+      <title>世界模型走进具身：训模型、造数据，还是省 Token？ | GAIR 2026</title>
+      <link>https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html</link>
+      <description>&lt;![CDATA[世界模型走进具身：训模型、造数据，还是省 Token？ | GAIR 2026]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 14:15:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>南京大学易子立：从编辑像素到推演世界，给陪伴几十年的 AI 装上记忆 | GAIR 2026</title>
+      <link>https://www.leiphone.com/category/ai/ZlG7YmumP5KYO0zx.html</link>
+      <description>&lt;![CDATA[南京大学易子立：从编辑像素到推演世界，给陪伴几十年的 AI 装上记忆 | GAIR 2026]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 14:11:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/ai/ZlG7YmumP5KYO0zx.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>灵光PayTI消费人格测试走红社交平台 网友：还是我花掉的钱最懂我</title>
+      <link>https://www.leiphone.com/category/industrynews/l2KvqGTUbAJs729K.html</link>
+      <description>&lt;![CDATA[灵光PayTI消费人格测试走红社交平台 网友：还是我花掉的钱最懂我]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 12:37:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/l2KvqGTUbAJs729K.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>荣誉背后：2026福布斯中国教育评选与天立长期实践</title>
+      <link>https://www.leiphone.com/category/industrynews/mxftdkpvlkMRxVFn.html</link>
+      <description>&lt;![CDATA[荣誉背后：2026福布斯中国教育评选与天立长期实践]]&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 12:28:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.leiphone.com/category/industrynews/mxftdkpvlkMRxVFn.html</guid>
       <category>Ai</category>
     </item>
   </channel>

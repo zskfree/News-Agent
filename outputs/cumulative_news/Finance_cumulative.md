@@ -1,7 +1,62 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-24 03:02
+**最后更新时间**: 2026-12-24 12:10
+
+---
+
+## 🆕 最新更新 (2026-12-24 12:10)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?](https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 12:06
+
+#### [Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 12:05
+
+#### [A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.](https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 12:00
+
+#### [Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.](https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 11:42
+
+#### [The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart](https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 11:15
+
+#### [2 tax moves that millions of retirees still need to make before the Dec. 31 deadline](https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 11:00
+
+#### [This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.](https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 10:37
+
+#### [Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut](https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 10:01
+
+#### [Kourtney Kardashian and Travis Barker’s $43 million property portfolio](https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 09:59
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Russia and Ukraine begin holiday ceasefire](https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 11:40
+
+#### [Imperial Brands board ‘minded’ to back £30bn takeover bid](https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 07:17
+
+#### [The SpaceX moonshot | FT Film](https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 05:01
+
+#### [Wall Street buybacks hit record $1.2tn despite AI spending boom](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5)
+**发布时间**: 2026-12-24 05:00
+
+#### [Democrats acquire the ‘Jesus-speak secret sauce’](https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 05:00
+
+#### [Trump family crypto ventures hard hit in digital assets slump](https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 05:00
+
+#### [US eyes $45bn windfall from EU ban on Russian LNG](https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 05:00
 
 ---
 
