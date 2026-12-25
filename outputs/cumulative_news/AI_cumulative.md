@@ -1,7 +1,25 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-24 12:09
+**最后更新时间**: 2026-12-25 02:55
+
+---
+
+## 🆕 最新更新 (2026-12-25 02:55)
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了](https://www.qbitai.com/2026/12/519354.html)
+**发布时间**: 2026-12-25 01:13
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost](https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/)
+**发布时间**: 2026-12-24 13:59
+
+### 📰 来源: [MIT News - AI](https://news.mit.edu/rss/topic/artificial-intelligence2)
+
+#### [MIT at COP31: Progress beyond the negotiating table](https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224)
+**发布时间**: 2026-12-24 11:40
 
 ---
 

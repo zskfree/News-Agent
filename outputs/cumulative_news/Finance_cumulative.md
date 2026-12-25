@@ -1,7 +1,47 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-24 12:10
+**最后更新时间**: 2026-12-25 02:55
+
+---
+
+## 🆕 最新更新 (2026-12-25 02:55)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 22:15
+
+#### [An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 21:03
+
+#### [Is the stock market open on Christmas? Will the post office deliver mail?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 21:00
+
+#### [SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit](https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 19:08
+
+#### [This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31](https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 18:33
+
+#### [Sound smart at your holiday table with these conversation starters around AI, wealth and more](https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories)
+**发布时间**: 2026-12-24 18:24
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump set to impose export controls on AI chips to China](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 22:09
+
+#### [KPMG global bosses approve bailout of scandal-hit Australia business](https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 18:13
+
+#### [Democrats say they will oppose any US military action in Cuba](https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 16:33
+
+#### [Former BP boss lined up as chair of trading house Mercuria](https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 16:27
+
+#### [Inside Moderna’s cancer vaccine factory](https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1)
+**发布时间**: 2026-12-24 05:00
 
 ---
 
