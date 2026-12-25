@@ -1,7 +1,38 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-25 02:55
+**最后更新时间**: 2026-12-25 11:58
+
+---
+
+## 🆕 最新更新 (2026-12-25 11:58)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Amazon opens door to AI shopping assistants despite ad revenue threat](https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 11:00
+
+#### [Wine investors toast gains after three years in the red](https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 05:00
+
+#### [‘Technologies come and go’: inside Oxford’s great library](https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 05:00
+
+#### [There’s a reason we return to old films at Christmas](https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5)
+**发布时间**: 2026-12-25 05:00
+
+#### [How the Gulf conflict reshaped the global airline map](https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 05:00
+
+#### [Suite spot: how 5-star hotels are bucking luxury downturn](https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 05:00
+
+#### [Spectacular Northern Lights draw tourists during dark Nordic winter](https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 05:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate](https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories)
+**发布时间**: 2026-12-25 10:05
 
 ---
 
