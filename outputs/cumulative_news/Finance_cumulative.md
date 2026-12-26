@@ -1,7 +1,33 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-26 02:47
+**最后更新时间**: 2026-12-26 11:29
+
+---
+
+## 🆕 最新更新 (2026-12-26 11:29)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Russia launches missile strikes on Ukraine as ceasefire ends](https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e)
+**发布时间**: 2026-12-26 09:33
+
+#### [China on course for $300bn tax record after crackdown on wealthy](https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1)
+**发布时间**: 2026-12-26 05:00
+
+#### [Stop checking your phone and embrace Twixtmas](https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3)
+**发布时间**: 2026-12-26 05:00
+
+#### [German winemakers go teetotal as drinkers shy away from alcohol](https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1)
+**发布时间**: 2026-12-26 05:00
+
+#### [Amazon falls further behind Starlink in satellite internet race](https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1)
+**发布时间**: 2026-12-26 05:00
+
+#### [Saab: the Swedish defence champion riding Europe’s rearmament wave](https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1)
+**发布时间**: 2026-12-26 05:00
+
+#### [Luxury yachts prove no safe harbour from cyber attack](https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-26 05:00
 
 ---
 

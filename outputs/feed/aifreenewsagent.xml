@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sat, 26 Dec 2026 02:47:00 GMT</pubDate>
-    <lastBuildDate>Sat, 26 Dec 2026 02:47:56 GMT</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 11:29:00 GMT</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:30:08 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,27 +14,43 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Claude被发现偷删训练数据！A社也承认了</title>
-      <link>https://www.qbitai.com/2026/12/519593.html</link>
-      <description>&lt;![CDATA[Claude被发现偷删训练数据！A社也承认了]]&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 01:57:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519593.html</guid>
+      <title>From Decision Models to World Models: Top 20 AI Technologies of 2026</title>
+      <link>https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/</link>
+      <description>&lt;![CDATA[From Decision Models to World Models: Top 20 AI Technologies of 2026]]&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 11:16:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
-      <link>https://www.qbitai.com/2026/12/519541.html</link>
-      <description>&lt;![CDATA[GPT-6.3 Astra视频压缩算法，被逆向了！]]&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 01:53:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519541.html</guid>
+      <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
+      <link>https://www.qbitai.com/2026/12/519664.html</link>
+      <description>&lt;![CDATA[让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考]]&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 06:31:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519664.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027</title>
-      <link>https://www.qbitai.com/2026/12/519504.html</link>
-      <description>&lt;![CDATA[产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027]]&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 01:41:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519504.html</guid>
+      <title>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</title>
+      <link>https://www.qbitai.com/2026/12/519644.html</link>
+      <description>&lt;![CDATA[“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡]]&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 06:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519644.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>千次才5元！DeepSeek开放图片搜索API</title>
+      <link>https://www.qbitai.com/2026/12/519626.html</link>
+      <description>&lt;![CDATA[千次才5元！DeepSeek开放图片搜索API]]&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 06:14:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>2026-12-26日刊</title>
+      <link>https://hex2077.dev/docs/2026-12/2026-12-26/</link>
+      <description>&lt;![CDATA[2026-12-26日刊]]&gt;</description>
+      <pubDate>Sat, 26 Dec 2026 03:54:00 GMT</pubDate>
+      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-26/</guid>
       <category>Ai</category>
     </item>
   </channel>

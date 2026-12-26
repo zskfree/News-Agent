@@ -1,7 +1,31 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-26 02:47
+**最后更新时间**: 2026-12-26 11:29
+
+---
+
+## 🆕 最新更新 (2026-12-26 11:29)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [From Decision Models to World Models: Top 20 AI Technologies of 2026](https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/)
+**发布时间**: 2026-12-26 11:16
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考](https://www.qbitai.com/2026/12/519664.html)
+**发布时间**: 2026-12-26 06:31
+
+#### [“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡](https://www.qbitai.com/2026/12/519644.html)
+**发布时间**: 2026-12-26 06:25
+
+#### [千次才5元！DeepSeek开放图片搜索API](https://www.qbitai.com/2026/12/519626.html)
+**发布时间**: 2026-12-26 06:14
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-26日刊](https://hex2077.dev/docs/2026-12/2026-12-26/)
+**发布时间**: 2026-12-26 03:54
 
 ---
 
