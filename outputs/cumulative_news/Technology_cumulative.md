@@ -1,7 +1,103 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-25 11:58
+**最后更新时间**: 2026-12-26 02:47
+
+---
+
+## 🆕 最新更新 (2026-12-26 02:47)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [PICO卖到15999，AI能救VR吗？](https://www.tmtpost.com/8253789.html)
+**发布时间**: 2026-12-26 10:33
+
+#### [京东纾困追觅背后](https://www.tmtpost.com/8253728.html)
+**发布时间**: 2026-12-26 10:14
+
+#### [Edge AI Daily 早报（12月26日）](https://www.tmtpost.com/8253813.html)
+**发布时间**: 2026-12-26 09:17
+
+#### [Steve Jurvetson Says AI Is “More Like Parenting Than Programming”](https://www.tmtpost.com/8253796.html)
+**发布时间**: 2026-12-26 00:13
+
+#### [扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”](https://www.tmtpost.com/8253575.html)
+**发布时间**: 2026-12-25 20:43
+
+#### [沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报](https://www.tmtpost.com/8253478.html)
+**发布时间**: 2026-12-25 20:35
+
+#### [欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线](https://www.tmtpost.com/8253648.html)
+**发布时间**: 2026-12-25 20:29
+
+### 📰 来源: [虎嗅网（科技板块）](https://www.huxiu.com/rss/1.xml)
+
+#### [据说爆火的端侧AI没有商业模式？](https://www.huxiu.com/article/4917156.html?f=rss)
+**发布时间**: 2026-12-26 10:14
+
+#### [米哈游的“慢生活”，为何被玩家吐槽“逼肝逼氪”？](https://www.huxiu.com/article/4917155.html?f=rss)
+**发布时间**: 2026-12-26 10:12
+
+#### [国货美妆的线下体验店，不是被电商打败的](https://www.huxiu.com/article/4917153.html?f=rss)
+**发布时间**: 2026-12-26 10:09
+
+#### [复旦《自然》论文数据被质疑用随机数，破绽居然这么大](https://www.huxiu.com/article/4917154.html?f=rss)
+**发布时间**: 2026-12-26 10:08
+
+#### [2026这趟车，给我晃吐了](https://www.huxiu.com/article/4916615.html?f=rss)
+**发布时间**: 2026-12-26 10:08
+
+#### [人脑20瓦，比它费电40万倍的机器还没造出来](https://www.huxiu.com/article/4917152.html?f=rss)
+**发布时间**: 2026-12-26 10:03
+
+#### [一个时代结束了：网红阶层正大面积破产](https://www.huxiu.com/article/4917123.html?f=rss)
+**发布时间**: 2026-12-26 09:55
+
+#### [燕郊终于通上了地铁，在房价彻底冰封之后](https://www.huxiu.com/article/4917149.html?f=rss)
+**发布时间**: 2026-12-26 09:51
+
+#### [Claude被发现偷删训练数据，A社也承认了](https://www.huxiu.com/article/4917147.html?f=rss)
+**发布时间**: 2026-12-26 09:38
+
+#### [现代社会，容不下不可替代的人](https://www.huxiu.com/article/4917145.html?f=rss)
+**发布时间**: 2026-12-26 09:29
+
+#### [郑南雁强推去前台，开元名都先翻车](https://www.huxiu.com/article/4917143.html?f=rss)
+**发布时间**: 2026-12-26 09:15
+
+#### [A股三大指数“集体低开”，资本市场正面临AI考验](https://www.huxiu.com/article/4917142.html?f=rss)
+**发布时间**: 2026-12-26 09:12
+
+#### [万豪投酒店、洲际买民宿：巨头们用资本攻城略地](https://www.huxiu.com/article/4917140.html?f=rss)
+**发布时间**: 2026-12-26 09:10
+
+#### [贾可：《杀死传统汽车》九年后，谁有权买下那辆取代司机的车](https://www.huxiu.com/article/4917134.html?f=rss)
+**发布时间**: 2026-12-26 07:11
+
+#### [安踏去NBA抢人](https://www.huxiu.com/article/4917133.html?f=rss)
+**发布时间**: 2026-12-26 07:06
+
+#### [上海最大的贸易伙伴，换人了](https://www.huxiu.com/article/4917131.html?f=rss)
+**发布时间**: 2026-12-26 00:36
+
+#### [A厂“焚书”记](https://www.huxiu.com/article/4917130.html?f=rss)
+**发布时间**: 2026-12-26 00:29
+
+#### [世界第一大港，开始用飞机运汽车了？](https://www.huxiu.com/article/4917129.html?f=rss)
+**发布时间**: 2026-12-26 00:25
+
+#### [从土地兼并到智力兼并，普通人靠什么翻身？](https://www.huxiu.com/article/4917127.html?f=rss)
+**发布时间**: 2026-12-26 00:14
+
+#### [终于把奔驰宝马们熬便宜了](https://www.huxiu.com/article/4917128.html?f=rss)
+**发布时间**: 2026-12-26 00:09
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践](https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-26 10:01
+
+#### [GitHub 推出用于跨设备 AI 代理会话的代理主机协议](https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-26 10:00
 
 ---
 

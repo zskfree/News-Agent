@@ -1,7 +1,21 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-25 11:58
+**最后更新时间**: 2026-12-26 02:47
+
+---
+
+## 🆕 最新更新 (2026-12-26 02:47)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [The wild year in the world’s hottest stock market](https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1)
+**发布时间**: 2026-12-26 02:00
+
+#### [Finland says downed object was probably a Russian cruise missile](https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 23:29
+
+#### [Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks](https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-25 14:00
 
 ---
 
