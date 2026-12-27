@@ -1,7 +1,39 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-27 02:18
+**最后更新时间**: 2026-12-27 11:53
+
+---
+
+## 🆕 最新更新 (2026-12-27 11:53)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Israel kills Hizbollah commander as protests flare against Eisenkot’s government](https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363)
+**发布时间**: 2026-12-27 10:27
+
+#### [Wall Street’s value stocks beat growth by widest margin in decades](https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 05:00
+
+#### [Inside Ukraine’s $12bn scam call centre industry](https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 05:00
+
+#### [Can a bit more discipline liberate me in 2027?](https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 05:00
+
+#### [Gazans repay loans for destroyed homes](https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 05:00
+
+#### [New ECB president faces ‘baptism of fire’ over public debt and inflation](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 05:00
+
+#### [Top trader raises alarm on ‘Balkanisation’ of food supply](https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 05:00
+
+#### [Japan’s infrastructure ‘time bombs’](https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 02:00
+
+#### [Forget humanoids for routine factory work, says Japanese robotics boss](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 02:00
 
 ---
 
