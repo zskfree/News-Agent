@@ -1,7 +1,105 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-26 11:29
+**最后更新时间**: 2026-12-27 02:18
+
+---
+
+## 🆕 最新更新 (2026-12-27 02:18)
+### 📰 来源: [虎嗅网（科技板块）](https://www.huxiu.com/rss/1.xml)
+
+#### [微软把换锁工期砍了两年，AI 还没破一把锁](https://www.huxiu.com/article/4917314.html?f=rss)
+**发布时间**: 2026-12-27 10:09
+
+#### [一毛一样，这届AI 个人助手怎么集体长毛](https://www.huxiu.com/article/4917315.html?f=rss)
+**发布时间**: 2026-12-27 10:06
+
+#### [日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”](https://www.huxiu.com/article/4917308.html?f=rss)
+**发布时间**: 2026-12-27 09:47
+
+#### [诺和诺德专利战突袭，中国多肽出口美国迎来生死大考](https://www.huxiu.com/article/4917312.html?f=rss)
+**发布时间**: 2026-12-27 09:38
+
+#### [AI时代的新“拿来主义”](https://www.huxiu.com/article/4917311.html?f=rss)
+**发布时间**: 2026-12-27 09:37
+
+#### [变革浪潮下，好公司员工的好日子，结束了](https://www.huxiu.com/article/4917310.html?f=rss)
+**发布时间**: 2026-12-27 09:30
+
+#### [“AI美元”，强势崛起](https://www.huxiu.com/article/4917307.html?f=rss)
+**发布时间**: 2026-12-27 08:25
+
+#### [把管理能力，做成患者能感知的品牌](https://www.huxiu.com/article/4917303.html?f=rss)
+**发布时间**: 2026-12-27 07:24
+
+#### [在巴西雇一名工人，一年要花多少钱？](https://www.huxiu.com/article/4917302.html?f=rss)
+**发布时间**: 2026-12-27 07:12
+
+#### [解锁跨年关键词（2026―2027）](https://www.huxiu.com/article/4917301.html?f=rss)
+**发布时间**: 2026-12-27 07:08
+
+#### [设计端卷到原子级，制造端还是一片蛮荒](https://www.huxiu.com/article/4917296.html?f=rss)
+**发布时间**: 2026-12-27 03:50
+
+#### [非洲的铜，究竟应该运往大西洋还是印度洋？](https://www.huxiu.com/article/4917295.html?f=rss)
+**发布时间**: 2026-12-27 02:21
+
+#### [国资巨象与平台的终局博弈](https://www.huxiu.com/article/4917294.html?f=rss)
+**发布时间**: 2026-12-27 02:09
+
+#### [慢慢地，强烈地](https://www.huxiu.com/article/4917292.html?f=rss)
+**发布时间**: 2026-12-27 00:11
+
+#### [肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记](https://www.huxiu.com/article/4917291.html?f=rss)
+**发布时间**: 2026-12-27 00:09
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险](https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-27 10:00
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [未来会不会出现“天网灭世”，2027年可能是关键奇点](https://www.tmtpost.com/8254224.html)
+**发布时间**: 2026-12-27 09:17
+
+#### [孙正义，危如累卵](https://www.tmtpost.com/8253999.html)
+**发布时间**: 2026-12-27 09:17
+
+#### [沉迷AI的老板们，生意更好做了吗？](https://www.tmtpost.com/8254088.html)
+**发布时间**: 2026-12-27 09:17
+
+#### [让老外排队的观夏，自己还在找路](https://www.tmtpost.com/8254218.html)
+**发布时间**: 2026-12-27 09:11
+
+#### [AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发](https://www.tmtpost.com/8254231.html)
+**发布时间**: 2026-12-27 09:07
+
+#### [银行抢着当兜底“债主”，债市包销乱象要收场了？](https://www.tmtpost.com/8253883.html)
+**发布时间**: 2026-12-27 09:07
+
+#### [世界第一大港，开始用飞机运汽车了？](https://www.tmtpost.com/8253800.html)
+**发布时间**: 2026-12-27 09:07
+
+#### [医美炒作高潮消退，业绩分野下的行业投资](https://www.tmtpost.com/8254219.html)
+**发布时间**: 2026-12-27 09:06
+
+#### [非洲的铜，究竟应该运往大西洋还是印度洋？](https://www.tmtpost.com/8254225.html)
+**发布时间**: 2026-12-27 09:03
+
+#### [Edge AI Daily 早报（12月27日）](https://www.tmtpost.com/8254233.html)
+**发布时间**: 2026-12-27 08:47
+
+#### [火箭运力？撑不起商业航天的万亿资本故事](https://www.tmtpost.com/8253391.html)
+**发布时间**: 2026-12-26 21:08
+
+#### [从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？](https://www.tmtpost.com/8253947.html)
+**发布时间**: 2026-12-26 20:51
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [这 10 个新出炉的 GitHub 开源项目，一个比一个有意思。。。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539306&idx=1&sn=31c77718645b1fe50b0cd7ccdb4834d0)
+**发布时间**: 2026-12-26 12:54
 
 ---
 

@@ -1,7 +1,26 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-26 11:29
+**最后更新时间**: 2026-12-27 02:18
+
+---
+
+## 🆕 最新更新 (2026-12-27 02:18)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement](https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-26 19:58
+
+#### [It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack](https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories)
+**发布时间**: 2026-12-26 18:38
+
+#### [Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way](https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories)
+**发布时间**: 2026-12-26 17:56
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Global real house prices suffer longest losing streak since 2008](https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1)
+**发布时间**: 2026-12-26 14:00
 
 ---
 

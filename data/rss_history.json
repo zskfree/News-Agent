@@ -2,66 +2,6 @@
   "published_articles": {
     "AI": {},
     "Technology": {
-      "3ae80db5f9d7e5265a007951c81b0d45be4eb3c0825335f9e6c0a5a610ec0266": {
-        "title": "美国众议院发布《美国处方》，对中国创新药意味着什么",
-        "link": "https://www.tmtpost.com/8218787.html",
-        "published_date": "Thu, 26 Nov 2026 18:39:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263796"
-      },
-      "073eeb23463dcad021769abab3461aedce4cf0370fdc1054b8cde33a22347379": {
-        "title": "Snowflake CoCo 再进化：让数据开发进入 Agent 自主执行时代 ｜ 技术趋势",
-        "link": "https://www.infoq.cn/article/vfmBDlfQRRfHq4Jyi5b6?utm_source=rss&utm_medium=article",
-        "published_date": "Thu, 26 Nov 2026 14:56:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263808"
-      },
-      "060057295ab615d114b55e12bd49dc0e3f06d2841ced97667c398771ec878f37": {
-        "title": "Snowflake CoWork ：从受治理业务洞察到主动式业务作业 ｜ 技术趋势",
-        "link": "https://www.infoq.cn/article/o7KPsR1LxisdOA9aT2Eb?utm_source=rss&utm_medium=article",
-        "published_date": "Thu, 26 Nov 2026 14:45:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263811"
-      },
-      "ac729a5f53d15670fb367f9e22f592d3be8f00d44e67604cb8a3556b46b3cc0a": {
-        "title": "纯电销量过半，理想汽车的生意变了",
-        "link": "https://www.tmtpost.com/8218517.html",
-        "published_date": "Thu, 26 Nov 2026 22:40:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263813"
-      },
-      "5c7d607c4e257e2c6af984093f86029679c7d8f6207a8f0e5cd0f81e085f291d": {
-        "title": "信邦智能拟斥28.56亿“蛇吞象”，英迪芯微第一大股东退出套现9.61亿",
-        "link": "https://www.tmtpost.com/8219524.html",
-        "published_date": "Thu, 26 Nov 2026 20:29:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263815"
-      },
-      "a437e8687aef78ff5496c4951eb46602556948ef9080e193c320869ff488f524": {
-        "title": "祖名股份实控人阵营拟转让17%股份套现近4.8亿，扣非连亏下“豆制品第一股”遇信心考题",
-        "link": "https://www.tmtpost.com/8219473.html",
-        "published_date": "Thu, 26 Nov 2026 19:03:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263817"
-      },
-      "0cb74e53c20dc800d80ff8b3b91d0c3077258b22044e87020a5007bb93f5b468": {
-        "title": "阿莫迪自明本志：我本无意让AI掌权",
-        "link": "https://www.tmtpost.com/8219202.html",
-        "published_date": "Thu, 26 Nov 2026 18:39:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263819"
-      },
-      "0462c38a1a90572a3d93240c21531ce9c756b5ed858e27928b348b8265adc8bc": {
-        "title": "捅了秋游的窝，乐高乐园挤满了鸡娃的家长",
-        "link": "https://www.tmtpost.com/8219201.html",
-        "published_date": "Thu, 26 Nov 2026 18:38:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263821"
-      },
-      "0e752145a0b11e80053685e57eb5b7b7703bd48735d461db420883b37b8ed5b4": {
-        "title": "阿里加速转向国产算力的核心逻辑，被严重误读了",
-        "link": "https://www.tmtpost.com/8218607.html",
-        "published_date": "Thu, 26 Nov 2026 18:38:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263823"
-      },
-      "698542549169e6852668f45fc18e31299139b7ddb7f75193fe1aaec7c2002793": {
-        "title": "B站越赚钱，越不能张扬",
-        "link": "https://www.tmtpost.com/8218349.html",
-        "published_date": "Thu, 26 Nov 2026 18:38:00 GMT",
-        "first_seen": "2026-11-26T14:48:07.263824"
-      },
       "e60273c09f5efa6ea1afea403bb1aab9f503723eba5b67333d889925a3c7b79a": {
         "title": "淘天集团 AI 研发负责人吕承飞（吕行）已确认出席 AICon北京，分享淘宝 AI 原生研发系统实战",
         "link": "https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm?utm_source=rss&utm_medium=article",
@@ -2881,69 +2821,69 @@
         "link": "https://www.huxiu.com/article/4917251.html?f=rss",
         "published_date": "Sat, 26 Dec 2026 18:54:00 GMT",
         "first_seen": "2026-12-26T11:30:07.842147"
+      },
+      "896d2962506a017db24e985bfbf6dc9f0e04c64fb7ee4dc27534081aa4cfb5a3": {
+        "title": "国资巨象与平台的终局博弈",
+        "link": "https://www.huxiu.com/article/4917294.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 02:09:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298484"
+      },
+      "a4fe1bb203bd46c045da88689dd636c162919a8205dd384855deb59fee5c5a49": {
+        "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+        "link": "https://www.tmtpost.com/8254231.html",
+        "published_date": "Sun, 27 Dec 2026 09:07:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298495"
+      },
+      "6b471d6da4619714fc71c2627ebb3ce66b377a637f5db921f260c3d15879d00e": {
+        "title": "微软把换锁工期砍了两年，AI 还没破一把锁",
+        "link": "https://www.huxiu.com/article/4917314.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 10:09:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298498"
+      },
+      "83049620d8cae2e403f3886cea3b3d4633764c27c03b18e44a2fbcaa8e7c1f7e": {
+        "title": "一毛一样，这届AI 个人助手怎么集体长毛",
+        "link": "https://www.huxiu.com/article/4917315.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 10:06:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298500"
+      },
+      "1b60a06caee0bc1ee3b9f044396897f8e5f4fc443385f903a0088e9d11bd03fa": {
+        "title": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”",
+        "link": "https://www.huxiu.com/article/4917308.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 09:47:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298502"
+      },
+      "99080faeeaa8bccca31080cf92e7db615f32470e70a36733eaba8881da0f0313": {
+        "title": "诺和诺德专利战突袭，中国多肽出口美国迎来生死大考",
+        "link": "https://www.huxiu.com/article/4917312.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 09:38:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298504"
+      },
+      "81eb05ceeea3acce5e950a8c3ef40d93252c1f619d211debe62956d6361f4f14": {
+        "title": "AI时代的新“拿来主义”",
+        "link": "https://www.huxiu.com/article/4917311.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 09:37:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298505"
+      },
+      "26a666ca62433961d6cfbcad8baa9ff3884d8c169f157375eef99966dfd49b37": {
+        "title": "变革浪潮下，好公司员工的好日子，结束了",
+        "link": "https://www.huxiu.com/article/4917310.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 09:30:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298507"
+      },
+      "604ad1a0492b63dc63411ac8f9ef54ac195271b9d749700ce560cca7ba79b636": {
+        "title": "“AI美元”，强势崛起",
+        "link": "https://www.huxiu.com/article/4917307.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 08:25:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298508"
+      },
+      "9be903a7cb664187029f61a2724cbafb71a12332ca01af8f69e381312d1808ec": {
+        "title": "把管理能力，做成患者能感知的品牌",
+        "link": "https://www.huxiu.com/article/4917303.html?f=rss",
+        "published_date": "Sun, 27 Dec 2026 07:24:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.298510"
       }
     },
     "Finance": {
-      "c4bd7e7af9ba3d25b47fee50857cce41487bf4f7d74f8943be36893d7f191982": {
-        "title": "Global stocks climb after volatile US trading over AI risks",
-        "link": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 14:09:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914803"
-      },
-      "edfa1372f88a65db116e1b3d7f1be7792fd48d73003277fbcf6e7819b0c26dcc": {
-        "title": "Pablo Hernández de Cos wins race for ECB presidency",
-        "link": "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 13:27:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914812"
-      },
-      "26baae80a4f5017b31b7d9910daf6bdbc3bf28a7192ae90f3216f81fcc68be2a": {
-        "title": "Paris and Berlin seek to shield EU budget from Marine Le Pen",
-        "link": "https://www.ft.com/content/3f577839-deed-40f4-af9f-bf8fb54890e3?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 12:23:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914815"
-      },
-      "8c83962cfbd13f49c8cac9762b4ba61df51a469a7f95e2fe087d00404f1f1e6a": {
-        "title": "Franco-German clash over ‘Made in Europe’ in EU defence budget",
-        "link": "https://www.ft.com/content/c9e569cd-d9c7-43ea-877e-7fa6d1e91ea7?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 10:11:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914817"
-      },
-      "7096ec57faee0fc2ae0205f0acf8ca3e4567213097c10f62060940ae153c8b06": {
-        "title": "China hits back at Trump tariff threat",
-        "link": "https://www.ft.com/content/31ae0162-f946-4e2c-b656-1930baea19d0?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 08:02:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914818"
-      },
-      "62bf8b919b8a42d6a40dc824ade350585b74c6042ac813ae50f66cd844bc2d8f": {
-        "title": "The ICE raids ‘wreaking havoc’ across American academia",
-        "link": "https://www.ft.com/content/125e9b6d-4e45-4554-9a86-a3ce172bcf65?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 05:01:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914820"
-      },
-      "98fb2a42ed34c93125b33a06c3ccaf5209f12e80c3863878026bedb7b1bf8276": {
-        "title": "How Britain taxed itself into a corner",
-        "link": "https://www.ft.com/content/168aa97b-1a58-480e-a995-31287308432f?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 05:00:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914822"
-      },
-      "d1783d526ef32816ad454f778f79be0ab2d269c99d0420c9edc0c96fe638766d": {
-        "title": "How ‘Friendsgiving’ took over in America",
-        "link": "https://www.ft.com/content/f565c249-c7c6-4b4c-935e-32d4b36294c3",
-        "published_date": "Thu, 26 Nov 2026 05:00:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914823"
-      },
-      "f870b756ab36872253dab77a3c431eeca1d07900dd6fd94e0eaaa7cb9be37880": {
-        "title": "Nvidia halts chip shipments to south-east Asia",
-        "link": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 05:00:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914825"
-      },
-      "12a3236ca3cd7c08b5cc3de1b7915e88b9764ade436baf149407734bc0479ce3": {
-        "title": "Software stocks spared in tech rout as AI narrative shifts",
-        "link": "https://www.ft.com/content/90b82a64-4f58-45d7-8a6a-4c2730545b65?syn-25a6b1a6=1",
-        "published_date": "Thu, 26 Nov 2026 05:00:00 GMT",
-        "first_seen": "2026-11-26T14:48:25.914827"
-      },
       "44fe85d44a2f419a44058d0d1d004c8d7b96cacfc70d3cba899305877d14aa5e": {
         "title": "New Zealand election leaves fate of PM Luxon in hands of ex-KPMG consultant",
         "link": "https://www.ft.com/content/bc5d39a0-6610-481b-9138-5afdd22cf406?syn-25a6b1a6=1",
@@ -5535,69 +5475,33 @@
         "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
         "published_date": "Sat, 26 Dec 2026 05:00:00 GMT",
         "first_seen": "2026-12-26T11:30:07.915271"
+      },
+      "d7b9dfa58cd04bf6c3a84168cdf466e2b6ba44c1e4f074c7ca12f923dd93c676": {
+        "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+        "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+        "published_date": "Sat, 26 Dec 2026 19:58:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.362791"
+      },
+      "e9928df4de0fd696264ff141106ee4ebb7a397cbbf830ecaabd81704432893c5": {
+        "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+        "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+        "published_date": "Sat, 26 Dec 2026 18:38:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.362801"
+      },
+      "9cda84ad3fc880b9814393354f5cc7bfd85d89320331a757088e007d828808ce": {
+        "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+        "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+        "published_date": "Sat, 26 Dec 2026 17:56:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.362803"
+      },
+      "00fffca3650f9aec4074c7d2a1b702f1439a42f1dcdaff1e004a465faba94e68": {
+        "title": "Global real house prices suffer longest losing streak since 2008",
+        "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+        "published_date": "Sat, 26 Dec 2026 14:00:00 GMT",
+        "first_seen": "2026-12-27T02:19:00.362805"
       }
     },
     "Ai": {
-      "e3520018198ff66225a4121b0d26827957fcd9822aab0c0a38f2d0e6c0b91405": {
-        "title": "美团闪购联合行业头部品牌成立水果即时零售品质联盟，发起好商品计划“即鲜时刻”",
-        "link": "https://www.leiphone.com/category/industrynews/sbqPRelP6WnxXGKx.html",
-        "published_date": "Thu, 26 Nov 2026 19:24:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628415"
-      },
-      "2d4dedf104d1c3b597b0e0acd434ac09d94720eb891adfa419160b64b87e0a71": {
-        "title": "蔚来到底应该值多少钱？",
-        "link": "https://www.leiphone.com/category/transportation/BqLLEaO4CLvE4tnG.html",
-        "published_date": "Thu, 26 Nov 2026 19:23:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628424"
-      },
-      "db6732491a43ad5425d816e446a8ea1ecc7cdc2a7a027ba8e2ab6c9df2827ffa": {
-        "title": "美团：预计到今年年底，妙手酒店版·既白将覆盖近40万商家",
-        "link": "https://www.leiphone.com/category/industrynews/V8W9L3t0BkCtFZPu.html",
-        "published_date": "Thu, 26 Nov 2026 19:20:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628426"
-      },
-      "f647328d14ffcffdba1164de7fa9281fcb1a8a06eb17e3749908a4ee96185468": {
-        "title": "纯电大型SUV最高评级，乐道L90中保研五项指数全优",
-        "link": "https://www.leiphone.com/category/industrynews/E8w1PtM3ODZyeSyF.html",
-        "published_date": "Thu, 26 Nov 2026 18:43:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628428"
-      },
-      "528e086768d4c751e07a4bb4ddcbef90934e98b995ec28f2e2c40ae1b2e53a89": {
-        "title": "手表和眼镜，如何成为AI智能体的「随身感官」？",
-        "link": "https://www.leiphone.com/category/chips/1tx0UpMMROQn9vCW.html",
-        "published_date": "Thu, 26 Nov 2026 17:22:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628430"
-      },
-      "af1b03e68632d59b11c4cc814f74d959c7b564655b0e817b4f2fea4f5690f502": {
-        "title": "一届世界杯，看清小红书的选择",
-        "link": "https://www.leiphone.com/category/industrynews/I9n3Ot7WBKtyNiwS.html",
-        "published_date": "Thu, 26 Nov 2026 16:00:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628431"
-      },
-      "132318e084a857deeadffef136084fce0950504eaec2e4dbc55febe56b131827": {
-        "title": "月活破百万、同比暴涨93.9%：淘宝成为韩国增速最快的电商平台",
-        "link": "https://www.leiphone.com/category/industrynews/7P7TJEooLlAQxqGH.html",
-        "published_date": "Thu, 26 Nov 2026 13:46:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628433"
-      },
-      "7e741cabdd6ec34a6fa08b9af110a1ae5a76679435335fa3ca3005824f9f7481": {
-        "title": "Come for the Games, Stay for the Community With GeForce NOW",
-        "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-        "published_date": "Thu, 26 Nov 2026 14:00:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628434"
-      },
-      "e442c102ed82ae72d031c001a3a7ed6162c705bfa26e01a3058430e73d87e548": {
-        "title": "381个AI直播冲刺证明P=NP！把GitHub干崩了",
-        "link": "https://www.qbitai.com/2026/11/513021.html",
-        "published_date": "Thu, 26 Nov 2026 13:56:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628436"
-      },
-      "db93084f6eecc19f2b2680c3edd2e3f795f67ad0adc6af34bce26cc71696c3e4": {
-        "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
-        "link": "https://www.qbitai.com/2026/11/512981.html",
-        "published_date": "Thu, 26 Nov 2026 12:39:00 GMT",
-        "first_seen": "2026-11-26T14:48:16.628438"
-      },
       "46c1fd0e67d215949f063bb2b86df03dbbc011bf5a19495551a4d4be3096f795": {
         "title": "RoboScience 机器科学发布 GenSight：如何在一个模型，搞定生成和感知？",
         "link": "https://www.leiphone.com/category/ai/yVUjZ1Pgo80vJ5T0.html",
@@ -7906,8 +7810,8 @@
   },
   "last_update": {
     "AI": "2025-11-28T05:21:58.233094",
-    "Technology": "2026-12-26T11:30:07.842149",
-    "Finance": "2026-12-26T11:30:07.915273",
+    "Technology": "2026-12-27T02:19:00.298512",
+    "Finance": "2026-12-27T02:19:00.362807",
     "Ai": "2026-12-26T11:30:08.099226"
   }
 }
