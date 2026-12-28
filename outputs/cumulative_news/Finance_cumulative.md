@@ -1,7 +1,41 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-27 11:53
+**最后更新时间**: 2026-12-28 02:42
+
+---
+
+## 🆕 最新更新 (2026-12-28 02:42)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [HSBC cracks down on property loans in Hong Kong](https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 01:31
+
+#### [Trump says China export controls bill will become law without his signature](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 23:35
+
+#### [US builds up military presence near Cuba as speculation of strike mounts](https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 22:38
+
+#### [Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses](https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 19:00
+
+#### [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 17:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.](https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories)
+**发布时间**: 2026-12-27 22:56
+
+#### [The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.](https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories)
+**发布时间**: 2026-12-27 18:29
+
+#### [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories)
+**发布时间**: 2026-12-27 16:25
+
+#### [Why history gives the stock market a 74.1% chance of rising again in 2027](https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories)
+**发布时间**: 2026-12-27 15:25
 
 ---
 

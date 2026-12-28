@@ -1,7 +1,15 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-27 11:38
+**最后更新时间**: 2026-12-28 02:42
+
+---
+
+## 🆕 最新更新 (2026-12-28 02:42)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026](https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/)
+**发布时间**: 2026-12-27 21:30
 
 ---
 

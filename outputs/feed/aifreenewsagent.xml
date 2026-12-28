@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Sun, 27 Dec 2026 11:38:00 GMT</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 11:53:34 GMT</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 02:42:00 GMT</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:43:03 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,83 +14,11 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Meet Superintelligence 1: A 72.9M Reasoning Model</title>
-      <link>https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/</link>
-      <description>&lt;![CDATA[Meet Superintelligence 1: A 72.9M Reasoning Model]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 10:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</title>
-      <link>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/</link>
-      <description>&lt;![CDATA[Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 06:28:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Meet Orion: A New Superhuman Optimization Software</title>
-      <link>https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/</link>
-      <description>&lt;![CDATA[Meet Orion: A New Superhuman Optimization Software]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 05:43:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</title>
-      <link>https://www.qbitai.com/2026/12/519794.html</link>
-      <description>&lt;![CDATA[模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 04:35:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519794.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」</title>
-      <link>https://www.qbitai.com/2026/12/519778.html</link>
-      <description>&lt;![CDATA[237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 04:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519778.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</title>
-      <link>https://www.qbitai.com/2026/12/519770.html</link>
-      <description>&lt;![CDATA[暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 02:20:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519770.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>原来OpenAI找到了数学猜想的万能钥匙！</title>
-      <link>https://www.qbitai.com/2026/12/519757.html</link>
-      <description>&lt;![CDATA[原来OpenAI找到了数学猜想的万能钥匙！]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 02:15:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519757.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>旧时代密码告危，量子计算创业投资已经抢起来了</title>
-      <link>https://www.qbitai.com/2026/12/519737.html</link>
-      <description>&lt;![CDATA[旧时代密码告危，量子计算创业投资已经抢起来了]]&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 13:50:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519737.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜</title>
-      <link>https://www.qbitai.com/2026/12/519715.html</link>
-      <description>&lt;![CDATA[蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜]]&gt;</description>
-      <pubDate>Sat, 26 Dec 2026 11:41:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519715.html</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>2026-12-27日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-27/</link>
-      <description>&lt;![CDATA[2026-12-27日刊]]&gt;</description>
-      <pubDate>Sun, 27 Dec 2026 02:53:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-27/</guid>
+      <title>From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026</title>
+      <link>https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/</link>
+      <description>&lt;![CDATA[From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026]]&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 21:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/</guid>
       <category>Ai</category>
     </item>
   </channel>
