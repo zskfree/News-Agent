@@ -1,7 +1,109 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-28 02:42
+**最后更新时间**: 2026-12-28 13:58
+
+---
+
+## 🆕 最新更新 (2026-12-28 13:58)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [仁信新材上市三年半再融资，押注光学PMMA突围](https://www.tmtpost.com/8255771.html)
+**发布时间**: 2026-12-28 21:13
+
+#### [孙正义到底在害怕什么？](https://www.tmtpost.com/8254711.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？](https://www.tmtpost.com/8254758.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [有线耳机，“文艺复兴”？](https://www.tmtpost.com/8254806.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [2027年，泡泡玛特们出海的第四道坎](https://www.tmtpost.com/8254893.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [股价跌去七成后，中创新航等来了小米](https://www.tmtpost.com/8254880.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [自免TCE风声鹤唳](https://www.tmtpost.com/8254883.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [知识付费这门生意，快把傻子用完了](https://www.tmtpost.com/8254838.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [十个月增至9倍，Anthropic背了9009亿美元算力账](https://www.tmtpost.com/8254939.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [印度拿240亿美元买船，想换日韩一座船厂](https://www.tmtpost.com/8254994.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [谁在卖造人形机器人的机器？](https://www.tmtpost.com/8255029.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [DDR5现货跌16%、HBM产能售罄，存储周期变天？](https://www.tmtpost.com/8255344.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [年轻人的甜品自由，靠奶茶店实现？](https://www.tmtpost.com/8255021.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [33+冲刺，12+离场：美妆上市的AB面](https://www.tmtpost.com/8255038.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [中信证券、国泰海通、中金公司2026大对决：揭开券商一哥终极悬念](https://www.tmtpost.com/8255411.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [合资车企的出海时代，又开始了](https://www.tmtpost.com/8253795.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [扬州最大A股IPO来了](https://www.tmtpost.com/8255063.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [Claude Opus 5.6 来了，剪辑师的饭碗还保得住吗？](https://www.tmtpost.com/8255175.html)
+**发布时间**: 2026-12-28 19:40
+
+#### [2026美国机器人交易复盘：资本热潮之下，谁能兑现估值？](https://www.tmtpost.com/8255428.html)
+**发布时间**: 2026-12-28 19:40
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [告别传统模式：生成式 AI 如何重构直播新生态？](https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 18:36
+
+#### [2026企业级Agent实战案例精选](https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 17:26
+
+#### [LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性](https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 15:00
+
+#### [AI 时代技术团队独有的人类优势](https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 14:00
+
+#### [Jaeger 推出链路追踪 AI 辅助排障预览版](https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 13:00
+
+#### [亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据](https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 12:00
+
+#### [为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环](https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 11:15
+
+#### [海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？](https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 10:50
+
+#### [浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐](https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-28 10:45
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [派评 | 近期值得关注的 App](https://sspai.com/post/121804)
+**发布时间**: 2026-12-28 18:03
+
+#### [教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)
+**发布时间**: 2026-12-28 14:14
+
+#### [一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
+**发布时间**: 2026-12-28 11:33
 
 ---
 

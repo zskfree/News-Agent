@@ -1,7 +1,62 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-28 02:42
+**最后更新时间**: 2026-12-28 13:58
+
+---
+
+## 🆕 最新更新 (2026-12-28 13:58)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump to speak after US launched strike on Cuba](https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 13:48
+
+#### [Trump says US has launched ‘precision strike’ on Cuba](https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 13:47
+
+#### [Trump’s Cuban fireworks are a gamble](https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 12:39
+
+#### [Bangladesh’s Sheikh Hasina blocked after attempting return from India](https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 11:58
+
+#### [Singapore charges Megaspeed over Nvidia chip transfers](https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 05:54
+
+#### [America the unexceptional](https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 05:00
+
+#### [Year in a word: The house](https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 05:00
+
+#### [China puts brakes on infrastructure spending splurge](https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 05:00
+
+#### [Ericsson boss urges consolidation in face of threat from Musk’s Starlink](https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a)
+**发布时间**: 2026-12-28 05:00
+
+#### [Trump will not sign China export controls bill but says it will become law](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-27 23:35
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [What student loan borrowers should be watching in 2027](https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 13:30
+
+#### [U.S. strikes Cuba. Why tech stocks were already falling.](https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 12:16
+
+#### [Google just pulled off a surprising AI comeback. Here’s how.](https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 12:00
+
+#### [My brother took in our father — now he’s evicting my sisters from our family home. What can I do?](https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 10:30
+
+#### [Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home](https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 10:02
+
+#### [Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home](https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 09:58
 
 ---
 

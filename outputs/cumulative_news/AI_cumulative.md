@@ -1,7 +1,52 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-28 02:42
+**最后更新时间**: 2026-12-28 13:57
+
+---
+
+## 🆕 最新更新 (2026-12-28 13:57)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [What Is a Decision Model? How It Works, Best Models and Limits](https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/)
+**发布时间**: 2026-12-28 09:55
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答](https://www.qbitai.com/2026/12/519945.html)
+**发布时间**: 2026-12-28 07:32
+
+#### [openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本](https://www.qbitai.com/2026/12/519915.html)
+**发布时间**: 2026-12-28 07:02
+
+#### [MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务](https://www.qbitai.com/2026/12/519897.html)
+**发布时间**: 2026-12-28 05:51
+
+#### [360首次起底“打金”攻击，发布金融行业专项AI安全防护方案](https://www.qbitai.com/2026/12/519893.html)
+**发布时间**: 2026-12-28 03:59
+
+#### [20%任务吃掉80%Token预算！大模型算账指南来了](https://www.qbitai.com/2026/12/519889.html)
+**发布时间**: 2026-12-28 02:58
+
+#### [OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求](https://www.qbitai.com/2026/12/519877.html)
+**发布时间**: 2026-12-28 00:37
+
+#### [给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！](https://www.qbitai.com/2026/12/519851.html)
+**发布时间**: 2026-12-27 11:16
+
+#### [谷歌70条AI使用技巧火了！有人靠一招年省2800元](https://www.qbitai.com/2026/12/519825.html)
+**发布时间**: 2026-12-27 11:06
+
+#### [中国药企正在探索的肾病方向，被Claude科研猜想曝光了](https://www.qbitai.com/2026/12/519838.html)
+**发布时间**: 2026-12-27 11:05
+
+#### [刚刚，AI解决马桶水溅屁股难题](https://www.qbitai.com/2026/12/519809.html)
+**发布时间**: 2026-12-27 10:55
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-28日刊](https://hex2077.dev/docs/2026-12/2026-12-28/)
+**发布时间**: 2026-12-28 03:25
 
 ---
 
