@@ -1,7 +1,423 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-29 04:35
+**最后更新时间**: 2026-12-29 13:20
+
+---
+
+## 🆕 最新更新 (2026-12-29 13:20)
+### 📰 来源: [虎嗅网（科技板块）](https://www.huxiu.com/rss/1.xml)
+
+#### [退出六年后回归，ESPRIT大陆首店正式重开](https://www.huxiu.com/article/4918174.html?f=rss)
+**发布时间**: 2026-12-29 20:58
+
+#### [《全球减产44%，山姆开心果涨五成：贵在树上，也贵在路上》](https://www.huxiu.com/article/4918172.html?f=rss)
+**发布时间**: 2026-12-29 20:56
+
+#### [十年生鲜梦：那些跨界做生鲜超市的企业，最后都怎么样了？](https://www.huxiu.com/article/4918173.html?f=rss)
+**发布时间**: 2026-12-29 20:53
+
+#### [硅谷这项技术正在「摧毁」中国机器人产业根基？仿真与数采的产业论战](https://www.huxiu.com/article/4918161.html?f=rss)
+**发布时间**: 2026-12-29 20:50
+
+#### [荷兰拒绝AI 眼镜](https://www.huxiu.com/article/4918171.html?f=rss)
+**发布时间**: 2026-12-29 20:49
+
+#### [直击单抗生物药集采开标](https://www.huxiu.com/article/4918170.html?f=rss)
+**发布时间**: 2026-12-29 20:48
+
+#### [100小时储能突然爆发，AI巨头开始押注下一代电池](https://www.huxiu.com/article/4918169.html?f=rss)
+**发布时间**: 2026-12-29 20:44
+
+#### [日本要砸3700亿开发深海稀土，商业化生产有望？](https://www.huxiu.com/article/4918168.html?f=rss)
+**发布时间**: 2026-12-29 20:44
+
+#### [怎么管知识——两份“十五五”文件的逻辑与代价](https://www.huxiu.com/article/4918158.html?f=rss)
+**发布时间**: 2026-12-29 20:40
+
+#### [美国为什么把比亚迪拒之门外？比亚迪女高管霸气回应：“你应该去问华盛顿，不要问我”](https://www.huxiu.com/article/4918166.html?f=rss)
+**发布时间**: 2026-12-29 20:39
+
+#### [抠图就拿8000万的明星时代结束了](https://www.huxiu.com/article/4918163.html?f=rss)
+**发布时间**: 2026-12-29 20:28
+
+#### [AI是最成功的游戏](https://www.huxiu.com/article/4918147.html?f=rss)
+**发布时间**: 2026-12-29 20:28
+
+#### [终于要对快递外包出手了](https://www.huxiu.com/article/4918162.html?f=rss)
+**发布时间**: 2026-12-29 20:26
+
+#### [为了让孩子留在身边，我攒了八年积分](https://www.huxiu.com/article/4918157.html?f=rss)
+**发布时间**: 2026-12-29 20:13
+
+#### [伊藤洋华堂，交出中国控制权](https://www.huxiu.com/article/4918155.html?f=rss)
+**发布时间**: 2026-12-29 20:12
+
+#### [平安夜聊AI，这个夜晚不平安？与陈昱的二度访谈](https://www.huxiu.com/article/4916982.html?f=rss)
+**发布时间**: 2026-12-29 20:00
+
+#### [发布会前夜，摩尔线程账上先压着59.6亿](https://www.huxiu.com/article/4918153.html?f=rss)
+**发布时间**: 2026-12-29 19:48
+
+#### [那些帮患者筹款的人](https://www.huxiu.com/article/4918150.html?f=rss)
+**发布时间**: 2026-12-29 19:36
+
+#### [Codex 要颠覆iPhone 应用开发，实测发现苹果还留了一手](https://www.huxiu.com/article/4918148.html?f=rss)
+**发布时间**: 2026-12-29 19:27
+
+#### [市值跌去34%后，恒瑞在等什么？](https://www.huxiu.com/article/4918146.html?f=rss)
+**发布时间**: 2026-12-29 19:21
+
+#### [7月以来，宽基ETF累计净流入1.3万亿元](https://www.huxiu.com/article/4918144.html?f=rss)
+**发布时间**: 2026-12-29 19:19
+
+#### [联合健康：从保险公司到医疗帝国，美国医保之王凭何炼成？](https://www.huxiu.com/article/4918142.html?f=rss)
+**发布时间**: 2026-12-29 19:17
+
+#### [连亏14个月，股价先涨30%](https://www.huxiu.com/article/4918141.html?f=rss)
+**发布时间**: 2026-12-29 19:16
+
+#### [停不下来的槟榔背后：农户一亩地收入就有10万](https://www.huxiu.com/article/4918140.html?f=rss)
+**发布时间**: 2026-12-29 19:13
+
+#### [AI蓝领火了，36家公司干出5家独角兽，老师傅的饭碗也不稳了](https://www.huxiu.com/article/4918138.html?f=rss)
+**发布时间**: 2026-12-29 19:10
+
+#### [牛肉越来越贵，谁还在猛开店？](https://www.huxiu.com/article/4918137.html?f=rss)
+**发布时间**: 2026-12-29 19:07
+
+#### [关于比亚迪进F1，这些事你可能不知道](https://www.huxiu.com/article/4918134.html?f=rss)
+**发布时间**: 2026-12-29 19:07
+
+#### [盗走超4亿美元的朝鲜黑客，也是美国AI的付费用户](https://www.huxiu.com/article/4918132.html?f=rss)
+**发布时间**: 2026-12-29 19:00
+
+#### [办公Agent 卷向千万日活，年末三大主力轻量模型实测](https://www.huxiu.com/article/4918130.html?f=rss)
+**发布时间**: 2026-12-29 18:53
+
+#### [万科把13只债券摆上谈判桌，130亿境内债谋划整体求解](https://www.huxiu.com/article/4918128.html?f=rss)
+**发布时间**: 2026-12-29 18:43
+
+#### [抽身华为的赛豆，又站到了豆包门面里](https://www.huxiu.com/article/4918127.html?f=rss)
+**发布时间**: 2026-12-29 18:41
+
+#### [146亿元首付、221亿元上限，强生超高比例首付拿走中国创新药资产](https://www.huxiu.com/article/4918126.html?f=rss)
+**发布时间**: 2026-12-29 18:36
+
+#### [AI进入组织之后，组织架构图最先过时](https://www.huxiu.com/article/4918125.html?f=rss)
+**发布时间**: 2026-12-29 18:34
+
+#### [44岁香港AI创业者坠楼：穿行风口之间，与一本模糊的账](https://www.huxiu.com/article/4918124.html?f=rss)
+**发布时间**: 2026-12-29 18:31
+
+#### [微博裁员：安稳日子是如何慢慢消失的](https://www.huxiu.com/article/4918123.html?f=rss)
+**发布时间**: 2026-12-29 18:31
+
+#### [把古巴打成委内瑞拉, 还是伊朗? 起底特朗普的真实算盘](https://www.huxiu.com/article/4918122.html?f=rss)
+**发布时间**: 2026-12-29 18:28
+
+#### [传Nike将与泡泡玛特合作](https://www.huxiu.com/article/4918117.html?f=rss)
+**发布时间**: 2026-12-29 18:26
+
+#### [海航股价跌破1元，国内民航大合并要来了？](https://www.huxiu.com/article/4918116.html?f=rss)
+**发布时间**: 2026-12-29 18:23
+
+#### [降租、无转让费后仍无人接手，烟酒店加速洗牌](https://www.huxiu.com/article/4918115.html?f=rss)
+**发布时间**: 2026-12-29 18:17
+
+#### [销量增长近四成的北汽新能源没等到外部投资人](https://www.huxiu.com/article/4918114.html?f=rss)
+**发布时间**: 2026-12-29 18:17
+
+#### [卫健委年度会议之后，医改不能只靠医保局](https://www.huxiu.com/article/4918109.html?f=rss)
+**发布时间**: 2026-12-29 18:15
+
+#### [大疆竞业纠纷背后的情绪与事实](https://www.huxiu.com/article/4918110.html?f=rss)
+**发布时间**: 2026-12-29 18:13
+
+#### [最近爆火的“大睡理论”，治好了中产的失眠？](https://www.huxiu.com/article/4918108.html?f=rss)
+**发布时间**: 2026-12-29 18:10
+
+#### [日本的衰落很明显：今年关于日本的几个有意思数据](https://www.huxiu.com/article/4918005.html?f=rss)
+**发布时间**: 2026-12-29 18:09
+
+#### [一年卖出3亿个，欧盟逼手机换电池，万能充要回来了？](https://www.huxiu.com/article/4917048.html?f=rss)
+**发布时间**: 2026-12-29 18:06
+
+#### [三战上岸，我的研究生学校，不如本科](https://www.huxiu.com/article/4918106.html?f=rss)
+**发布时间**: 2026-12-29 18:03
+
+#### [30元一杯的咖啡，又被资本盯上了](https://www.huxiu.com/article/4918104.html?f=rss)
+**发布时间**: 2026-12-29 17:58
+
+#### [一边加征关税，一边扩大进口：美国AI战略的贸易困局](https://www.huxiu.com/article/4918102.html?f=rss)
+**发布时间**: 2026-12-29 17:56
+
+#### [大厂在用AI重塑工作，你的实习又该怎么找？](https://www.huxiu.com/article/4918101.html?f=rss)
+**发布时间**: 2026-12-29 17:54
+
+#### [反共识的古茗忘记了常识](https://www.huxiu.com/article/4918090.html?f=rss)
+**发布时间**: 2026-12-29 17:50
+
+#### [破产基金的份额，被挂上淘宝](https://www.huxiu.com/article/4918099.html?f=rss)
+**发布时间**: 2026-12-29 17:47
+
+#### [Ai用的电子布，一年暴涨286%](https://www.huxiu.com/article/4918096.html?f=rss)
+**发布时间**: 2026-12-29 17:43
+
+#### [如果你执行力不强，就不要再许什么新年愿望了](https://www.huxiu.com/article/4918072.html?f=rss)
+**发布时间**: 2026-12-29 17:25
+
+#### [一分钱不花，你能享有多少城市？](https://www.huxiu.com/article/4918085.html?f=rss)
+**发布时间**: 2026-12-29 17:16
+
+#### [京东挥泪斩马谡，外卖大战彻底结束了](https://www.huxiu.com/article/4917390.html?f=rss)
+**发布时间**: 2026-12-29 17:14
+
+#### [北京新房，是不是在变成消费品](https://www.huxiu.com/article/4918084.html?f=rss)
+**发布时间**: 2026-12-29 17:11
+
+#### [把止痛写成了治愈，把清单变回了心情](https://www.huxiu.com/article/4918083.html?f=rss)
+**发布时间**: 2026-12-29 17:07
+
+#### [灵童机器人完成Pre-A轮融资：硬件卖一次，IP和陪伴如何卖第二次](https://www.huxiu.com/article/4918081.html?f=rss)
+**发布时间**: 2026-12-29 17:07
+
+#### [深圳100事件，比判罚更重要的是程序](https://www.huxiu.com/article/4918082.html?f=rss)
+**发布时间**: 2026-12-29 17:06
+
+#### [研发成本压得喘不过气，晋江鞋业老板玩起AI设计](https://www.huxiu.com/article/4918080.html?f=rss)
+**发布时间**: 2026-12-29 17:03
+
+#### [外贸人苏佩扬：AI能帮我找到客户，但不持续且有风险](https://www.huxiu.com/article/4918079.html?f=rss)
+**发布时间**: 2026-12-29 17:03
+
+#### [人物｜谭秦东去世：我们记住了鸿茅药酒，却忘了他](https://www.huxiu.com/article/4918074.html?f=rss)
+**发布时间**: 2026-12-29 16:55
+
+#### [超市不让捏方便面了，于是他们搞出了脆皮捏捏](https://www.huxiu.com/article/4917646.html?f=rss)
+**发布时间**: 2026-12-29 16:35
+
+#### [上市未果、反遇崩盘：北美尾程独角兽UniUni全面停摆，资产遭银行接管](https://www.huxiu.com/article/4918067.html?f=rss)
+**发布时间**: 2026-12-29 16:33
+
+#### [德国邻居哭着说不想过了，听完原因我感慨万千](https://www.huxiu.com/article/4918066.html?f=rss)
+**发布时间**: 2026-12-29 16:31
+
+#### [“国补最后三天”，是谁在催你下单？](https://www.huxiu.com/article/4918060.html?f=rss)
+**发布时间**: 2026-12-29 16:29
+
+#### [一家中国AI乙游，榨干欧美女性钱包，朱啸虎直呼“藏不住”了](https://www.huxiu.com/article/4918063.html?f=rss)
+**发布时间**: 2026-12-29 16:28
+
+#### [金锣换帅：创始人出局，资本接盘](https://www.huxiu.com/article/4918062.html?f=rss)
+**发布时间**: 2026-12-29 16:27
+
+#### [Claude 口碑塌了](https://www.huxiu.com/article/4918044.html?f=rss)
+**发布时间**: 2026-12-29 16:20
+
+#### [历史上的那些陆军和海军的冲突](https://www.huxiu.com/article/4918004.html?f=rss)
+**发布时间**: 2026-12-29 16:18
+
+#### [五个跌停的公考第一股，退费进行时](https://www.huxiu.com/article/4918057.html?f=rss)
+**发布时间**: 2026-12-29 16:13
+
+#### [生于星链死于星链](https://www.huxiu.com/article/4918042.html?f=rss)
+**发布时间**: 2026-12-29 16:10
+
+#### [日产“国民神车”，销量腰斩了](https://www.huxiu.com/article/4918055.html?f=rss)
+**发布时间**: 2026-12-29 16:08
+
+#### [AI时代，如何科学“睡大觉”](https://www.huxiu.com/article/4918056.html?f=rss)
+**发布时间**: 2026-12-29 16:08
+
+#### [靠抢占iPhone背面，他卖了100万台](https://www.huxiu.com/article/4916622.html?f=rss)
+**发布时间**: 2026-12-29 16:04
+
+#### [被围困的古巴：白血病人没有药，孕妇没有热饭](https://www.huxiu.com/article/4918053.html?f=rss)
+**发布时间**: 2026-12-29 16:00
+
+#### [软壳衣如何洗护？](https://www.huxiu.com/article/4916580.html?f=rss)
+**发布时间**: 2026-12-29 16:00
+
+#### [接稳恒大系并首次换帅，海港人寿能活得好吗？](https://www.huxiu.com/article/4918051.html?f=rss)
+**发布时间**: 2026-12-29 15:59
+
+#### [M Stand卖了，咖啡有点苦](https://www.huxiu.com/article/4918046.html?f=rss)
+**发布时间**: 2026-12-29 15:52
+
+#### [五大白衣骑士排名，京东救追觅之前，有人70亿封神，有人150亿血亏](https://www.huxiu.com/article/4916303.html?f=rss)
+**发布时间**: 2026-12-29 15:42
+
+#### [杜世超：从《后会友期》到“大肥鱼”，年轻人在哪寻找亲密关系？](https://www.huxiu.com/article/4918040.html?f=rss)
+**发布时间**: 2026-12-29 15:38
+
+#### [独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy](https://www.huxiu.com/article/4918039.html?f=rss)
+**发布时间**: 2026-12-29 15:38
+
+#### [51 万粉丝的账号，法院为什么判给了公司](https://www.huxiu.com/article/4918035.html?f=rss)
+**发布时间**: 2026-12-29 15:25
+
+#### [机器人出海的新关口：从装柜发船，到参数表和代码仓](https://www.huxiu.com/article/4918032.html?f=rss)
+**发布时间**: 2026-12-29 15:22
+
+#### [智谱与MiniMax，谁先走出增收不赚钱？](https://www.huxiu.com/article/4918030.html?f=rss)
+**发布时间**: 2026-12-29 15:18
+
+#### [巴拿马计划曝光，AI疯狂收割全球图书](https://www.huxiu.com/article/4917451.html?f=rss)
+**发布时间**: 2026-12-29 15:10
+
+#### [卫星互联网百亿投入，千帆竞发何以物有所值？](https://www.huxiu.com/article/4918021.html?f=rss)
+**发布时间**: 2026-12-29 14:58
+
+#### [拓竹“小作文”，撼不动仲裁裁决](https://www.huxiu.com/article/4918018.html?f=rss)
+**发布时间**: 2026-12-29 14:47
+
+#### [谁在抄底超市？超市这门老生意，又被互联网盯上了](https://www.huxiu.com/article/4917640.html?f=rss)
+**发布时间**: 2026-12-29 14:32
+
+#### [人形机器人量产前夜，关节模组正在迎来一场变化](https://www.huxiu.com/article/4918011.html?f=rss)
+**发布时间**: 2026-12-29 14:27
+
+#### [火腿肠巨头下场抢炸货摊生意：明档现炸，一根超长里脊成头牌](https://www.huxiu.com/article/4918008.html?f=rss)
+**发布时间**: 2026-12-29 14:06
+
+#### [四川军哥：骑摩托车闯非洲22年，资助近百名中非孩子读书](https://www.huxiu.com/article/4918009.html?f=rss)
+**发布时间**: 2026-12-29 14:04
+
+#### [2027：AI十倍加速](https://www.huxiu.com/article/4917983.html?f=rss)
+**发布时间**: 2026-12-29 13:59
+
+#### [看DAO2027](https://www.huxiu.com/article/4918000.html?f=rss)
+**发布时间**: 2026-12-29 13:50
+
+#### [一场所有人都认为自己赢了的选举](https://www.huxiu.com/article/4917996.html?f=rss)
+**发布时间**: 2026-12-29 13:41
+
+#### [赶在1月3日前袭击古巴，特朗普想打出一场怎样的政治豪赌？](https://www.huxiu.com/article/4917995.html?f=rss)
+**发布时间**: 2026-12-29 13:39
+
+#### [刚从古巴回来，我镜头里的港口被美国炸了](https://www.huxiu.com/article/4917993.html?f=rss)
+**发布时间**: 2026-12-29 13:38
+
+#### [奔驰的第二次“国产”](https://www.huxiu.com/article/4917992.html?f=rss)
+**发布时间**: 2026-12-29 13:35
+
+#### [机器人出口管制落地，真正考验的是合规能力](https://www.huxiu.com/article/4917991.html?f=rss)
+**发布时间**: 2026-12-29 13:25
+
+#### [手工艺：新的老钱风？](https://www.huxiu.com/article/4917990.html?f=rss)
+**发布时间**: 2026-12-29 13:17
+
+#### [Steam上怎么突然冒出来这么多“力工游戏”啊？](https://www.huxiu.com/article/4917819.html?f=rss)
+**发布时间**: 2026-12-29 13:10
+
+#### [每天1200万亿Token，AI这笔账怎么算？](https://www.huxiu.com/article/4917988.html?f=rss)
+**发布时间**: 2026-12-29 13:07
+
+#### [国产存储，打赢关键一仗](https://www.huxiu.com/article/4917987.html?f=rss)
+**发布时间**: 2026-12-29 13:00
+
+#### [为什么每到这天，就有那么多人非要穿上他们的丑毛衣？](https://www.huxiu.com/article/4916862.html?f=rss)
+**发布时间**: 2026-12-29 13:00
+
+#### [天味食品1.51亿再买坛坛香](https://www.huxiu.com/article/4917984.html?f=rss)
+**发布时间**: 2026-12-29 12:53
+
+#### [字节最怕的事发生了：AI开始替用户绕开推荐算法](https://www.huxiu.com/article/4917986.html?f=rss)
+**发布时间**: 2026-12-29 12:53
+
+#### [还不卸载Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头](https://www.huxiu.com/article/4917985.html?f=rss)
+**发布时间**: 2026-12-29 12:51
+
+#### [涉股市欺诈，大V账号被封](https://www.huxiu.com/article/4917982.html?f=rss)
+**发布时间**: 2026-12-29 12:46
+
+#### [“鬼压床”为何如此真实？](https://www.huxiu.com/article/4917965.html?f=rss)
+**发布时间**: 2026-12-29 12:46
+
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [重构增长价值链，雅迪给出了穿越周期的方法论](https://www.tmtpost.com/8255028.html)
+**发布时间**: 2026-12-29 20:22
+
+#### [年销百万后，零跑让造车的人去卖车](https://www.tmtpost.com/8256174.html)
+**发布时间**: 2026-12-29 20:22
+
+#### [智元姚卯青：没有人比我们更懂部署，规模化已成护城河](https://www.tmtpost.com/8255718.html)
+**发布时间**: 2026-12-29 20:13
+
+#### [又双叒叕折价“甩卖”不动产，230亿“防水茅”怎么了？](https://www.tmtpost.com/8255765.html)
+**发布时间**: 2026-12-29 20:00
+
+#### [互联网医疗三巨头退回货架](https://www.tmtpost.com/8255691.html)
+**发布时间**: 2026-12-29 19:52
+
+#### [中国造了全球一半的新船，希腊船东为何仍是运力第一？](https://www.tmtpost.com/8255847.html)
+**发布时间**: 2026-12-29 19:52
+
+#### [大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？](https://www.tmtpost.com/8255757.html)
+**发布时间**: 2026-12-29 19:52
+
+#### [中国500强的AI时刻](https://www.tmtpost.com/8256407.html)
+**发布时间**: 2026-12-29 19:31
+
+#### [西贝第11个子品牌遇挫！贾国龙押注鲜羊店，为何仅撑了4个月？](https://www.tmtpost.com/8256435.html)
+**发布时间**: 2026-12-29 19:15
+
+#### [超市卖货不够，还要开火做饭？一批商超把1/3面积给了餐饮](https://www.tmtpost.com/8256312.html)
+**发布时间**: 2026-12-29 19:15
+
+#### [LibTV、updream和即梦，让视频模型成了新时代供应商？](https://www.tmtpost.com/8256717.html)
+**发布时间**: 2026-12-29 18:56
+
+#### [生于星链死于星链](https://www.tmtpost.com/8256464.html)
+**发布时间**: 2026-12-29 18:46
+
+#### [机器人“教官”：时薪10元，宝妈是主力](https://www.tmtpost.com/8256603.html)
+**发布时间**: 2026-12-29 18:11
+
+#### [反共识的古茗忘记了常识](https://www.tmtpost.com/8256558.html)
+**发布时间**: 2026-12-29 18:11
+
+#### [连亏三年大富科技拟控股塞一澳，小而美标的难解上市公司巨亏困境 ｜并购一线](https://www.tmtpost.com/8256478.html)
+**发布时间**: 2026-12-29 18:05
+
+#### [字节跳动再发声：员工不得收费提供面试辅导](https://www.tmtpost.com/8256726.html)
+**发布时间**: 2026-12-29 18:01
+
+#### [流量机遇之外，出海企业如何获得经营复利？｜出海参考](https://www.tmtpost.com/8256432.html)
+**发布时间**: 2026-12-29 17:31
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓](https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 17:15
+
+#### [从问数到自建 Agent，出海企业正在把主动权还给业务一线](https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 16:11
+
+#### [速度与失真：如何控制语义漂移 ｜ 技术实践](https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 14:48
+
+#### [SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践](https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 14:10
+
+#### [Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列](https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 14:00
+
+#### [全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线](https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 13:08
+
+#### [亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移](https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 13:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
+**发布时间**: 2026-12-29 17:03
+
+#### [对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)
+**发布时间**: 2026-12-29 14:23
 
 ---
 

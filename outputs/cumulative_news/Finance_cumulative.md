@@ -1,7 +1,59 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-29 04:35
+**最后更新时间**: 2026-12-29 13:20
+
+---
+
+## 🆕 最新更新 (2026-12-29 13:20)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?](https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 13:11
+
+#### [How weak U.S. Treasury auctions are leading global bond markets lower](https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 12:36
+
+#### [OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street](https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 12:30
+
+#### [Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?](https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 12:28
+
+#### [The race to build self-improving AI has an unconventional contender](https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 12:00
+
+#### [We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?](https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 11:15
+
+#### [My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?](https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 11:15
+
+#### [Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million](https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 10:03
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [World leaders intensify condemnation of US strikes on Cuba](https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 12:55
+
+#### [Cuba — and Trump’s craving to appear strong](https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 11:41
+
+#### [US takes record share of private capital fundraising despite Trump turbulence](https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 11:00
+
+#### [European IPOs buck global trend to shrink in 2026](https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 05:00
+
+#### [Gibraltar’s new leader refuses to negotiate sovereignty with Spain](https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 05:00
+
+#### [The ‘Netanyahu Intifada’](https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d)
+**发布时间**: 2026-12-29 05:00
+
+#### [Who really is in charge in Cuba?](https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 02:22
 
 ---
 

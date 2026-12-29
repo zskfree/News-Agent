@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Tue, 29 Dec 2026 04:34:00 GMT</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 04:35:32 GMT</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 13:20:00 GMT</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:21:12 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,59 +14,19 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>2026-12-29日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-29/</link>
-      <description>&lt;![CDATA[2026-12-29日刊]]&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 04:25:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-29/</guid>
+      <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
+      <link>https://www.qbitai.com/2026/12/520025.html</link>
+      <description>&lt;![CDATA[视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 06:47:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</title>
-      <link>https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</link>
-      <description>&lt;![CDATA[Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon]]&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 03:48:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>What Is a Token Factory? How It Works, Costs and Limits</title>
-      <link>https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/</link>
-      <description>&lt;![CDATA[What Is a Token Factory? How It Works, Costs and Limits]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 21:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>What Is MCP? How It Works, What It Costs and Where It Fails</title>
-      <link>https://www.marktechpost.com/2026/12/28/what-is-mcp/</link>
-      <description>&lt;![CDATA[What Is MCP? How It Works, What It Costs and Where It Fails]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 16:51:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/what-is-mcp/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</link>
-      <description>&lt;![CDATA[How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 18:05:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</link>
-      <description>&lt;![CDATA[Introducing Amazon Bedrock Managed Agents for OpenAI (preview)]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 17:08:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</guid>
-      <category>Ai</category>
-    </item>
-    <item>
-      <title>Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</link>
-      <description>&lt;![CDATA[Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 16:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</guid>
+      <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
+      <link>https://www.qbitai.com/2026/12/520014.html</link>
+      <description>&lt;![CDATA[用iPhone直接开发App，OpenAI新功能把Mac省了]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 04:56:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520014.html</guid>
       <category>Ai</category>
     </item>
   </channel>

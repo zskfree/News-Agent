@@ -2821,6 +2821,66 @@
         "link": "https://www.tmtpost.com/8255946.html",
         "published_date": "Tue, 29 Dec 2026 11:45:00 GMT",
         "first_seen": "2026-12-29T04:35:23.301773"
+      },
+      "73d11b145a91b0ae52225e190a18d7977c25ace71dfd3d2285655da40d30bd6a": {
+        "title": "硅谷这项技术正在「摧毁」中国机器人产业根基？仿真与数采的产业论战",
+        "link": "https://www.huxiu.com/article/4918161.html?f=rss",
+        "published_date": "Tue, 29 Dec 2026 20:50:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251626"
+      },
+      "ecbbb4718717b28ceb15442c27a2a02506cc0ec9ea64996e866303c8de0e277e": {
+        "title": "发布会前夜，摩尔线程账上先压着59.6亿",
+        "link": "https://www.huxiu.com/article/4918153.html?f=rss",
+        "published_date": "Tue, 29 Dec 2026 19:48:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251633"
+      },
+      "dd4f4d00196124b44412b53731b079acd00813e7dbc7ef3cd5b62efd0b1803d8": {
+        "title": "146亿元首付、221亿元上限，强生超高比例首付拿走中国创新药资产",
+        "link": "https://www.huxiu.com/article/4918126.html?f=rss",
+        "published_date": "Tue, 29 Dec 2026 18:36:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251634"
+      },
+      "5c427d820ee525576622f31812ca2ef01f7b16ef9325689454cfb3dc32727e5a": {
+        "title": "研发成本压得喘不过气，晋江鞋业老板玩起AI设计",
+        "link": "https://www.huxiu.com/article/4918080.html?f=rss",
+        "published_date": "Tue, 29 Dec 2026 17:03:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251636"
+      },
+      "7d62f9e9bc089149a1a230a8b966dd3f4a27c9dc097818edf8d7925505ac2f3a": {
+        "title": "连亏三年大富科技拟控股塞一澳，小而美标的难解上市公司巨亏困境 ｜并购一线",
+        "link": "https://www.tmtpost.com/8256478.html",
+        "published_date": "Tue, 29 Dec 2026 18:05:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251637"
+      },
+      "f559a189ebc534f411002725e043f0428ac84b4fe3cd9f756382291483299771": {
+        "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+        "link": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 29 Dec 2026 14:48:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251638"
+      },
+      "4b9a3d4fc973e3d3efd4062c9df4adafab3e6d225448cb2f438f80bb6ef46591": {
+        "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
+        "link": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 29 Dec 2026 14:10:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251639"
+      },
+      "b8c8512f30768c55f789f131bc5c8a44b95e8868ec2fec4d8be2c6f8e313ec3d": {
+        "title": "Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列",
+        "link": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 29 Dec 2026 14:00:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251640"
+      },
+      "8ad09c40bbc4865999bda1861d595ebfe0f76f7fe817015f9032808f2c33500c": {
+        "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+        "link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 29 Dec 2026 13:08:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251641"
+      },
+      "41318354b6136a7fe883afc31041c355313273f36b332c852e9ef3278a471e72": {
+        "title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
+        "link": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article",
+        "published_date": "Tue, 29 Dec 2026 13:00:00 GMT",
+        "first_seen": "2026-12-29T13:21:03.251642"
       }
     },
     "Finance": {
@@ -5409,6 +5469,66 @@
         "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
         "published_date": "Tue, 29 Dec 2026 01:00:00 GMT",
         "first_seen": "2026-12-29T04:35:32.587680"
+      },
+      "649eba2aedcb14671f1d9c65e04d9a5301de28cc51ec29fc77e7f6e455210548": {
+        "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+        "link": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
+        "published_date": "Tue, 29 Dec 2026 12:30:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502972"
+      },
+      "203a06103821a5dc969178e1e11e84b9162e6f0a7b3b22e6efaeeba8aeb62ab2": {
+        "title": "European IPOs buck global trend to shrink in 2026",
+        "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+        "published_date": "Tue, 29 Dec 2026 05:00:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502981"
+      },
+      "fda3184c9e25ea13fa2c73006d7fab4d03f270a466cbeda31c6d82eb6d241f82": {
+        "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+        "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+        "published_date": "Tue, 29 Dec 2026 13:11:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502982"
+      },
+      "f93ddd74f111931cb22a105939549fa5ff22c6ca5977a4e1d7d6bec364b3f7d3": {
+        "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+        "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+        "published_date": "Tue, 29 Dec 2026 12:36:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502983"
+      },
+      "ad9fbbac356c3ec561107858f89db3c7015fd060c167350d1863c65e076fdbf1": {
+        "title": "The race to build self-improving AI has an unconventional contender",
+        "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+        "published_date": "Tue, 29 Dec 2026 12:00:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502984"
+      },
+      "692bc1b2a9ba64251a19d657394b52ddf147834d9e90caaf1fe6f59790ec5543": {
+        "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "published_date": "Tue, 29 Dec 2026 11:15:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502985"
+      },
+      "c8b41502b19cfdbf58c992f6c2b6692738eb2f83b7b1c1de62537d1812d850f2": {
+        "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+        "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "published_date": "Tue, 29 Dec 2026 11:15:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502986"
+      },
+      "879eac313be8a536f88dd25091f62cbcee6d5bbeb007e684b32d572448a466cf": {
+        "title": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
+        "link": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories",
+        "published_date": "Tue, 29 Dec 2026 10:03:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502987"
+      },
+      "8c32d0d4c3cab0941487d24427191e38541177e82250f326d103881c56cb3c91": {
+        "title": "World leaders intensify condemnation of US strikes on Cuba",
+        "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+        "published_date": "Tue, 29 Dec 2026 12:55:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502988"
+      },
+      "0f843b44f7031627d4564a9d833d18f6c1b35319017cab9a36d85eea1c26e782": {
+        "title": "Cuba — and Trump’s craving to appear strong",
+        "link": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
+        "published_date": "Tue, 29 Dec 2026 11:41:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.502989"
       }
     },
     "Ai": {
@@ -7673,13 +7793,25 @@
         "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
         "published_date": "Mon, 28 Dec 2026 16:30:00 GMT",
         "first_seen": "2026-12-29T04:35:32.776040"
+      },
+      "fe357766edd035499d6741849dd170c9f51d1a5ee8194d6069e416157cff55a5": {
+        "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+        "link": "https://www.qbitai.com/2026/12/520025.html",
+        "published_date": "Tue, 29 Dec 2026 06:47:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.623145"
+      },
+      "899a0f1b99b11b0269292b44113760d91cedebd17febfe357b40c387548e7fe2": {
+        "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+        "link": "https://www.qbitai.com/2026/12/520014.html",
+        "published_date": "Tue, 29 Dec 2026 04:56:00 GMT",
+        "first_seen": "2026-12-29T13:21:12.623155"
       }
     }
   },
   "last_update": {
     "AI": "2025-11-28T05:21:58.233094",
-    "Technology": "2026-12-29T04:35:23.301776",
-    "Finance": "2026-12-29T04:35:32.587683",
-    "Ai": "2026-12-29T04:35:32.776042"
+    "Technology": "2026-12-29T13:21:03.251644",
+    "Finance": "2026-12-29T13:21:12.502991",
+    "Ai": "2026-12-29T13:21:12.623157"
   }
 }
