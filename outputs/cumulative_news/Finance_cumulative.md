@@ -1,7 +1,62 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-28 13:58
+**最后更新时间**: 2026-12-29 04:35
+
+---
+
+## 🆕 最新更新 (2026-12-29 04:35)
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [We fear our 401(k) will run out — so why do we treat our paychecks as infinite?](https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 02:39
+
+#### [The year’s most popular Moneyist letter came from a Walmart worker in his 70s](https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 01:30
+
+#### [Sound smart this holiday season with these conversation starters around AI, wealth and more](https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 00:50
+
+#### [Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.](https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 20:59
+
+#### [Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears](https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 20:55
+
+#### [The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.](https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 19:31
+
+#### [Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?](https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 19:15
+
+#### [It’s not just chips — how new controls on exports to China could hit the broader AI trade](https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories)
+**发布时间**: 2026-12-28 18:13
+
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [The six leaders running Cuba](https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 02:22
+
+#### [Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026](https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 01:00
+
+#### [Trump set for showdown with Congress over Cuba strikes](https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 00:52
+
+#### [How Trump’s Cuba campaign unfolded](https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 21:35
+
+#### [US gives Cuba a ‘short’ window to negotiate after strikes](https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 18:48
+
+#### [Putin admits Russian missile strayed into Finnish airspace](https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 17:37
+
+#### [LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts](https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 17:30
+
+#### [The Cuban drones that the US claimed were a threat](https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1)
+**发布时间**: 2026-12-28 15:46
 
 ---
 

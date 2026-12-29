@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Mon, 28 Dec 2026 13:57:00 GMT</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 13:59:13 GMT</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 04:34:00 GMT</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:35:32 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,59 +14,59 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>What Is a Decision Model? How It Works, Best Models and Limits</title>
-      <link>https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/</link>
-      <description>&lt;![CDATA[What Is a Decision Model? How It Works, Best Models and Limits]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 09:55:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/</guid>
+      <title>2026-12-29日刊</title>
+      <link>https://hex2077.dev/docs/2026-12/2026-12-29/</link>
+      <description>&lt;![CDATA[2026-12-29日刊]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 04:25:00 GMT</pubDate>
+      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-29/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
-      <link>https://www.qbitai.com/2026/12/519945.html</link>
-      <description>&lt;![CDATA[突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 07:32:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519945.html</guid>
+      <title>Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</title>
+      <link>https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</link>
+      <description>&lt;![CDATA[Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 03:48:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
-      <link>https://www.qbitai.com/2026/12/519915.html</link>
-      <description>&lt;![CDATA[openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 07:02:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519915.html</guid>
+      <title>What Is a Token Factory? How It Works, Costs and Limits</title>
+      <link>https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/</link>
+      <description>&lt;![CDATA[What Is a Token Factory? How It Works, Costs and Limits]]&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 21:47:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</title>
-      <link>https://www.qbitai.com/2026/12/519897.html</link>
-      <description>&lt;![CDATA[MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 05:51:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519897.html</guid>
+      <title>What Is MCP? How It Works, What It Costs and Where It Fails</title>
+      <link>https://www.marktechpost.com/2026/12/28/what-is-mcp/</link>
+      <description>&lt;![CDATA[What Is MCP? How It Works, What It Costs and Where It Fails]]&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 16:51:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/28/what-is-mcp/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</title>
-      <link>https://www.qbitai.com/2026/12/519893.html</link>
-      <description>&lt;![CDATA[360首次起底“打金”攻击，发布金融行业专项AI安全防护方案]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 03:59:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519893.html</guid>
+      <title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</link>
+      <description>&lt;![CDATA[How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore]]&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 18:05:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>20%任务吃掉80%Token预算！大模型算账指南来了</title>
-      <link>https://www.qbitai.com/2026/12/519889.html</link>
-      <description>&lt;![CDATA[20%任务吃掉80%Token预算！大模型算账指南来了]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 02:58:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519889.html</guid>
+      <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</link>
+      <description>&lt;![CDATA[Introducing Amazon Bedrock Managed Agents for OpenAI (preview)]]&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 17:08:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>2026-12-28日刊</title>
-      <link>https://hex2077.dev/docs/2026-12/2026-12-28/</link>
-      <description>&lt;![CDATA[2026-12-28日刊]]&gt;</description>
-      <pubDate>Mon, 28 Dec 2026 03:25:00 GMT</pubDate>
-      <guid isPermaLink="true">https://hex2077.dev/docs/2026-12/2026-12-28/</guid>
+      <title>Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</link>
+      <description>&lt;![CDATA[Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock]]&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 16:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</guid>
       <category>Ai</category>
     </item>
   </channel>

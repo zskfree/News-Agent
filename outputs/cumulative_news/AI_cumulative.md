@@ -1,7 +1,37 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-28 13:57
+**最后更新时间**: 2026-12-29 04:34
+
+---
+
+## 🆕 最新更新 (2026-12-29 04:34)
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-29日刊](https://hex2077.dev/docs/2026-12/2026-12-29/)
+**发布时间**: 2026-12-29 04:25
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon](https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/)
+**发布时间**: 2026-12-29 03:48
+
+#### [What Is a Token Factory? How It Works, Costs and Limits](https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/)
+**发布时间**: 2026-12-28 21:47
+
+#### [What Is MCP? How It Works, What It Costs and Where It Fails](https://www.marktechpost.com/2026/12/28/what-is-mcp/)
+**发布时间**: 2026-12-28 16:51
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-28 18:05
+
+#### [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/)
+**发布时间**: 2026-12-28 17:08
+
+#### [Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/)
+**发布时间**: 2026-12-28 16:30
 
 ---
 
