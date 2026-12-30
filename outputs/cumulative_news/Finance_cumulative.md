@@ -1,7 +1,59 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-30 03:17
+**最后更新时间**: 2026-12-30 12:51
+
+---
+
+## 🆕 最新更新 (2026-12-30 12:51)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Cuba’s president says he will not ‘kneel before the empire’ after US strikes](https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 12:31
+
+#### [Germany blames Russia for foiled arson attack on key defence supplier](https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 11:51
+
+#### [US debt crisis may be only way to force fiscal reform, warns senator](https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 11:00
+
+#### [How Trump is ravaging the Cuban economy](https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 05:00
+
+#### [Rubio and the political perils of Trump’s Cuba offensive](https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 05:00
+
+#### [Data centres are the Mundaneums of the modern age](https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89)
+**发布时间**: 2026-12-30 05:00
+
+#### [A7’s route to becoming the Kremlin’s favourite money launderer](https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 05:00
+
+#### [AI boom puts five tech giants on track to outspend rest of S&P 500 combined](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 05:00
+
+#### [Biggest hedge funds thrive in banner fundraising year for sector](https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 05:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [6 stocks that look attractive because they are beaten down by tax-loss selling](https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 12:30
+
+#### [Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?](https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 12:01
+
+#### [The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.](https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 12:00
+
+#### [The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 11:47
+
+#### [‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?](https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 10:15
+
+#### [How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years](https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 10:03
 
 ---
 

@@ -1,7 +1,195 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-30 03:17
+**最后更新时间**: 2026-12-30 12:51
+
+---
+
+## 🆕 最新更新 (2026-12-30 12:51)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [沃客非凡：九成收入来自印尼，巨额赎回负债高悬](https://www.tmtpost.com/8249940.html)
+**发布时间**: 2026-12-30 20:29
+
+#### [车位比车多，为什么小区楼下还是找不到车位](https://www.tmtpost.com/8258534.html)
+**发布时间**: 2026-12-30 20:28
+
+#### [知易生物：成立12年无产品商业化，累计烧钱超4亿元](https://www.tmtpost.com/8256214.html)
+**发布时间**: 2026-12-30 20:26
+
+#### [11亿购入标的3.96亿置出，四创电子资产置换难解连亏困局](https://www.tmtpost.com/8258437.html)
+**发布时间**: 2026-12-30 19:24
+
+#### [Anthropic 的道歉，难平Claude“偷窥”的争议](https://www.tmtpost.com/8257122.html)
+**发布时间**: 2026-12-30 18:28
+
+#### [蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？](https://www.tmtpost.com/8257217.html)
+**发布时间**: 2026-12-30 18:28
+
+#### [拓竹小作文PK大疆仲裁书：煽情代替不了法律](https://www.tmtpost.com/8257271.html)
+**发布时间**: 2026-12-30 18:28
+
+#### [AI 4K视频离大银幕有多远？来自一位电影调色师的点评](https://www.tmtpost.com/8258224.html)
+**发布时间**: 2026-12-30 18:19
+
+#### [AI投资、电价上涨与极端天气，将如何影响2027年大宗商品？](https://www.tmtpost.com/8258222.html)
+**发布时间**: 2026-12-30 18:18
+
+#### [财经一线谈|肯下慢功夫的车企，才能跑得更远](https://www.tmtpost.com/8258246.html)
+**发布时间**: 2026-12-30 18:03
+
+#### [多项标准即将强制施行，新车已经看不到全隐藏门把手了](https://www.tmtpost.com/8258250.html)
+**发布时间**: 2026-12-30 17:35
+
+#### [全球芯片设计企业TOP10 ，风起云涌](https://www.tmtpost.com/8256864.html)
+**发布时间**: 2026-12-30 17:35
+
+#### [单手零食崛起，消费动作正在改造货架](https://www.tmtpost.com/8257725.html)
+**发布时间**: 2026-12-30 17:33
+
+#### [美妆行业这一年：品牌的钱都花哪儿了？](https://www.tmtpost.com/8258123.html)
+**发布时间**: 2026-12-30 17:31
+
+#### [当模型攻击模型，损失不可估量](https://www.tmtpost.com/8258100.html)
+**发布时间**: 2026-12-30 17:30
+
+#### [AI时代，便宜是一种错觉](https://www.tmtpost.com/8257894.html)
+**发布时间**: 2026-12-30 17:25
+
+#### [星星人需要春晚，泡泡玛特更需要春晚](https://www.tmtpost.com/8257734.html)
+**发布时间**: 2026-12-30 17:20
+
+#### [AI挑战60年数学难题，神秘人甩出1816万行代码](https://www.tmtpost.com/8257718.html)
+**发布时间**: 2026-12-30 17:16
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [gpkssl_expired_1798634088](http://www.geekpark.net/news/376175)
+**发布时间**: 2026-12-30 20:23
+
+#### [投降还是重生，2027 年具身行业要回答的 7 个问题](http://www.geekpark.net/news/376172)
+**发布时间**: 2026-12-30 18:52
+
+#### [OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放](http://www.geekpark.net/news/376141)
+**发布时间**: 2026-12-30 11:24
+
+#### [实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口](http://www.geekpark.net/news/376140)
+**发布时间**: 2026-12-30 11:22
+
+#### [Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」](http://www.geekpark.net/news/376122)
+**发布时间**: 2026-12-30 08:26
+
+#### [法律 AI：面壁智法为自己挑选的一场极限考试](http://www.geekpark.net/news/376116)
+**发布时间**: 2026-12-29 21:40
+
+#### [企业级 Agent 为什么正在批量死亡？](http://www.geekpark.net/news/376088)
+**发布时间**: 2026-12-29 14:12
+
+#### [DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元](http://www.geekpark.net/news/376058)
+**发布时间**: 2026-12-29 08:35
+
+#### [把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」](http://www.geekpark.net/news/376057)
+**发布时间**: 2026-12-29 00:34
+
+#### [自变量，要给造机器人的同行卖「大脑」了](http://www.geekpark.net/news/376052)
+**发布时间**: 2026-12-28 18:43
+
+#### [Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？](http://www.geekpark.net/news/376029)
+**发布时间**: 2026-12-28 16:08
+
+#### [吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台](http://www.geekpark.net/news/376028)
+**发布时间**: 2026-12-28 14:51
+
+#### [这 101 款 AI 硬件，为什么能成为年度风向标](http://www.geekpark.net/news/376025)
+**发布时间**: 2026-12-28 14:40
+
+#### [技术普惠如何接住老年人？拼多多重估平台服务](http://www.geekpark.net/news/376020)
+**发布时间**: 2026-12-28 14:16
+
+#### [抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA](http://www.geekpark.net/news/375977)
+**发布时间**: 2026-12-28 08:57
+
+#### [蚂蚁、声湃等中国公司限制 Claude 爬取；传新款小米 SU7 Ultra 明年二季度上市；25% 游戏玩家拒绝 AI 生成游戏](http://www.geekpark.net/news/375975)
+**发布时间**: 2026-12-27 20:59
+
+#### [在迪拜，我摸到了一只很不一样的仿生灵巧手](http://www.geekpark.net/news/375959)
+**发布时间**: 2026-12-26 13:23
+
+#### [雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能](http://www.geekpark.net/news/375958)
+**发布时间**: 2026-12-26 08:58
+
+#### [技术普惠如何接住老年人？拼多多重估平台服务](http://www.geekpark.net/news/375949)
+**发布时间**: 2026-12-25 17:35
+
+#### [29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道](http://www.geekpark.net/news/375912)
+**发布时间**: 2026-12-25 08:03
+
+#### [有赞白鸦：智能组织不是买工具，是强势 CEO 的一号位工程](http://www.geekpark.net/news/375911)
+**发布时间**: 2026-12-24 20:14
+
+#### [雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道](http://www.geekpark.net/news/375855)
+**发布时间**: 2026-12-24 08:45
+
+#### [自变量发布椰仔，兑现具身大模型的硬件红利](http://www.geekpark.net/news/375834)
+**发布时间**: 2026-12-23 15:45
+
+#### [苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道](http://www.geekpark.net/news/375797)
+**发布时间**: 2026-12-23 08:17
+
+#### [Opus 5.6 实测：失去用户的信任后的旗舰模型，再难 SOTA](http://www.geekpark.net/news/375795)
+**发布时间**: 2026-12-22 23:32
+
+#### [我们试了拓竹版「扫一扫」，比想象中好玩](http://www.geekpark.net/news/375789)
+**发布时间**: 2026-12-22 17:58
+
+#### [余凯：2026 很糟心，但地平线没有「灰头土脸」](http://www.geekpark.net/news/375780)
+**发布时间**: 2026-12-22 16:20
+
+#### [AI 动画走到新拐点，OiiOii 和可灵想寻找 AI 时代的神笔马良](http://www.geekpark.net/news/375768)
+**发布时间**: 2026-12-22 14:22
+
+#### [实测 HappyWan：稳定，比惊艳更值钱｜AI 上新](http://www.geekpark.net/news/375765)
+**发布时间**: 2026-12-22 14:12
+
+#### [DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道](http://www.geekpark.net/news/375738)
+**发布时间**: 2026-12-22 08:25
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？](https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 18:31
+
+#### [周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战](https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 18:15
+
+#### [Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失](https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 18:07
+
+#### [AI 说“做完了”，客户凭什么付钱？](https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 17:16
+
+#### [一个 OPC 的难题，能变成另一个 OPC 的订单吗？](https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 17:12
+
+#### [AI 时代，我们该如何守住人类的主体性](https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 14:00
+
+#### [Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本](https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 13:00
+
+#### [TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升](https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-30 12:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道](https://sspai.com/post/121517)
+**发布时间**: 2026-12-30 17:00
+
+#### [看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)
+**发布时间**: 2026-12-30 15:00
+
+#### [《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)
+**发布时间**: 2026-12-30 13:51
 
 ---
 
