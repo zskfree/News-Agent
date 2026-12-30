@@ -1,7 +1,71 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-29 13:20
+**最后更新时间**: 2026-12-30 03:17
+
+---
+
+## 🆕 最新更新 (2026-12-30 03:17)
+### 📰 来源: [Financial Times](https://www.ft.com/?format=rss)
+
+#### [Trump says US in ‘extremely good talks’ with Cuba](https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 02:07
+
+#### [Japanese stock market suffers worst year for listings in over a decade](https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1)
+**发布时间**: 2026-12-30 01:36
+
+#### [Canadian miner with Trump-linked investor seeks to restart operations in Cuba](https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 22:53
+
+#### [Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event](https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 19:28
+
+#### [FBI investigates theft of Google’s state of the art AI model](https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 19:11
+
+#### [US attack prompts Cuban clampdown on dissidents](https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 18:23
+
+#### [Tech CEOs to testify in Democrats’ first big hearing on AI safety](https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 18:15
+
+#### [Democrats have limited options to quickly halt Trump’s Cuba campaign](https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 18:00
+
+#### [Anthropic disables hidden Claude fraud test after spyware accusations](https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 17:50
+
+#### [AI-driven megadeals push global M&A above $5tn](https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1)
+**发布时间**: 2026-12-29 14:00
+
+### 📰 来源: [MarketWatch - Markets](https://feeds.content.dowjones.io/public/rss/mw_topstories)
+
+#### [My late brother left 70% of his estate to his favorite charities. How can I undo this?](https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 01:45
+
+#### [Dow and S&P 500 see their first ‘death crosses’ since April 2025](https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 01:33
+
+#### [My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?](https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories)
+**发布时间**: 2026-12-30 00:00
+
+#### [Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?](https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 23:45
+
+#### [AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.](https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 23:11
+
+#### [Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.](https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 18:43
+
+#### [What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.](https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 18:05
+
+#### [Want to work less but not ready to retire? Here’s how to make the shift.](https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 17:52
+
+#### [Aptiv investors get more bad news. Wall Street still thinks the stock can take off.](https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories)
+**发布时间**: 2026-12-29 17:26
 
 ---
 

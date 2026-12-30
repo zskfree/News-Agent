@@ -5,8 +5,8 @@
     <link>https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml</link>
     <description>Ai 分类的最新新闻汇总，由 Free News Agent 自动生成，Gemini AI 筛选优质内容。</description>
     <language>zh-CN</language>
-    <pubDate>Tue, 29 Dec 2026 13:20:00 GMT</pubDate>
-    <lastBuildDate>Tue, 29 Dec 2026 13:21:12 GMT</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 03:16:00 GMT</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:17:21 GMT</lastBuildDate>
     <generator>News Agent RSS Generator v2.0 (Optimized)</generator>
     <follow_challenge>
       <feedId>217166864192638976</feedId>
@@ -14,19 +14,27 @@
     </follow_challenge>
     <atom:link href="https://zskksz.asia/News-Agent/feed/aifreenewsagent.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</title>
-      <link>https://www.qbitai.com/2026/12/520025.html</link>
-      <description>&lt;![CDATA[视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重]]&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 06:47:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520025.html</guid>
+      <title>Telegram Releases TinyASR, a 34 MB Speech Recognition Model</title>
+      <link>https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/</link>
+      <description>&lt;![CDATA[Telegram Releases TinyASR, a 34 MB Speech Recognition Model]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 22:26:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/</guid>
       <category>Ai</category>
     </item>
     <item>
-      <title>用iPhone直接开发App，OpenAI新功能把Mac省了</title>
-      <link>https://www.qbitai.com/2026/12/520014.html</link>
-      <description>&lt;![CDATA[用iPhone直接开发App，OpenAI新功能把Mac省了]]&gt;</description>
-      <pubDate>Tue, 29 Dec 2026 04:56:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520014.html</guid>
+      <title>Reuse Layer: What compounds when AI engineers leave the room</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</link>
+      <description>&lt;![CDATA[Reuse Layer: What compounds when AI engineers leave the room]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 16:52:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</guid>
+      <category>Ai</category>
+    </item>
+    <item>
+      <title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</link>
+      <description>&lt;![CDATA[No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore]]&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 16:50:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</guid>
       <category>Ai</category>
     </item>
   </channel>

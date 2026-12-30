@@ -1,7 +1,23 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-29 13:20
+**最后更新时间**: 2026-12-30 03:16
+
+---
+
+## 🆕 最新更新 (2026-12-30 03:16)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Telegram Releases TinyASR, a 34 MB Speech Recognition Model](https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/)
+**发布时间**: 2026-12-29 22:26
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
+**发布时间**: 2026-12-29 16:52
+
+#### [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-29 16:50
 
 ---
 
